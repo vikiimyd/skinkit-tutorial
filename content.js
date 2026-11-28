@@ -213,7 +213,7 @@ window.SKINKIT = {
           { t: 15.2, text: "Tape the other edges the same way" },
           { t: 23.7, text: "All four edges fixed, so the sheet cannot move" }
         ] } },
-    { chapter: "m2", shot: "1-07a2", title: "Cover it with double-sided tape", text: "Cover the whole skin cloth with double-sided tape. Lay the strips side by side, with no gaps between them, and press each one flat. The magnets stick to this tape in the next step, so every dot on the template needs tape over it.", tip: "Keep the strips straight and touching. A gap means a magnet has nothing to hold on to.", need: ["Double-sided tape"], media: { video: "images/1-07a2-v3.mp4", marks: [
+    { chapter: "m2", shot: "1-07a2", title: "Cover it with double-sided tape", callout: "Two tapes, two jobs: single-sided tape around the edges holds the sheet still, and double-sided tape over the whole sheet holds the magnets.", figure: { image: "images/tape-layers-v1.png", alt: "Left: the skin cloth on the template, with single-sided tape on all four edges. Right: the same sheet covered with strips of double-sided tape, side by side with no gaps." }, text: "Cover the whole skin cloth with double-sided tape. Lay the strips side by side, with no gaps between them, and press each one flat. The magnets stick to this tape in the next step, so every dot on the template needs tape over it.", tip: "Keep the strips straight and touching. A gap means a magnet has nothing to hold on to.", need: ["Double-sided tape"], media: { video: "images/1-07a2-v3.mp4", marks: [
           { t: 0, text: "Use double-sided tape" },
           { t: 4.5, text: "Pull out a strip and tear it off" },
           { t: 8.7, text: "Lay it across the skin cloth" },
