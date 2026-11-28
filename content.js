@@ -213,12 +213,13 @@ window.SKINKIT = {
           { t: 15.2, text: "Tape the other edges the same way" },
           { t: 23.7, text: "All four edges fixed, so the sheet cannot move" }
         ] } },
-    { chapter: "m2", shot: "1-07a2", title: "Cover it with double-sided tape", text: "Cover the whole skin cloth with double-sided tape. Lay the strips side by side, with no gaps between them, and press each one flat. The magnets stick to this tape in the next step, so every dot on the template needs tape over it.", tip: "Keep the strips straight and touching. A gap means a magnet has nothing to hold on to.", need: ["Double-sided tape"], media: { video: "images/1-07a2-v1.mp4", marks: [
+    { chapter: "m2", shot: "1-07a2", title: "Cover it with double-sided tape", text: "Cover the whole skin cloth with double-sided tape. Lay the strips side by side, with no gaps between them, and press each one flat. The magnets stick to this tape in the next step, so every dot on the template needs tape over it.", tip: "Keep the strips straight and touching. A gap means a magnet has nothing to hold on to.", need: ["Double-sided tape"], media: { video: "images/1-07a2-v2.mp4", marks: [
           { t: 0, text: "Use double-sided tape" },
-          { t: 4.5, text: "Lay a strip across the skin cloth" },
-          { t: 12.5, text: "Add the next strip right next to it, with no gap" },
-          { t: 22.5, text: "Press every strip flat" },
-          { t: 31.5, text: "The whole sheet is sticky, ready for the magnets" }
+          { t: 4.5, text: "Pull out a strip and tear it off" },
+          { t: 8.7, text: "Lay it across the skin cloth" },
+          { t: 13.7, text: "Add the next strip right next to it, with no gap" },
+          { t: 23.7, text: "Press every strip flat" },
+          { t: 32.7, text: "The whole sheet is sticky, ready for the magnets" }
         ] } },
     { chapter: "m2", shot: "1-07", title: "Place the magnets", text: "Put a magnet on every dot with tweezers. Black dots are one face up. White dots are flipped, so their pole is opposite. You don't need to mark anything: the template shows where each magnet goes.", tip: "Which face is N does not matter. Just keep every black dot the same face up and every white dot flipped.", need: ["Mini magnets", "Tweezers"], media: { video: "images/1-07-v8.mp4", marks: [
           { t: 0, text: "The two rows have opposite poles" },
