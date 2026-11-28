@@ -227,12 +227,11 @@ window.SKINKIT = {
           { t: 13.37, text: "Way 2, by hand: press each magnet onto a dot with your fingers" },
           { t: 25.37, text: "All the magnets in place, every strip facing the same way" }
         ] } },
-    { chapter: "m2", shot: "1-07b", title: "Cut the sheet into strips", text: "Cut the sheet into long strips along the solid lines with a craft knife and ruler, through the skin cloth and the paper together. Then snip each long strip into short strips with scissors and peel the paper off the back of each one. Each wire module uses two strips, one for each end (a Cross uses four).", tip: "", need: [{ name: "Craft knife and ruler", note: "On a cutting mat" }, "Scissors"], media: { video: "images/1-07b-v1.mp4", marks: [
+    { chapter: "m2", shot: "1-07b", title: "Cut the sheet into strips", text: "Cut the sheet into long strips along the solid lines with a craft knife and ruler, through the skin cloth and the paper together. Then snip each long strip into short strips with scissors and peel the paper off the back of each one. Each wire module uses two strips, one for each end (a Cross uses four).", tip: "", need: [{ name: "Craft knife and ruler", note: "On a cutting mat" }, "Scissors"], media: { video: "images/1-07b-v2.mp4", marks: [
           { t: 0, text: "Cut along the lines with a craft knife and ruler" },
-          { t: 9, text: "Lift off a long strip" },
-          { t: 17, text: "Snip it into short strips" },
-          { t: 25, text: "Peel the paper off the back" },
-          { t: 30.5, text: "Short strips ready" }
+          { t: 9, text: "Snip it into short strips" },
+          { t: 17, text: "Peel the paper off the back" },
+          { t: 22.5, text: "Short strips ready" }
         ] } },
     { chapter: "m2", shot: "1-05t", title: "Choose the modules you are going to make", text: "Your magnet strips are ready. Now turn the skin cloth diamonds into wire modules. SkinKit has five types plus a blank one. Choose the ones your design needs; you can also make several at a time. Pick a type to see its steps.", tip: "The arrow sticker shows which way the signal flows. When you lay the pieces out, keep every arrow following the same direction, from input to output.", choices: [
         { id: "flat", name: "Flat", image: "images/wire-flat.jpg", go: "1-05c", text: "No flap. The slimmest connection, for flat, smooth spots on the body." },
