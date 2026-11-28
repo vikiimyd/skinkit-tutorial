@@ -235,14 +235,13 @@ window.SKINKIT = {
           { t: 10, text: "Press it down over every magnet" },
           { t: 18, text: "The magnets are sealed in and cannot fall off" }
         ] } },
-    { chapter: "m2", shot: "1-07b", title: "Cut the sheet into strips", text: "Cut the sheet into long strips along the solid lines with a craft knife and ruler, through the skin cloth and the paper together. Then snip each long strip into short strips with scissors, one at a time. Hold the long strip firmly in your other hand while you cut, so it does not shift and every short strip comes out the same size. Peel the paper off the back of each one. Each wire module uses two strips, one for each end (a Cross uses four).", callout: "If you placed the magnets exactly as the template shows, you end up with the same number of black-dot strips and white-dot strips: 64 of each from a full sheet.", tip: "", need: [{ name: "Craft knife and ruler", note: "On a cutting mat" }, "Scissors"], media: { video: "images/1-07b-v6.mp4", marks: [
-          { t: 0, text: "Cut along one side of a row with a craft knife and ruler" },
-          { t: 9, text: "Then cut the other side" },
-          { t: 13, text: "A long strip, cut on both sides" },
-          { t: 16, text: "Hold the strip firmly in one hand and snip off one short strip" },
-          { t: 23, text: "Snip the next one, keeping a tight grip so it doesn't shift" },
-          { t: 38, text: "Peel the paper off the back" },
-          { t: 43.5, text: "Short strips ready: as many black-dot strips as white-dot strips" }
+    { chapter: "m2", shot: "1-07b", title: "Cut the sheet into strips", text: "Cut the sheet into long strips along the solid lines with a craft knife and ruler, through the skin cloth and the paper together. Then snip each long strip into short strips with scissors, one at a time. Hold the long strip firmly in your other hand while you cut, so it does not shift and every short strip comes out the same size. Peel the paper off the back of each one. Each wire module uses two strips, one for each end (a Cross uses four).", callout: "If you placed the magnets exactly as the template shows, you end up with the same number of black-dot strips and white-dot strips: 64 of each from a full sheet.", tip: "", need: [{ name: "Craft knife and ruler", note: "On a cutting mat" }, "Scissors"], media: { video: "images/1-07b-v7.mp4", marks: [
+          { t: 0, text: "Cut along the lines with a craft knife and ruler" },
+          { t: 9, text: "A long strip of magnets" },
+          { t: 12, text: "Hold the strip firmly in one hand and snip off one short strip" },
+          { t: 19, text: "Snip the next one, keeping a tight grip so it doesn't shift" },
+          { t: 34, text: "Peel the paper off the back" },
+          { t: 39.5, text: "Short strips ready: as many black-dot strips as white-dot strips" }
         ] } },
     { chapter: "m2", shot: "1-05t", title: "Choose the modules you are going to make", text: "Your magnet strips are ready. Now turn the skin cloth diamonds into wire modules. SkinKit has five types plus a blank one. Choose the ones your design needs; you can also make several at a time. Pick a type to see its steps.", tip: "The arrow sticker shows which way the signal flows. When you lay the pieces out, keep every arrow following the same direction, from input to output.", choices: [
         { id: "flat", name: "Flat", image: "images/wire-flat.jpg", go: "1-05c", text: "No flap. The slimmest connection, for flat, smooth spots on the body." },
