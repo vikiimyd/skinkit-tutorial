@@ -175,25 +175,25 @@ window.SKINKIT = {
           { label: "Scissors", text: "For cutting the stabilizer to the size of the paper.", x: 74, y: 16, w: 12, h: 51 }
         ]
       } },
-    { chapter: "m1", shot: "1-02", title: "Add adhesive to two tattoo papers", text: "Take two sheets of temporary tattoo paper. On the shiny silicone side of each, apply the double-sided adhesive sheet that comes in the package. You end up with two identical sheets, each with adhesive on its shiny side.", tip: "", need: ["Temporary tattoo paper", { name: "Adhesive sheets", note: "From the tattoo paper package", image: "images/mat-adhesive.jpg" }, "Plastic scraper"], media: { video: "images/1-02-v5.mp4", marks: [
+    { chapter: "m1", shot: "1-02", title: "Add adhesive to two tattoo papers", text: "Take two sheets of temporary tattoo paper. On the shiny silicone side of each, apply the double-sided adhesive sheet that comes in the package. You end up with two identical sheets, each with adhesive on its shiny side.", tip: "", need: ["Temporary tattoo paper", { name: "Adhesive sheets", note: "From the tattoo paper package", image: "images/mat-adhesive.jpg" }, "Plastic scraper"], media: { video: "images/1-02-v7.mp4", marks: [
           { t: 0, text: "Peel the backing off the adhesive sheet" },
-          { t: 4.5, text: "Lay it on the shiny side of the tattoo paper" },
-          { t: 10.5, text: "Scrape out the bubbles" },
-          { t: 13.9, text: "Repeat on the second sheet" }
+          { t: 4.33, text: "Lay it on the shiny side of the tattoo paper" },
+          { t: 10.17, text: "Scrape out the bubbles" },
+          { t: 13.3, text: "Repeat on the second sheet" }
         ] } },
-    { chapter: "m1", shot: "1-03", title: "Sandwich the stabilizer", text: "Cut a piece of water-soluble stabilizer the same size as the paper. Stick one tattoo paper on each side of it, adhesive facing in. Press out any bubbles.", tip: "Press from the center outward. Bubbles weaken the layers.", need: [{ name: "The two tattoo papers from the last step", image: "images/mat-tattoo-paper.jpg" }, "Water-soluble stabilizer", "Scissors", "Plastic scraper"], media: { video: "images/1-03-v5.mp4", marks: [
+    { chapter: "m1", shot: "1-03", title: "Sandwich the stabilizer", text: "Cut a piece of water-soluble stabilizer the same size as the paper. Stick one tattoo paper on each side of it, adhesive facing in. Press out any bubbles.", tip: "Press from the center outward. Bubbles weaken the layers.", need: [{ name: "The two tattoo papers from the last step", image: "images/mat-tattoo-paper.jpg" }, "Water-soluble stabilizer", "Scissors", "Plastic scraper"], media: { video: "images/1-03-v7.mp4", marks: [
           { t: 0, text: "Lay the first tattoo paper on the stabilizer, adhesive side down" },
-          { t: 5.9, text: "Press out the bubbles" },
-          { t: 8.65, text: "Flip it over" },
-          { t: 10.9, text: "Add the second tattoo paper on the other side" },
-          { t: 17.4, text: "Press out the bubbles again" }
+          { t: 5.87, text: "Press out the bubbles" },
+          { t: 8.42, text: "Flip it over" },
+          { t: 10.43, text: "Add the second tattoo paper on the other side" },
+          { t: 16.73, text: "Press out the bubbles again" }
         ] } },
-    { chapter: "m1", shot: "1-04", title: "Peel and dry", text: "Wet both sides with water. The paper backings will lift off easily. Let it dry for a few days. This is your skin cloth. Repeat Steps 2 to 4 to make the second sheet.", tip: "", need: ["Water", "Foam brush"], media: { video: "images/1-04-v5.mp4", marks: [
+    { chapter: "m1", shot: "1-04", title: "Peel and dry", text: "Wet both sides with water. The paper backings will lift off easily. Let it dry for a few days. This is your skin cloth. Repeat Steps 2 to 4 to make the second sheet.", tip: "", need: ["Water", "Foam brush"], media: { video: "images/1-04-v7.mp4", marks: [
           { t: 0, text: "Wet the paper backing" },
-          { t: 5.5, text: "Flip it over" },
-          { t: 7.6, text: "Wet the other side" },
-          { t: 12, text: "Peel the backing papers off slowly" },
-          { t: 21.2, text: "Let it dry for a few days" }
+          { t: 5.43, text: "Flip it over" },
+          { t: 7.37, text: "Wet the other side" },
+          { t: 11.6, text: "Peel the backing papers off slowly" },
+          { t: 20.67, text: "Let it dry for a few days" }
         ] } },
     { chapter: "m1", shot: "1-04c", title: "Cut it into diamonds", callout: "One sheet is for cutting. Save the other sheet whole for the next stage.", text: "Load one dry sheet of skin cloth into an electronic cutting machine and cut it with our cut file, the template for the diamond shape. Every piece then fits the others. The saved sheet holds the magnets in Make the wire modules.", tip: "The diamonds have 4 cm sides and edges that fit into each other like a puzzle.", need: ["Electronic cutting machine"], media: null },
     { chapter: "m2", shot: "1-05m", title: "Gather your materials", text: "Lay out everything below. First you make the magnet strips, which every type of wire module uses.", materials: "modules", tip: "", media: {
@@ -207,33 +207,33 @@ window.SKINKIT = {
           { item: "Tweezers", x: 8.3, y: 8.5, w: 28.4, h: 8 }
         ]
       } },
-    { chapter: "m2", shot: "1-07a", title: "Lay the skin cloth over the template", text: "Print the magnet template on US Letter paper at 100% (actual size, not Fit to page). Lay your second skin cloth sheet on top of it. Skin cloth is see-through, so the pattern shows. Then fix all four edges in place with single-sided tape, so the sheet cannot slide while you work on it.", tip: "One sheet holds 64 black and 64 white short strips, the magnets for up to 64 wire modules (fewer if you make Cross), so you place them all in one go.", need: ["Second skin cloth sheet", "Magnet template", "Single-sided tape"], media: { video: "images/1-07a-v3.mp4", marks: [
+    { chapter: "m2", shot: "1-07a", title: "Lay the skin cloth over the template", text: "Print the magnet template on US Letter paper at 100% (actual size, not Fit to page). Lay your second skin cloth sheet on top of it. Skin cloth is see-through, so the pattern shows. Then fix all four edges in place with single-sided tape, so the sheet cannot slide while you work on it.", tip: "One sheet holds 64 black and 64 white short strips, the magnets for up to 64 wire modules (fewer if you make Cross), so you place them all in one go.", need: ["Second skin cloth sheet", "Magnet template", "Single-sided tape"], media: { video: "images/1-07a-v4.mp4", marks: [
           { t: 0, text: "Lay the skin cloth on the template" },
           { t: 8.7, text: "Fix one edge with single-sided tape" },
           { t: 15.2, text: "Tape the other edges the same way" },
           { t: 18, text: "All four edges fixed, so the sheet cannot move" }
         ] } },
-    { chapter: "m2", shot: "1-07a2", title: "Cover it with double-sided tape", callout: "Two tapes, two jobs: single-sided tape around the edges holds the sheet still, and double-sided tape over the whole sheet holds the magnets.", figure: { image: "images/tape-layers-v1.png", alt: "Left: the skin cloth on the template, with single-sided tape on all four edges. Right: the same sheet covered with strips of double-sided tape, side by side with no gaps." }, text: "Cover the whole skin cloth with double-sided tape. Lay the strips side by side, with no gaps between them, and press each one flat. The magnets stick to this tape in the next step, so every dot on the template needs tape over it.", tip: "Keep the strips straight and touching. A gap means a magnet has nothing to hold on to.", need: ["Double-sided tape"], media: { video: "images/1-07a2-v4.mp4", marks: [
+    { chapter: "m2", shot: "1-07a2", title: "Cover it with double-sided tape", callout: "Two tapes, two jobs: single-sided tape around the edges holds the sheet still, and double-sided tape over the whole sheet holds the magnets.", figure: { image: "images/tape-layers-v1.png", alt: "Left: the skin cloth on the template, with single-sided tape on all four edges. Right: the same sheet covered with strips of double-sided tape, side by side with no gaps." }, text: "Cover the whole skin cloth with double-sided tape. Lay the strips side by side, with no gaps between them, and press each one flat. The magnets stick to this tape in the next step, so every dot on the template needs tape over it.", tip: "Keep the strips straight and touching. A gap means a magnet has nothing to hold on to.", need: ["Double-sided tape"], media: { video: "images/1-07a2-v5.mp4", marks: [
           { t: 0, text: "Use double-sided tape" },
           { t: 4.5, text: "Pull out a strip and tear it off" },
           { t: 8.7, text: "Lay it across the skin cloth and press it flat" },
           { t: 18.2, text: "Keep adding strips side by side until the skin cloth is covered" },
           { t: 27.2, text: "The whole sheet is sticky, ready for the magnets" }
         ] } },
-    { chapter: "m2", shot: "1-07", title: "Place the magnets", callout: "Every magnet in a strip must face the same way. All the magnets on black dots go the same face up, and all the magnets on white dots go flipped. If even one is the wrong way round, the module will not click on.", text: "Put a magnet on every dot. You can do it in two ways, so use whichever feels easier. With tweezers: pull one magnet off the stack and set it down on a dot. By hand: pick a magnet off the stack with your fingers and press it onto a dot. Black dots are one face up. White dots are flipped, so their pole is opposite. You don't need to mark anything: the template shows where each magnet goes.", tip: "An easy way to keep them the same: always take the magnet from the same end of the stack and put it down without turning it over. Which face is N does not matter.", need: ["Mini magnets", { name: "Tweezers (optional)", note: "Or use your fingers", image: "images/mat-tweezers-3.jpg" }], media: { video: "images/1-07-v11.mp4", marks: [
+    { chapter: "m2", shot: "1-07", title: "Place the magnets", callout: "Every magnet in a strip must face the same way. All the magnets on black dots go the same face up, and all the magnets on white dots go flipped. If even one is the wrong way round, the module will not click on.", text: "Put a magnet on every dot. You can do it in two ways, so use whichever feels easier. With tweezers: pull one magnet off the stack and set it down on a dot. By hand: pick a magnet off the stack with your fingers and press it onto a dot. Black dots are one face up. White dots are flipped, so their pole is opposite. You don't need to mark anything: the template shows where each magnet goes.", tip: "An easy way to keep them the same: always take the magnet from the same end of the stack and put it down without turning it over. Which face is N does not matter.", need: ["Mini magnets", { name: "Tweezers (optional)", note: "Or use your fingers", image: "images/mat-tweezers-3.jpg" }], media: { video: "images/1-07-v12.mp4", marks: [
           { t: 0, text: "The two rows have opposite poles" },
           { t: 4.77, text: "Way 1, with tweezers: pull a magnet off the stack" },
           { t: 8.77, text: "Set it down on a dot" },
           { t: 13.37, text: "Way 2, by hand: press each magnet onto a dot with your fingers" },
           { t: 25.37, text: "All the magnets in place, every strip facing the same way" }
         ] } },
-    { chapter: "m2", shot: "1-07s", title: "Cover the magnets with tape", text: "Lay single-sided tape over the rows of magnets and press it down firmly over every one. The tape seals the magnets in, so none fall off when you cut the sheet apart. Trim any tape that hangs over the edge of the sheet.", tip: "Press around each magnet with your fingertip so the tape hugs it closely.", need: ["Single-sided tape", "Scissors"], media: { video: "images/1-07s-v1.mp4", marks: [
+    { chapter: "m2", shot: "1-07s", title: "Cover the magnets with tape", text: "Lay single-sided tape over the rows of magnets and press it down firmly over every one. The tape seals the magnets in, so none fall off when you cut the sheet apart. Trim any tape that hangs over the edge of the sheet.", tip: "Press around each magnet with your fingertip so the tape hugs it closely.", need: ["Single-sided tape", "Scissors"], media: { video: "images/1-07s-v2.mp4", marks: [
           { t: 0, text: "Lay single-sided tape over the rows of magnets" },
           { t: 10, text: "Press it down over every magnet" },
           { t: 18, text: "Trim the extra tape at the edge" },
           { t: 24, text: "The magnets are sealed in and cannot fall off" }
         ] } },
-    { chapter: "m2", shot: "1-07b", title: "Cut the sheet into strips", text: "Cut the sheet into long strips along the solid lines with a craft knife and ruler, through the skin cloth and the paper together. Then snip each long strip into short strips with scissors, one at a time. Hold the long strip firmly in your other hand while you cut, so it does not shift and every short strip comes out the same size. Peel the paper off the back of each one. Each wire module uses two strips, one for each end (a Cross uses four).", callout: "If you placed the magnets exactly as the template shows, you end up with the same number of black-dot strips and white-dot strips: 64 of each from a full sheet.", tip: "", need: [{ name: "Craft knife and ruler", note: "On a cutting mat" }, "Scissors"], media: { video: "images/1-07b-v5.mp4", marks: [
+    { chapter: "m2", shot: "1-07b", title: "Cut the sheet into strips", text: "Cut the sheet into long strips along the solid lines with a craft knife and ruler, through the skin cloth and the paper together. Then snip each long strip into short strips with scissors, one at a time. Hold the long strip firmly in your other hand while you cut, so it does not shift and every short strip comes out the same size. Peel the paper off the back of each one. Each wire module uses two strips, one for each end (a Cross uses four).", callout: "If you placed the magnets exactly as the template shows, you end up with the same number of black-dot strips and white-dot strips: 64 of each from a full sheet.", tip: "", need: [{ name: "Craft knife and ruler", note: "On a cutting mat" }, "Scissors"], media: { video: "images/1-07b-v6.mp4", marks: [
           { t: 0, text: "Cut along one side of a row with a craft knife and ruler" },
           { t: 9, text: "Then cut the other side" },
           { t: 13, text: "A long strip, cut on both sides" },
@@ -262,7 +262,7 @@ window.SKINKIT = {
       "double-flaps": "1 white + 1 black. White on the input flap, black on the output flap. Both flip when the flaps fold.",
       "cross": "2 white + 2 black, one per arm: white on the input arms, black on the output arms. The arms fold, which flips them."
     }, tip: "", need: ["Skin cloth diamonds"], mediaByType: {
-        cross: { video: "images/1-07c-cross-v1.mp4", marks: [
+        cross: { video: "images/1-07c-cross-v2.mp4", marks: [
           { t: 0, text: "Peel the backing off two strips" },
           { t: 9, text: "Press them onto the middle of the diamond" },
           { t: 17.5, text: "Strips in place" }
@@ -273,7 +273,7 @@ window.SKINKIT = {
     { chapter: "m2", shot: "1-05", title: "Add the three lines", text: "Peel the backing off a strip of conductive fabric tape. Stick it across the diamond so it covers one magnet at each end, and fold each end around the edge of the flap. Repeat twice more for three lines: power, ground and signal.", forType: {
       "double-flaps": "Run each line from one flap across to the other."
     }, tip: "", need: ["Skin cloth diamonds", "Conductive fabric tape", "Scissors"], mediaByType: {
-        cross: { video: "images/1-05-cross-v1.mp4", marks: [
+        cross: { video: "images/1-05-cross-v2.mp4", marks: [
           { t: 0, text: "Lay a strip of conductive tape across the magnets" },
           { t: 5.5, text: "Press it flat, then add the next line" },
           { t: 15, text: "Three lines" },
@@ -290,7 +290,7 @@ window.SKINKIT = {
           { t: 20, text: "That's one line" },
           { t: 22, text: "Repeat twice more for three lines" }
         ] } },
-    { chapter: "m2", shot: "1-05x", onlyFor: ["cross"], title: "Test the lines", text: "A Cross has six lines that cross each other, so check each one before you use it. Set a multimeter to continuity, touch one probe to each end of a line, and check that the meter responds. Test every line, in both directions.", tip: "If a line does not connect, press the tape down firmly again or replace that strip.", need: [{ name: "Multimeter", note: "Set to continuity" }], media: { video: "images/1-05x-test-v1.mp4", marks: [
+    { chapter: "m2", shot: "1-05x", onlyFor: ["cross"], title: "Test the lines", text: "A Cross has six lines that cross each other, so check each one before you use it. Set a multimeter to continuity, touch one probe to each end of a line, and check that the meter responds. Test every line, in both directions.", tip: "If a line does not connect, press the tape down firmly again or replace that strip.", need: [{ name: "Multimeter", note: "Set to continuity" }], media: { video: "images/1-05x-test-v2.mp4", marks: [
           { t: 0, text: "Turn the multimeter to continuity" },
           { t: 5, text: "Touch the probes to both ends of a line" },
           { t: 12, text: "Test every line, in both directions" }
@@ -308,7 +308,7 @@ window.SKINKIT = {
         ]
       } },
     { chapter: "u1", shot: "1-06", title: "Meet the modules", text: "There are 16 circuit modules, and each color is a different kind of job. Yellow senses, blue changes the signal, white acts, and red powers the circuit. Arrows printed on each module show which way the signal goes. You can use ready-made modules or make your own. Tap a color below to see only that kind.", tip: "", need: ["Circuit modules"], block: "modules", media: false },
-    { chapter: "u1", shot: "1-06c", title: "How the modules connect", text: "A circuit module sits across two wire modules. Magnets do all the joining, so nothing is sewn or soldered, and every piece comes apart again.", block: "connect", tip: "", media: { video: "images/1-06c-v1.mp4", marks: [
+    { chapter: "u1", shot: "1-06c", title: "How the modules connect", text: "A circuit module sits across two wire modules. Magnets do all the joining, so nothing is sewn or soldered, and every piece comes apart again.", block: "connect", tip: "", media: { video: "images/1-06c-v2.mp4", marks: [
           { t: 0, text: "Bring two wire modules edge to edge" },
           { t: 7, text: "Lay the circuit module across both" },
           { t: 13.5, text: "The magnets click it into place" },
@@ -320,7 +320,7 @@ window.SKINKIT = {
     { chapter: "u2", shot: "2-03", title: "Add a sensor", text: "Put a Proximity sensor between the power and the LED. Now the LED only lights up when something comes close to the sensor.", tip: "", need: [{ name: "A Proximity module", image: "images/mat-circuit-modules.jpg" }, "Wire modules"], media: null },
     { chapter: "u2", shot: "2-04", title: "Add a modifier", text: "Put a Blink module between the sensor and the LED. Now the LED blinks when something comes close. Swap modules or change their order to see what else you can make.", tip: "Nothing happens? Check every arrow points the same way and the magnets are snapped together.", need: [{ name: "A Blink module", image: "images/mat-circuit-modules.jpg" }, "Wire modules"], media: null },
     { chapter: "u3", shot: "3-01", title: "Decide where to wear it", text: "Where on your body will it go? Is that spot flat or curved? How many modules will you use? What shape fits that spot best?", tip: "Forearm and wrist are good first choices: easy to reach and easy to see.", media: null },
-    { chapter: "u3", shot: "3-02", title: "Lay out the wire modules", text: "Fit the diamond wire modules together into the shape you want. Use the cross-shaped piece to turn a corner or split the circuit in two, and blank pieces for decoration.", tip: "", need: ["Wire modules"], media: { video: "images/3-02-v1.mp4", marks: [
+    { chapter: "u3", shot: "3-02", title: "Lay out the wire modules", text: "Fit the diamond wire modules together into the shape you want. Use the cross-shaped piece to turn a corner or split the circuit in two, and blank pieces for decoration.", tip: "", need: ["Wire modules"], media: { video: "images/3-02-v2.mp4", marks: [
           { t: 0, text: "Fold a flap onto the next module" },
           { t: 6, text: "The magnets click together" },
           { t: 13.5, text: "Add the next one" },
