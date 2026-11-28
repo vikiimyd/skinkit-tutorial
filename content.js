@@ -131,7 +131,7 @@ window.SKINKIT = {
       { name: "Scissors", note: "For cutting the tape and the magnet sheet into strips." },
       { name: "Double-sided tape", note: "Covers the second skin cloth sheet, and cut into small triangles for the corners of each diamond.", image: "images/mat-tape-roll-2.jpg" },
       { name: "Tweezers", note: "For placing and lining up the tiny magnets.", image: "images/mat-tweezers-3.jpg" },
-      { name: "Masking or washi tape", note: "Holds the skin cloth sheet still on the template." }
+      { name: "Single-sided tape", note: "Clear tape, like Scotch tape. Holds the skin cloth sheet still on the template." }
     ],
     use: [
       { name: "Circuit modules", note: "The colored blocks, 2 × 2 cm each.", image: "images/mat-circuit-modules.jpg" },
@@ -207,7 +207,7 @@ window.SKINKIT = {
           { item: "Tweezers", x: 8.3, y: 8.5, w: 28.4, h: 8 }
         ]
       } },
-    { chapter: "m2", shot: "1-07a", title: "Lay the skin cloth over the template", text: "Cover one side of your second skin cloth sheet with double-sided tape. Print the magnet template on US Letter paper at 100% (actual size, not Fit to page), lay the skin cloth over it with the tape side up, and tape all four edges down with masking or washi tape so it cannot move. Skin cloth is see-through, so the pattern shows.", tip: "One sheet holds 64 black and 64 white short strips, the magnets for up to 64 wire modules (fewer if you make Cross), so you place them all in one go.", need: ["Second skin cloth sheet", "Double-sided tape", "Magnet template", "Masking or washi tape"], media: { video: "images/1-07a-v1.mp4", marks: [
+    { chapter: "m2", shot: "1-07a", title: "Lay the skin cloth over the template", text: "Cover one side of your second skin cloth sheet with double-sided tape. Print the magnet template on US Letter paper at 100% (actual size, not Fit to page), lay the skin cloth over it with the tape side up, and tape all four edges down with single-sided tape so it cannot move. Skin cloth is see-through, so the pattern shows.", tip: "One sheet holds 64 black and 64 white short strips, the magnets for up to 64 wire modules (fewer if you make Cross), so you place them all in one go.", need: ["Second skin cloth sheet", "Double-sided tape", "Magnet template", "Single-sided tape"], media: { video: "images/1-07a-v1.mp4", marks: [
           { t: 0, text: "Lay the skin cloth over the template" },
           { t: 8.7, text: "Tape the edges down" },
           { t: 15.2, text: "Tape all four edges" },
