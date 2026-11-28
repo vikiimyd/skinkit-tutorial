@@ -267,9 +267,9 @@ window.SKINKIT = {
           { t: 9, text: "Press them onto the middle of the diamond" },
           { t: 17.5, text: "Strips in place" }
         ] },
-        flat: { video: "images/1-07c-flat-v1.mp4", marks: [
-          { t: 0, text: "Line the strips up with the guide" },
-          { t: 12, text: "Press one strip at each end" }
+        flat: { video: "images/1-07c-flat-v2.mp4", marks: [
+          { t: 0, text: "Stick one strip at one end of the diamond" },
+          { t: 4.7, text: "Then one at the other end" }
         ] }
       }, media: { video: "images/1-07c-v1.mp4", marks: [
           { t: 0, text: "Stick a strip at each end of the diamond" }
