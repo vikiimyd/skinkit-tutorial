@@ -335,7 +335,9 @@
 
   // ---------- Part 2: choose a path ----------
   const PATHS = ["make", "use"];
-  const stepsOf = (path) => K.steps.filter((s) => chapterById[s.chapter] && chapterById[s.chapter].path === path);
+  // onlyFor: a step that only some wire module types need (e.g. testing a Cross's lines)
+  const stepsOf = (path) => K.steps.filter((s) => chapterById[s.chapter] && chapterById[s.chapter].path === path &&
+    (!s.onlyFor || s.onlyFor.includes(moduleType)));
   const chaptersOf = (path) => K.chapters.filter((c) => c.path === path);
 
   function renderChooser() {
@@ -377,7 +379,9 @@
     const i = Math.max(0, Math.min(steps.length - 1, n - 1));
     const s = steps[i];
     // Wire module types other than the one filmed get a blank video box on the steps that differ by type
-    const otherType = !!(s.forType && K.wireBase && moduleType !== K.wireBase);
+    // mediaByType: { cross: {video, marks}, ... } gives a type its own clip
+    const typeMedia = s.mediaByType && s.mediaByType[moduleType];
+    const otherType = !typeMedia && !!(s.forType && K.wireBase && moduleType !== K.wireBase);
     const typeKey = s.forType ? moduleType : "";
     const changed = cur.path !== path || cur.i !== i || cur.type !== typeKey;
     cur.path = path;
@@ -392,7 +396,7 @@
     if (changed) {
       document.querySelectorAll("#sk-root .sk-step > .sk-pop").forEach((n) => n.remove());
       $("sk-step-media").hidden = s.media === false;
-      const media = otherType && s.media && s.media.video ? null : s.media;
+      const media = typeMedia || (otherType && s.media && s.media.video ? null : s.media);
       const typeName = otherType ? (moduleTypes.find((t) => t.id === moduleType) || {}).name : "";
       renderMedia($("sk-step-media"), media, otherType ? typeName : "Clip " + s.shot, otherType ? "Video coming soon" : "Video goes here", s.title);
       if (media && media.image && media.hotspots) addHotspots($("sk-step-media"), media.hotspots, path);
