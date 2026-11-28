@@ -207,11 +207,11 @@ window.SKINKIT = {
           { item: "Tweezers", x: 8.3, y: 8.5, w: 28.4, h: 8 }
         ]
       } },
-    { chapter: "m2", shot: "1-07a", title: "Lay the skin cloth over the template", text: "Cover one side of your second skin cloth sheet with double-sided tape. Print the magnet template on US Letter paper at 100% (actual size, not Fit to page), lay the skin cloth over it with the tape side up, and tape all four edges down with single-sided tape so it cannot move. Skin cloth is see-through, so the pattern shows.", tip: "One sheet holds 64 black and 64 white short strips, the magnets for up to 64 wire modules (fewer if you make Cross), so you place them all in one go.", need: ["Second skin cloth sheet", "Double-sided tape", "Magnet template", "Single-sided tape"], media: { video: "images/1-07a-v1.mp4", marks: [
-          { t: 0, text: "Lay the skin cloth over the template" },
-          { t: 8.7, text: "Tape the edges down" },
-          { t: 15.2, text: "Tape all four edges" },
-          { t: 24.2, text: "Ready for the magnets" }
+    { chapter: "m2", shot: "1-07a", title: "Lay the skin cloth over the template", text: "Print the magnet template on US Letter paper at 100% (actual size, not Fit to page). Cover one side of your second skin cloth sheet with double-sided tape. Lay the skin cloth on the template with the tape side up. Skin cloth is see-through, so the pattern shows. Then fix all four edges in place with single-sided tape, so the sheet cannot slide while you place the magnets.", tip: "One sheet holds 64 black and 64 white short strips, the magnets for up to 64 wire modules (fewer if you make Cross), so you place them all in one go.", need: ["Second skin cloth sheet", "Double-sided tape", "Magnet template", "Single-sided tape"], media: { video: "images/1-07a-v1.mp4", marks: [
+          { t: 0, text: "Lay the skin cloth on the template, tape side up" },
+          { t: 8.7, text: "Fix one edge with single-sided tape" },
+          { t: 15.2, text: "Tape the other three edges the same way" },
+          { t: 24.2, text: "All four edges fixed, so the sheet cannot move" }
         ] } },
     { chapter: "m2", shot: "1-07", title: "Place the magnets", text: "Put a magnet on every dot with tweezers. Black dots are one face up. White dots are flipped, so their pole is opposite. You don't need to mark anything: the template shows where each magnet goes.", tip: "Which face is N does not matter. Just keep every black dot the same face up and every white dot flipped.", need: ["Mini magnets", "Tweezers"], media: { video: "images/1-07-v8.mp4", marks: [
           { t: 0, text: "The two rows have opposite poles" },
