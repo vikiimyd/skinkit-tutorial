@@ -266,10 +266,6 @@ window.SKINKIT = {
           { t: 0, text: "Peel the backing off two strips" },
           { t: 9, text: "Press them onto the middle of the diamond" },
           { t: 17.5, text: "Strips in place" }
-        ] },
-        flat: { video: "images/1-07c-flat-v2.mp4", marks: [
-          { t: 0, text: "Stick one strip at one end of the diamond" },
-          { t: 4.7, text: "Then one at the other end" }
         ] }
       }, media: { video: "images/1-07c-v1.mp4", marks: [
           { t: 0, text: "Stick a strip at each end of the diamond" }
@@ -285,12 +281,6 @@ window.SKINKIT = {
           { t: 22.7, text: "Run three lines the other way for the other arms" },
           { t: 32.7, text: "Fold those arms under too" },
           { t: 40.7, text: "Finished Cross" }
-        ] },
-        flat: { video: "images/1-05-flat-v1.mp4", marks: [
-          { t: 0, text: "Stick a line across, over a magnet at each end" },
-          { t: 6.5, text: "Trim the ends" },
-          { t: 14.5, text: "Fold each end around the edge" },
-          { t: 24.5, text: "Three lines" }
         ] }
       }, media: { video: "images/1-05-v3.mp4", marks: [
           { t: 0, text: "Peel the backing off a strip of conductive tape" },
