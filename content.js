@@ -255,7 +255,13 @@ window.SKINKIT = {
           { t: 8.2, text: "Stick a triangle on each corner of the diamond" },
           { t: 19.3, text: "Leave the backing on for now" }
         ] } },
-    { chapter: "m2", shot: "1-07c", title: "Stick the strips on", callout: "A flat end takes black at the input and white at the output. A flap flips over when it folds, so it takes the opposite colour: white on an input flap, black on an output flap.", figure: { image: "images/flap-fold-v1.png", alt: "Flap-in, open and then folded under: the white magnets on the flap turn over and act as black, where a flat end's black magnets sit." }, text: "Stick one strip at each end of the diamond, with its plain edge (no red marks) along the edge of the inner square: on a flap the strip covers the flap, on a flat end it sits just inside the square. The red arrows on the template show the way the signal flows.", forType: {
+    { chapter: "m2", shot: "1-07c", title: "Stick the strips on", figureByType: {
+        "flat": { image: "images/template-flat.png", alt: "Flat on the template: a black strip just inside the square at the input end, a white strip just inside the square at the output end." },
+        "flap-in": { image: "images/template-flap-in.png", alt: "Flap-in on the template: white strip on the input flap, white strip just inside the square at the output end." },
+        "flap-out": { image: "images/template-flap-out.png", alt: "Flap-out on the template: black strip just inside the square at the input end, black strip on the output flap." },
+        "double-flaps": { image: "images/template-double-flaps.png", alt: "Double flaps on the template: white strip on the input flap, black strip on the output flap." },
+        "cross": { image: "images/template-cross.png", alt: "Cross on the template: one strip per arm, white on the two input arms, black on the two output arms." }
+      }, callout: "A flat end takes black at the input and white at the output. A flap flips over when it folds, so it takes the opposite colour: white on an input flap, black on an output flap.", figure: { image: "images/flap-fold-v1.png", alt: "Flap-in, open and then folded under: the white magnets on the flap turn over and act as black, where a flat end's black magnets sit." }, text: "Stick one strip at each end of the diamond, with its plain edge (no red marks) along the edge of the inner square: on a flap the strip covers the flap, on a flat end it sits just inside the square. The red arrows on the template show the way the signal flows.", forType: {
       "flat": "1 black + 1 white. Both ends are flat: black just inside the square at the input end, white just inside the square at the output end.",
       "flap-in": "2 white. White on the input flap (it flips when the flap folds), white just inside the square at the output end.",
       "flap-out": "2 black. Black just inside the square at the input end, black on the output flap (it flips when the flap folds).",
