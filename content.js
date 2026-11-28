@@ -207,11 +207,11 @@ window.SKINKIT = {
           { item: "Tweezers", x: 8.3, y: 8.5, w: 28.4, h: 8 }
         ]
       } },
-    { chapter: "m2", shot: "1-07a", title: "Lay the skin cloth over the template", text: "Print the magnet template on US Letter paper at 100% (actual size, not Fit to page). Lay your second skin cloth sheet on top of it. Skin cloth is see-through, so the pattern shows. Then fix all four edges in place with single-sided tape, so the sheet cannot slide while you work on it.", tip: "One sheet holds 64 black and 64 white short strips, the magnets for up to 64 wire modules (fewer if you make Cross), so you place them all in one go.", need: ["Second skin cloth sheet", "Magnet template", "Single-sided tape"], media: { video: "images/1-07a-v2.mp4", marks: [
+    { chapter: "m2", shot: "1-07a", title: "Lay the skin cloth over the template", text: "Print the magnet template on US Letter paper at 100% (actual size, not Fit to page). Lay your second skin cloth sheet on top of it. Skin cloth is see-through, so the pattern shows. Then fix all four edges in place with single-sided tape, so the sheet cannot slide while you work on it.", tip: "One sheet holds 64 black and 64 white short strips, the magnets for up to 64 wire modules (fewer if you make Cross), so you place them all in one go.", need: ["Second skin cloth sheet", "Magnet template", "Single-sided tape"], media: { video: "images/1-07a-v3.mp4", marks: [
           { t: 0, text: "Lay the skin cloth on the template" },
           { t: 8.7, text: "Fix one edge with single-sided tape" },
           { t: 15.2, text: "Tape the other edges the same way" },
-          { t: 23.7, text: "All four edges fixed, so the sheet cannot move" }
+          { t: 18, text: "All four edges fixed, so the sheet cannot move" }
         ] } },
     { chapter: "m2", shot: "1-07a2", title: "Cover it with double-sided tape", callout: "Two tapes, two jobs: single-sided tape around the edges holds the sheet still, and double-sided tape over the whole sheet holds the magnets.", figure: { image: "images/tape-layers-v1.png", alt: "Left: the skin cloth on the template, with single-sided tape on all four edges. Right: the same sheet covered with strips of double-sided tape, side by side with no gaps." }, text: "Cover the whole skin cloth with double-sided tape. Lay the strips side by side, with no gaps between them, and press each one flat. The magnets stick to this tape in the next step, so every dot on the template needs tape over it.", tip: "Keep the strips straight and touching. A gap means a magnet has nothing to hold on to.", need: ["Double-sided tape"], media: { video: "images/1-07a2-v3.mp4", marks: [
           { t: 0, text: "Use double-sided tape" },
