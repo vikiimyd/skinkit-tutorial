@@ -221,11 +221,11 @@ window.SKINKIT = {
           { t: 23.7, text: "Press every strip flat" },
           { t: 32.7, text: "The whole sheet is sticky, ready for the magnets" }
         ] } },
-    { chapter: "m2", shot: "1-07", title: "Place the magnets", text: "Put a magnet on every dot with tweezers. Black dots are one face up. White dots are flipped, so their pole is opposite. You don't need to mark anything: the template shows where each magnet goes.", tip: "Which face is N does not matter. Just keep every black dot the same face up and every white dot flipped.", need: ["Mini magnets", "Tweezers"], media: { video: "images/1-07-v10.mp4", marks: [
+    { chapter: "m2", shot: "1-07", title: "Place the magnets", text: "Put a magnet on every dot. You can do it in two ways, so use whichever feels easier. With tweezers: pull one magnet off the stack and set it down on a dot. By hand: pick a magnet off the stack with your fingers and press it onto a dot. Black dots are one face up. White dots are flipped, so their pole is opposite. You don't need to mark anything: the template shows where each magnet goes.", tip: "Which face is N does not matter. Just keep every black dot the same face up and every white dot flipped.", need: ["Mini magnets", { name: "Tweezers (optional)", note: "Or use your fingers", image: "images/mat-tweezers-3.jpg" }], media: { video: "images/1-07-v10.mp4", marks: [
           { t: 0, text: "The two rows have opposite poles" },
-          { t: 4.77, text: "Pull a magnet off the stack with tweezers" },
+          { t: 4.77, text: "Way 1, with tweezers: pull a magnet off the stack" },
           { t: 8.77, text: "Set it down on a dot" },
-          { t: 13.37, text: "Keep going until every dot has a magnet" },
+          { t: 13.37, text: "Way 2, by hand: press each magnet onto a dot with your fingers" },
           { t: 25.37, text: "All the magnets in place" }
         ] } },
     { chapter: "m2", shot: "1-07b", title: "Cut the sheet into strips", text: "Cut the sheet into long strips along the solid lines with a craft knife and ruler, through the skin cloth and the paper together. Then snip each long strip into short strips with scissors and peel the paper off the back of each one. Each wire module uses two strips, one for each end (a Cross uses four).", tip: "", need: [{ name: "Craft knife and ruler", note: "On a cutting mat" }, "Scissors"], media: { video: "images/1-07b-v1.mp4", marks: [
