@@ -313,25 +313,15 @@ window.SKINKIT = {
           { t: 12, text: "Test every line, in both directions" }
         ] } },
 
-    { chapter: "u1", shot: "1-06c", title: "How the modules connect", text: "A circuit module sits across two wire modules. Magnets do all the joining, so nothing is sewn or soldered, and every piece comes apart again.", block: "connect", tip: "Two pieces only need their arrows to match in the direction you join them. Do not squeeze a circuit module in where pieces crowd together: leave a blank piece there instead.", media: { video: "images/1-06c-v2.mp4", marks: [
+    { chapter: "u1", shot: "1-06c", title: "How the modules connect", text: "A circuit module sits across two wire modules. Magnets do all the joining, so nothing is sewn or soldered, and every piece comes apart again.", block: "connect", tip: "Two pieces only need their arrows to match in the direction you join them. Do not squeeze a circuit module in where pieces crowd together: leave a blank piece there instead.", media: { video: "images/1-06c-v3.mp4", marks: [
           { t: 0, text: "Bring two wire modules edge to edge" },
-          { t: 7, text: "Lay the circuit module across both" },
-          { t: 13.5, text: "The magnets click it into place" },
-          { t: 21.5, text: "Add the next piece the same way" },
-          { t: 29.5, text: "Connected" }
+          { t: 6.5, text: "Lay the circuit module across both: the magnets click it into place" },
+          { t: 15, text: "Add the next piece the same way" },
+          { t: 24, text: "Connected" }
         ] } },
     { chapter: "u1", shot: "2-01", title: "Follow the arrows", text: "There is one rule: the signal always flows in the direction of the arrows, from power to the end. Line up the arrows on the circuit modules with the arrows on the wire modules. The magnets only snap together the right way round.", tip: "", need: ["Circuit modules", "Wire modules"], media: null },
-    { chapter: "u1", shot: "3-02", title: "Lay out the wire modules", text: "Fit the diamond wire modules together into the shape you want. Use the cross-shaped piece to turn a corner or split the circuit in two, and blank pieces for decoration.", tip: "", need: ["Wire modules"], media: { video: "images/3-02-v2.mp4", marks: [
-          { t: 0, text: "A Flap-in or Flap-out module: fold its flap onto the next module" },
-          { t: 6, text: "The magnets click together" },
-          { t: 13.5, text: "Add the next one" },
-          { t: 28.5, text: "A row of wire modules" }
-        ] } },
-    { chapter: "u1", shot: "3-03", title: "Pick a connection", text: "Choose how each pair of pieces joins, depending on the spot on your body and what the circuit needs there.", block: "joins", tip: "", need: ["Wire modules"], media: { video: "images/3-03-v2.mp4", marks: [
-          { t: 0, text: "Wire to wire: put a Flat module next to a module with a flap" },
-          { t: 2.4, text: "Fold the flap onto the Flat module so their magnets meet" },
-          { t: 7.6, text: "Line up the arrows, fold the flap under, and the two modules hold together" }
-        ] } },
+    { chapter: "u1", shot: "3-02", title: "Lay out the wire modules", text: "Fit the diamond wire modules together into the shape you want. Use the cross-shaped piece to turn a corner or split the circuit in two, and blank pieces for decoration.", tip: "", need: ["Wire modules"], media: null },
+    { chapter: "u1", shot: "3-03", title: "Pick a connection", text: "Choose how each pair of pieces joins, depending on the spot on your body and what the circuit needs there.", block: "joins", tip: "", need: ["Wire modules"], media: null },
   ],
 
   glossary: [
