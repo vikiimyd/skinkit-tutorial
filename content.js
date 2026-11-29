@@ -297,11 +297,10 @@ window.SKINKIT = {
           { t: 14.5, text: "Fold each end around the edge of the flap" },
           { t: 24.5, text: "Three lines" }
         ] },
-      }, media: { video: "images/1-05-v4.mp4", marks: [
-          { t: 0, text: "Peel the backing off a strip of conductive tape" },
-          { t: 6.7, text: "Stick it down over a magnet on one flap" },
-          { t: 10.5, text: "Press it flat and fold the end around the edge" },
-          { t: 16.1, text: "Do the same on the other flap" },
+      }, media: { video: "images/1-05-v5.mp4", marks: [
+          { t: 0, text: "Stick a line of conductive tape on, starting over the magnet on one flap" },
+          { t: 6.7, text: "Lay it across the diamond and press it flat" },
+          { t: 16.1, text: "Press the other end down over the magnet on the other flap" },
           { t: 20, text: "That's one line" },
           { t: 22, text: "Repeat twice more for three lines" }
         ] } },
