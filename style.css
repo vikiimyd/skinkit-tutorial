@@ -407,3 +407,28 @@ button.sk-choice:hover, button.sk-choice:focus-visible { border-color: var(--sk-
 #sk-root .sk-one-split .sk-step-fig img { max-height: 300px; width: 100%; object-fit: contain; }
 .sk-one--note .sk-step-block > .sk-subhead, .sk-one .sk-conn-rule { display: none; }
 @media (max-width: 700px) { .sk-one-split { grid-template-columns: minmax(0, 1fr); gap: 12px; } }
+
+/* Use page layout v2: use the full width, video beside its steps */
+.sk-onepage { max-width: 1160px; }
+.sk-onepage > .sk-lead { max-width: 760px; }
+.sk-one--cont { border-top: 0; padding-top: 8px; }
+.sk-one-clip { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.sk-one-clip-media { display: grid; gap: 14px; }
+.sk-one-clip-side { display: grid; gap: 12px; align-content: start; }
+.sk-one--clip .sk-scrub-label { display: none; }
+.sk-one--clip .sk-scrub { margin-top: -8px; }
+.sk-one-steps { list-style: none; counter-reset: sk-st; margin: 4px 0 0; padding: 0; display: grid; gap: 2px; }
+.sk-one-steps li { counter-increment: sk-st; }
+#sk-root .sk-one-steps button { all: unset; box-sizing: border-box; display: grid; grid-template-columns: 26px minmax(0, 1fr); width: 100%; padding: 8px 10px; font-size: 14px; line-height: 1.5; color: var(--sk-text); cursor: pointer; border-left: 2px solid transparent; }
+#sk-root .sk-one-steps button::before { content: counter(sk-st); color: var(--sk-muted); font-size: 13px; }
+#sk-root .sk-one-steps button:hover { background: rgba(0,0,0,.03); }
+#sk-root .sk-one-steps button:focus-visible { outline: 2px solid var(--sk-heading); outline-offset: 1px; }
+#sk-root .sk-one-steps button.is-on { border-left-color: var(--sk-heading); color: var(--sk-heading); background: rgba(0,0,0,.035); }
+.sk-one-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 32px; }
+#sk-root .sk-one-split .sk-step-fig { max-width: none; }
+#sk-root .sk-one-split .sk-step-fig img { max-height: 340px; }
+.sk-choices.sk-choices--info { gap: 14px; }
+@media (max-width: 860px) {
+  .sk-one-clip { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+}
+@media (max-width: 760px) { .sk-one-split { grid-template-columns: minmax(0, 1fr); gap: 12px; } }

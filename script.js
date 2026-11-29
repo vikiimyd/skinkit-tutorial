@@ -381,25 +381,44 @@
     const hasClip = (s) => s.media && (s.media.video || s.media.image || s.media.youtube);
     box.innerHTML = `<a class="sk-toc-switch" href="#tutorial">Change path</a>` +
       `<p class="sk-eyebrow">${esc(info.audience || "")}</p><h1 class="sk-headline">${esc(info.name)}</h1><p class="sk-lead">${esc(info.pitch)}</p>` +
-      steps.map((s, i) => `<section class="sk-one${s.note ? " sk-one--note" : ""}" id="sk-one-${i + 1}">
-        ${s.note ? `<p class="sk-eyebrow">${esc(s.noteLabel || "Good to know")}</p><h3 class="sk-step-title sk-one-note-title">${esc(titleOf(s))}</h3>`
-          : `<h2 class="sk-step-title">${esc(titleOf(s))}</h2>`}
-        ${hasClip(s) ? `<div class="sk-media sk-media--wide"></div><div class="sk-scrub" hidden></div>` : ""}
-        ${s.figure && !hasClip(s) ? `<div class="sk-one-split"><div class="sk-one-split-text">` : ""}
-        ${s.callout ? `<p class="sk-callout">${esc(s.callout)}</p>` : ""}
-        <p class="sk-step-text">${esc(s.text)}</p>
-        ${s.figure && !hasClip(s) ? `</div><figure class="sk-step-fig"><a href="${esc(s.figure.image)}" target="_blank" rel="noopener"><img src="${esc(s.figure.image)}" alt="${esc(s.figure.alt || "")}" loading="lazy"></a></figure></div>` : ""}
-        ${s.block ? (s.collapseBlock ? `<details class="sk-more"><summary>${esc(s.collapseBlock)}</summary><div class="sk-step-block">${stepBlock(s.block)}</div></details>` : `<div class="sk-step-block">${stepBlock(s.block)}</div>`) : ""}
-        ${s.cards === "wire-types" ? `<ul class="sk-choices sk-choices--info">${((K.steps.find((x) => x.choices) || {}).choices || []).map((c) =>
-          `<li><div class="sk-choice">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy">` : ""}<span class="sk-choice-name">${esc(c.name)}</span><span class="sk-choice-text">${esc(c.brief || c.text)}</span></div></li>`).join("")}</ul>` : ""}
-        ${s.tip ? `<p class="sk-tip">${esc(s.tip)}</p>` : ""}
-      </section>`).join("");
+      steps.map((s, i) => {
+        const clip = hasClip(s);
+        const label = s.note ? (s.noteLabel || "Good to know") : "";
+        const prev = steps[i - 1];
+        const showLabel = label && !(prev && prev.note && (prev.noteLabel || "Good to know") === label);
+        const head = s.note ? `${showLabel ? `<p class="sk-eyebrow">${esc(label)}</p>` : ""}<h3 class="sk-step-title sk-one-note-title">${esc(titleOf(s))}</h3>`
+          : `<h2 class="sk-step-title">${esc(titleOf(s))}</h2>`;
+        const words = `${s.callout ? `<p class="sk-callout">${esc(s.callout)}</p>` : ""}<p class="sk-step-text">${esc(s.text)}</p>`;
+        const block = s.block ? (s.collapseBlock ? `<details class="sk-more"><summary>${esc(s.collapseBlock)}</summary><div class="sk-step-block">${stepBlock(s.block)}</div></details>` : `<div class="sk-step-block">${stepBlock(s.block)}</div>`) : "";
+        const tip = s.tip ? `<p class="sk-tip">${esc(s.tip)}</p>` : "";
+        const marks = clip && s.media.marks ? s.media.marks.slice().sort((x, y) => x.t - y.t) : [];
+        let body;
+        if (clip) {
+          body = `<div class="sk-one-clip"><div class="sk-one-clip-media"><div class="sk-media sk-media--wide"></div><div class="sk-scrub" hidden></div></div>
+            <div class="sk-one-clip-side">${head}${words}${marks.length ? `<ol class="sk-one-steps">${marks.map((m) => `<li><button type="button" data-t="${m.t}">${esc(m.text)}</button></li>`).join("")}</ol>` : ""}</div></div>${tip}${block}`;
+        } else if (s.figure) {
+          body = `${head}<div class="sk-one-split"><div class="sk-one-split-text">${words}</div><figure class="sk-step-fig"><a href="${esc(s.figure.image)}" target="_blank" rel="noopener"><img src="${esc(s.figure.image)}" alt="${esc(s.figure.alt || "")}" loading="lazy"></a></figure></div>${tip}${block}`;
+        } else {
+          body = `${head}${words}${block}${s.cards === "wire-types" ? `<ul class="sk-choices sk-choices--info">${((K.steps.find((x) => x.choices) || {}).choices || []).map((c) =>
+            `<li><div class="sk-choice">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy">` : ""}<span class="sk-choice-name">${esc(c.name)}</span><span class="sk-choice-text">${esc(c.brief || c.text)}</span></div></li>`).join("")}</ul>` : ""}${tip}`;
+        }
+        return `<section class="sk-one${s.note ? " sk-one--note" : ""}${showLabel || !s.note ? "" : " sk-one--cont"}${clip ? " sk-one--clip" : ""}" id="sk-one-${i + 1}">${body}</section>`;
+      }).join("");
     steps.forEach((s, i) => {
       const sec = $("sk-one-" + (i + 1));
       const mb = sec.querySelector(".sk-media");
       if (!mb) return;
       renderMedia(mb, s.media, "", "", s.title);
-      renderScrub(sec.querySelector(".sk-scrub"), mb.querySelector("video"), s.media.marks);
+      const v = mb.querySelector("video");
+      renderScrub(sec.querySelector(".sk-scrub"), v, s.media.marks);
+      const btns = [...sec.querySelectorAll(".sk-one-steps button")];
+      if (!v || !btns.length) return;
+      btns.forEach((b) => b.addEventListener("click", () => { v.currentTime = +b.dataset.t; v.play(); }));
+      v.addEventListener("timeupdate", () => {
+        let on = -1;
+        btns.forEach((b, j) => { if (v.currentTime >= +b.dataset.t - 0.05) on = j; });
+        btns.forEach((b, j) => b.classList.toggle("is-on", j === on));
+      });
     });
     const target = n > 1 && $("sk-one-" + n);
     if (target) target.scrollIntoView({ block: "start" }); else toTopOf(root);
