@@ -284,11 +284,11 @@ window.SKINKIT = {
           { t: 10, text: "Fold the arms under" },
           { t: 18, text: "Finished Cross" }
         ] },
-        flat: { video: "images/1-05-flat-v3.mp4", marks: [
+        flat: { video: "images/1-05-flat-v4.mp4", marks: [
           { t: 0, text: "Lay a strip of conductive tape across, over a magnet at each end" },
           { t: 5.5, text: "Press it flat, then add the next line" },
           { t: 15, text: "Three lines" },
-          { t: 17.5, text: "Fold the ends of the lines around the edges" }
+          { t: 17.5, text: "A finished Flat module" }
         ] }
       }, media: { video: "images/1-05-v3.mp4", marks: [
           { t: 0, text: "Peel the backing off a strip of conductive tape" },
@@ -334,7 +334,10 @@ window.SKINKIT = {
           { t: 13.5, text: "Add the next one" },
           { t: 28.5, text: "A row of wire modules" }
         ] } },
-    { chapter: "u3", shot: "3-03", title: "Pick a connection", text: "Choose how each pair of pieces joins, depending on the spot on your body and what the circuit needs there.", block: "joins", tip: "", need: ["Wire modules"], media: false },
+    { chapter: "u3", shot: "3-03", title: "Pick a connection", text: "Choose how each pair of pieces joins, depending on the spot on your body and what the circuit needs there.", block: "joins", tip: "", need: ["Wire modules"], media: { video: "images/3-03-v1.mp4", marks: [
+          { t: 0, text: "Wire to wire: put a Flat module next to a module with a flap" },
+          { t: 2.4, text: "Fold the flap onto the Flat module so their magnets meet" }
+        ] } },
     { chapter: "u3", shot: "3-04", title: "Preview it on your body", text: "Hold the device on your body and look in the mirror. Rearrange pieces or swap modules until you like it.", tip: "", media: null },
     { chapter: "u3", shot: "3-05", title: "Make it permanent and decorate", text: "When the layout is final, secure the joints between wire modules with double-sided tape. Then, if you like, decorate it with washi tape, stickers, gems or markers.", tip: "Keep decorations off the magnets and metal lines so the circuit still works.", need: ["Double-sided tape", { name: "Decorations (optional)", note: "Washi tape, stickers, gems or markers" }], media: null },
     { chapter: "u3", shot: "3-06", title: "Put it on", text: "Apply medical-grade double-sided tape to the back and press the device onto clean, dry skin. Switch on the power and try it out.", tip: "", need: [{ name: "Medical-grade double-sided tape", image: "images/mat-tape.jpg" }], media: null },
