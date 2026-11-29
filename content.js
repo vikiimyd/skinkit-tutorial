@@ -168,7 +168,7 @@ window.SKINKIT = {
   wireBase: "double-flaps",
   steps: [
     { chapter: "m1", shot: "1-01", title: "Gather your materials", callout: "You make two sheets of skin cloth: one for the cutting machine to cut into diamonds, and one for the magnets that you cut with scissors.", text: "Lay out everything below so it is within reach. The list is for both sheets.", materials: true, tip: "", media: {
-        image: "images/materials-make-v2.jpg",
+        image: "images/materials-make-v3.jpg",
         // Clickable things on the photo, in % of its width/height (a dot marks each one; dot: [x, y] in % of the area moves it). item = a name from materials (uses its note and image);
         // label/text/image override or describe things that are not on the list.
         hotspots: [
@@ -177,7 +177,7 @@ window.SKINKIT = {
           { item: "Temporary tattoo paper", x: 15, y: 28, w: 29, h: 69 },
           { label: "Adhesive sheets", text: "Come in the tattoo paper package. One goes on the shiny side of each tattoo paper.", image: "images/mat-adhesive.jpg", x: 47, y: 29, w: 28, h: 66 },
           { label: "Scissors", text: "For cutting the stabilizer to the size of the paper.", x: 74, y: 16, w: 12, h: 51 },
-          { item: "Foam brush or sponge", x: 76.4, y: 74.2, w: 22.5, h: 22.8 }
+          { item: "Foam brush or sponge", x: 1.5, y: 43, w: 12, h: 42.5 }
         ]
       } },
     { chapter: "m1", shot: "1-02", title: "Add adhesive to two tattoo papers", text: "Take two sheets of temporary tattoo paper. On the shiny silicone side of each, apply the double-sided adhesive sheet that comes in the package. You end up with two identical sheets, each with adhesive on its shiny side.", tip: "", need: ["Temporary tattoo paper", { name: "Adhesive sheets", note: "From the tattoo paper package", image: "images/mat-adhesive.jpg" }, "Plastic scraper"], media: { video: "images/1-02-v7.mp4", marks: [
