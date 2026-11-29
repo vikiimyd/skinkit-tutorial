@@ -178,25 +178,25 @@ window.SKINKIT = {
           { item: "Foam brush or sponge", x: 7.0, y: 43, w: 12, h: 42.5 }
         ]
       } },
-    { chapter: "m1", shot: "1-02", title: "Add adhesive to two tattoo papers", text: "Take two sheets of temporary tattoo paper. On the shiny silicone side of each, apply the double-sided adhesive sheet that comes in the package. You end up with two identical sheets, each with adhesive on its shiny side.", tip: "", need: ["Temporary tattoo paper", { name: "Adhesive sheets", note: "From the tattoo paper package", image: "images/mat-adhesive.jpg" }, "Plastic scraper"], media: { video: "images/1-02-v7.mp4", marks: [
+    { chapter: "m1", shot: "1-02", title: "Add adhesive to two tattoo papers", text: "Take two sheets of temporary tattoo paper. On the shiny silicone side of each, apply the double-sided adhesive sheet that comes in the package. You end up with two identical sheets, each with adhesive on its shiny side.", tip: "", need: ["Temporary tattoo paper", { name: "Adhesive sheets", note: "From the tattoo paper package", image: "images/mat-adhesive.jpg" }, "Plastic scraper"], media: { video: "images/1-02-v8.mp4", marks: [
           { t: 0, text: "Peel the backing off the adhesive sheet" },
-          { t: 4.33, text: "Lay it on the shiny side of the tattoo paper" },
-          { t: 10.17, text: "Scrape out the bubbles" },
-          { t: 13.3, text: "Repeat on the second sheet" }
+          { t: 4.5, text: "Lay it on the shiny side of the tattoo paper" },
+          { t: 10.67, text: "Scrape out the bubbles" },
+          { t: 13.95, text: "Repeat on the second sheet" }
         ] } },
-    { chapter: "m1", shot: "1-03", title: "Sandwich the stabilizer", text: "Cut a piece of water-soluble stabilizer the same size as the paper. Stick one tattoo paper on each side of it, adhesive facing in. Press out any bubbles.", tip: "Press from the center outward. Bubbles weaken the layers.", need: [{ name: "The two tattoo papers from the last step", image: "images/mat-tattoo-paper.jpg" }, "Water-soluble stabilizer", "Scissors", "Plastic scraper"], media: { video: "images/1-03-v7.mp4", marks: [
+    { chapter: "m1", shot: "1-03", title: "Sandwich the stabilizer", text: "Cut a piece of water-soluble stabilizer the same size as the paper. Stick one tattoo paper on each side of it, adhesive facing in. Press out any bubbles.", tip: "Press from the center outward. Bubbles weaken the layers.", need: [{ name: "The two tattoo papers from the last step", image: "images/mat-tattoo-paper.jpg" }, "Water-soluble stabilizer", "Scissors", "Plastic scraper"], media: { video: "images/1-03-v8.mp4", marks: [
           { t: 0, text: "Lay the first tattoo paper on the stabilizer, adhesive side down" },
-          { t: 5.87, text: "Press out the bubbles" },
-          { t: 8.42, text: "Flip it over" },
-          { t: 10.43, text: "Add the second tattoo paper on the other side" },
-          { t: 16.73, text: "Press out the bubbles again" }
+          { t: 5.97, text: "Press out the bubbles" },
+          { t: 8.7, text: "Flip it over" },
+          { t: 10.98, text: "Add the second tattoo paper on the other side" },
+          { t: 17.5, text: "Press out the bubbles again" }
         ] } },
-    { chapter: "m1", shot: "1-04", title: "Peel and dry", text: "Wet both sides with water. The paper backings will lift off easily. Let it dry for a few days. This is your skin cloth. Repeat Steps 2 to 4 to make the second sheet.", tip: "", need: ["Water", "Foam brush or sponge"], media: { video: "images/1-04-v7.mp4", marks: [
+    { chapter: "m1", shot: "1-04", title: "Peel and dry", text: "Wet both sides with water. The paper backings will lift off easily. Let it dry for a few days. This is your skin cloth. Repeat Steps 2 to 4 to make the second sheet.", tip: "", need: ["Water", "Foam brush or sponge"], media: { video: "images/1-04-v8.mp4", marks: [
           { t: 0, text: "Wet the paper backing" },
-          { t: 5.43, text: "Flip it over" },
-          { t: 7.37, text: "Wet the other side" },
-          { t: 11.6, text: "Peel the backing papers off slowly" },
-          { t: 20.67, text: "Let it dry for a few days" }
+          { t: 5.52, text: "Flip it over" },
+          { t: 7.63, text: "Wet the other side" },
+          { t: 12.08, text: "Peel the backing papers off slowly" },
+          { t: 21.38, text: "Let it dry for a few days" }
         ] } },
     { chapter: "m1", shot: "1-04c", title: "Cut it into diamonds", callout: "One sheet is for cutting. Save the other sheet whole for the next stage.", text: "Download our cut file (link below), open it in your cutting machine's software, load one dry sheet of skin cloth and cut. That is all. The saved sheet holds the magnets in Make the wire modules.", tip: "The diamonds have 4 cm sides and edges that fit into each other like a puzzle.", need: ["Electronic cutting machine"], media: false },
     { chapter: "m2", shot: "1-05m", title: "Gather your materials", callout: "Three layers of tape, three jobs: single-sided tape around the edges holds the sheet still, double-sided tape over the whole sheet holds the magnets, and single-sided tape on top seals them in.", text: "Lay out everything below. First you make the magnet strips, which every type of wire module uses.", materials: "modules", tip: "", media: {
