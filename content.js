@@ -270,10 +270,10 @@ window.SKINKIT = {
       "double-flaps": "1 white + 1 black. White on the input flap, black on the output flap. Both flip when the flaps fold.",
       "cross": "You need 4 strips: 2 from white-dot rows and 2 from black-dot rows, one strip per arm.\n1. Pair them first: hold a white strip and a black strip face to face. If they snap together, they are a pair.\n2. White strips go on the two input arms, black strips on the two output arms (see the drawing).\n3. Each strip covers its arm, with its plain edge along the edge of the centre square.\n4. Stick them on with the double-sided tape over the magnets, same side up as on the sheet.\nThe arms fold under when you use the module, which flips the strips. That is why the input arms take white."
     }, tip: "", need: ["Skin cloth diamonds"], mediaByType: {
-        flat: { video: "images/1-07c-flat-v6.mp4", marks: [
+        flat: { video: "images/1-07c-flat-v7.mp4", marks: [
           { t: 0, text: "Hold two strips face to face: a pair snaps together" },
-          { t: 5.5, text: "Stick one just inside each end of the square" },
-          { t: 12.9, text: "Each strip is as long as the inner square, so it lines up easily" }
+          { t: 2.8, text: "Stick one just inside each end of the square" },
+          { t: 10.2, text: "Each strip is as long as the inner square, so it lines up easily" }
         ] },
         "flap-in": { video: "images/1-07c-flap-v2.mp4", marks: [
           { t: 0, text: "Stick one strip at one end of the diamond" },
