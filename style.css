@@ -391,3 +391,19 @@ button.sk-choice:hover, button.sk-choice:focus-visible { border-color: var(--sk-
 .sk-choices--info .sk-choice-name { font-size: 12px; letter-spacing: .06em; }
 .sk-choices--info .sk-choice-text { font-size: 12px; line-height: 1.55; }
 @media (max-width: 700px) { .sk-choices.sk-choices--info { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Use page: keep it short */
+.sk-one { padding-top: 24px; gap: 10px; }
+
+.sk-choices--info .sk-choice img { aspect-ratio: 4 / 3; }
+.sk-one .sk-conn-types img { aspect-ratio: 16 / 8; padding: 6px; }
+.sk-one .sk-conn-types h3 { font-size: 13px; margin: 6px 0 2px; }
+.sk-one .sk-conn-types p { font-size: 12.5px; line-height: 1.55; margin: 0; }
+.sk-more { border: 1px solid var(--sk-line); padding: 10px 14px; }
+.sk-more summary { cursor: pointer; font-size: 14px; color: var(--sk-link); }
+.sk-more[open] summary { margin-bottom: 10px; }
+.sk-one-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 24px; align-items: center; }
+.sk-one-split-text { display: grid; gap: 10px; }
+#sk-root .sk-one-split .sk-step-fig img { max-height: 300px; width: 100%; object-fit: contain; }
+.sk-one--note .sk-step-block > .sk-subhead, .sk-one .sk-conn-rule { display: none; }
+@media (max-width: 700px) { .sk-one-split { grid-template-columns: minmax(0, 1fr); gap: 12px; } }
