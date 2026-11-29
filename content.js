@@ -200,19 +200,19 @@ window.SKINKIT = {
         ] } },
     { chapter: "m1", shot: "1-04c", title: "Cut it into diamonds", callout: "One sheet is for cutting. Save the other sheet whole for the next stage.", text: "Download our cut file (link below), open it in your cutting machine's software, load one dry sheet of skin cloth and cut. That is all. The saved sheet holds the magnets in Make the wire modules.", tip: "The diamonds have 4 cm sides and edges that fit into each other like a puzzle.", need: ["Electronic cutting machine"], figure: { image: "images/cutfile-preview.png", alt: "Preview of the cut file: a grid of 4 by 5 squares, each with short diagonal cuts, that the cutting machine cuts into the skin cloth." }, media: null },
     { chapter: "m2", shot: "1-05m", title: "Gather your materials", callout: "Three layers of tape, three jobs: single-sided tape around the edges holds the sheet still, double-sided tape over the whole sheet holds the magnets, and single-sided tape on top seals them in.", text: "Lay out everything below. First you make the magnet strips, which every type of wire module uses.", materials: "modules", tip: "", media: {
-        image: "images/materials-modules-19.jpg",
+        image: "images/materials-modules-20.jpg",
         hotspots: [
-          { item: "Single-sided tape", x: 20.4, y: 21.3, w: 12.6, h: 12.9 },
-          { item: "Mini magnets", x: 37.1, y: 11.3, w: 11.6, h: 27.0 },
-          { item: "Arrow stickers", x: 60.5, y: 18.1, w: 18.9, h: 25.0 },
-          { item: "Double-sided tape", x: 23.0, y: 38.3, w: 11.1, h: 13.8 },
-          { item: "Craft knife and ruler", x: 19.3, y: 58.0, w: 7.5, h: 32.5 },
-          { item: "Magnet template", x: 34.0, y: 43.6, w: 24.9, h: 55.4 },
-          { item: "Second skin cloth sheet", x: 58.5, y: 47.2, w: 16.4, h: 40.0 },
-          { item: "Cutting mat", x: 81.0, y: 28.2, w: 9.8, h: 14.3 },
-          { item: "Scissors", x: 72.7, y: 69.1, w: 11.7, h: 26.4 },
-          { item: "Craft knife and ruler", x: 87.5, y: 22.3, w: 3.8, h: 69.6 },
-          { item: "Multimeter", x: 0.8, y: 74.7, w: 12.0, h: 25.3 }
+          { item: "Single-sided tape", x: 24.8, y: 25.7, w: 11.9, h: 12.2 },
+          { item: "Mini magnets", x: 40.6, y: 16.3, w: 11.0, h: 25.5 },
+          { item: "Arrow stickers", x: 62.7, y: 22.7, w: 17.8, h: 23.6 },
+          { item: "Double-sided tape", x: 27.3, y: 41.7, w: 10.5, h: 13.0 },
+          { item: "Craft knife and ruler", x: 23.8, y: 60.3, w: 7.1, h: 30.7 },
+          { item: "Magnet template", x: 37.7, y: 46.8, w: 23.5, h: 52.3 },
+          { item: "Second skin cloth sheet", x: 60.8, y: 50.1, w: 15.5, h: 37.8 },
+          { item: "Cutting mat", x: 82.1, y: 32.2, w: 9.3, h: 13.5 },
+          { item: "Scissors", x: 74.2, y: 70.8, w: 11.0, h: 24.9 },
+          { item: "Craft knife and ruler", x: 88.2, y: 26.7, w: 3.6, h: 65.7 },
+          { item: "Multimeter", x: 3.5, y: 74.8, w: 11.9, h: 25.2 }
         ]
       } },
     { chapter: "m2", shot: "1-07a", title: "Lay the skin cloth over the template", figure: { image: "images/tape-layers-v2.png", alt: "Three stages seen from above: single-sided tape on the four edges, then double-sided tape over the whole sheet, then single-sided tape over the magnets. Below, a side view of the layers from bottom to top: template paper (not stuck), skin cloth, double-sided tape, magnets, single-sided tape." }, text: "Print the magnet template on US Letter paper at 100% (actual size, not Fit to page). Lay your second skin cloth sheet on top of it. Skin cloth is see-through, so the pattern shows. Then fix all four edges in place with single-sided tape, so the sheet cannot slide while you work on it.", tip: "One sheet holds 64 black and 64 white short strips, the magnets for up to 64 wire modules (fewer if you make Cross), so you place them all in one go.", need: ["Second skin cloth sheet", "Magnet template", "Single-sided tape"], media: { video: "images/1-07a-v7.mp4", marks: [
