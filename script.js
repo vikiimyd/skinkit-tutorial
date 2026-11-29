@@ -382,7 +382,7 @@
     box.innerHTML = `<a class="sk-toc-switch" href="#tutorial">Change path</a>` +
       `<p class="sk-eyebrow">${esc(info.audience || "")}</p><h1 class="sk-headline">${esc(info.name)}</h1><p class="sk-lead">${esc(info.pitch)}</p>` +
       steps.map((s, i) => `<section class="sk-one${s.note ? " sk-one--note" : ""}" id="sk-one-${i + 1}">
-        ${s.note ? `<p class="sk-eyebrow">Good to know</p><h3 class="sk-step-title sk-one-note-title">${esc(titleOf(s))}</h3>`
+        ${s.note ? `<p class="sk-eyebrow">${esc(s.noteLabel || "Good to know")}</p><h3 class="sk-step-title sk-one-note-title">${esc(titleOf(s))}</h3>`
           : `<h2 class="sk-step-title">${esc(titleOf(s))}</h2>`}
         ${hasClip(s) ? `<div class="sk-media sk-media--wide"></div><div class="sk-scrub" hidden></div>` : ""}
         ${s.callout ? `<p class="sk-callout">${esc(s.callout)}</p>` : ""}

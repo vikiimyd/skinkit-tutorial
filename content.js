@@ -104,7 +104,7 @@ window.SKINKIT = {
     use: {
       name: "Use the kit",
       audience: "For everyone",
-      pitch: "Using the kit comes down to one step: connect the modules. The rest of this page is a few things to keep in mind while you do it.",
+      pitch: "Using the kit comes down to one step: connecting the modules. First meet the pieces you will use, then watch how they connect, then a few things to keep in mind.",
       note: ""
     },
     availability: "SkinKit is not for sale right now. Kits are used in Hybrid Body Lab workshops and courses."
@@ -310,16 +310,16 @@ window.SKINKIT = {
           { t: 12, text: "Test every line, in both directions" }
         ] } },
 
-    { chapter: "u1", shot: "3-03", note: true, title: "Pick a connection", text: "Choose how each pair of pieces joins, depending on the spot on your body and what the circuit needs there.", block: "joins", tip: "", need: ["Wire modules"], media: null },
+    { chapter: "u1", shot: "3-02", note: true, noteLabel: "What you will use", title: "Which wire modules to pick", cards: "wire-types", text: "There is no fixed recipe: pick the pieces your own design needs. Every type connects to every other. As a guide:", tip: "", need: ["Wire modules"], media: null },
+    { chapter: "u1", shot: "1-06e", note: true, noteLabel: "What you will use", title: "Electronic modules", callout: "You can also make your own electronic modules: build the one your design needs and it joins the others the same way.", text: "SkinKit comes with 16 electronic modules: 5 sensors, 4 modifiers, 5 actuators and 2 power modules. The color on each chip tells you its job: yellow senses, blue changes the signal, white acts, and red powers the circuit.", figure: { image: "images/kit-electronic-modules.jpg", alt: "The 16 electronic modules in four rows: sensors (yellow), modifiers (blue), actuators (white) and power (red)." }, tip: "", media: null },
     { chapter: "u1", shot: "1-06c", title: "Connect the modules", text: "A circuit module sits across two wire modules. Magnets do all the joining, so nothing is sewn or soldered, and every piece comes apart again. All the types of wire module can connect to one another, so mix them however your design needs.", block: "connect", tip: "Two pieces only need their arrows to match in the direction you join them. Do not squeeze a circuit module in where pieces crowd together: leave a blank piece there instead.", media: { video: "images/1-06c-v6.mp4", marks: [
           { t: 0, text: "Bring two wire modules edge to edge until they click in" },
           { t: 3.5, text: "Lay the circuit module across both: the magnets click it into place" },
           { t: 12, text: "Add the next wire module the same way: edge to edge until it clicks in" },
           { t: 16.5, text: "Connect different modules in whatever way your design needs" }
         ] } },
+    { chapter: "u1", shot: "3-03", note: true, title: "Pick a connection", text: "Choose how each pair of pieces joins, depending on the spot on your body and what the circuit needs there.", block: "joins", tip: "", need: ["Wire modules"], media: null },
     { chapter: "u1", shot: "2-01", note: true, title: "Follow the arrows", text: "There is one rule: the signal always flows in the direction of the arrows, from power to the end. Line up the arrows on the circuit modules with the arrows on the wire modules. The magnets only snap together the right way round.", tip: "", need: ["Circuit modules", "Wire modules"], media: null },
-    { chapter: "u1", shot: "3-02", note: true, title: "Which wire modules to pick", cards: "wire-types", text: "There is no fixed recipe: pick the pieces your own design needs. Every type connects to every other. As a guide:", tip: "", need: ["Wire modules"], media: null },
-    { chapter: "u1", shot: "1-06e", note: true, title: "Electronic modules", callout: "You can also make your own electronic modules: build the one your design needs and it joins the others the same way.", text: "SkinKit comes with 16 electronic modules: 5 sensors, 4 modifiers, 5 actuators and 2 power modules. The color on each chip tells you its job: yellow senses, blue changes the signal, white acts, and red powers the circuit.", figure: { image: "images/kit-electronic-modules.jpg", alt: "The 16 electronic modules in four rows: sensors (yellow), modifiers (blue), actuators (white) and power (red)." }, tip: "", media: null },
   ],
 
   glossary: [
