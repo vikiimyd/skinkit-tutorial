@@ -268,9 +268,9 @@ window.SKINKIT = {
       "double-flaps": "1 white + 1 black. White on the input flap, black on the output flap. Both flip when the flaps fold.",
       "cross": "2 white + 2 black, one per arm: white on the input arms, black on the output arms. The arms fold, which flips them."
     }, tip: "", need: ["Skin cloth diamonds"], mediaByType: {
-        cross: { video: "images/1-07c-cross-v2.mp4", marks: [
-          { t: 0, text: "Peel the backing off two strips" },
-          { t: 9, text: "Press them onto the middle of the diamond" },
+        flat: { video: "images/1-07c-flat-v4.mp4", marks: [
+          { t: 0, text: "Take one black and one white strip" },
+          { t: 9, text: "Stick one just inside each end of the square" },
           { t: 17.5, text: "Strips in place" }
         ] }
       }, media: { video: "images/1-07c-v1.mp4", marks: [
@@ -279,14 +279,16 @@ window.SKINKIT = {
     { chapter: "m2", shot: "1-05", title: "Add the three lines", text: "Peel the backing off a strip of conductive fabric tape. Stick it across the diamond so it covers one magnet at each end, and fold each end around the edge of the flap. Repeat twice more for three lines: power, ground and signal.", forType: {
       "double-flaps": "Run each line from one flap across to the other."
     }, tip: "", need: ["Skin cloth diamonds", "Conductive fabric tape", "Scissors"], mediaByType: {
-        cross: { video: "images/1-05-cross-v2.mp4", marks: [
-          { t: 0, text: "Lay a strip of conductive tape across the magnets" },
+        cross: { video: "images/1-05-cross-v3.mp4", marks: [
+          { t: 0, text: "Run three lines across in one direction, then three the other way" },
+          { t: 10, text: "Fold the arms under" },
+          { t: 18, text: "Finished Cross" }
+        ] },
+        flat: { video: "images/1-05-flat-v3.mp4", marks: [
+          { t: 0, text: "Lay a strip of conductive tape across, over a magnet at each end" },
           { t: 5.5, text: "Press it flat, then add the next line" },
           { t: 15, text: "Three lines" },
-          { t: 17.5, text: "Fold the arms under" },
-          { t: 22.7, text: "Run three lines the other way for the other arms" },
-          { t: 32.7, text: "Fold those arms under too" },
-          { t: 40.7, text: "Finished Cross" }
+          { t: 17.5, text: "Fold the ends of the lines around the edges" }
         ] }
       }, media: { video: "images/1-05-v3.mp4", marks: [
           { t: 0, text: "Peel the backing off a strip of conductive tape" },
