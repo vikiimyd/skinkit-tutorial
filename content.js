@@ -317,7 +317,7 @@ window.SKINKIT = {
           { t: 0, text: "Bring two wire modules edge to edge until they click in" },
           { t: 3.5, text: "Lay the circuit module across both: the magnets click it into place" },
           { t: 12, text: "Add the next wire module the same way: edge to edge until it clicks in" },
-          { t: 16.5, text: "Connected" }
+          { t: 16.5, text: "Connect different modules in whatever way your design needs" }
         ] } },
     { chapter: "u1", shot: "2-01", title: "Follow the arrows", text: "There is one rule: the signal always flows in the direction of the arrows, from power to the end. Line up the arrows on the circuit modules with the arrows on the wire modules. The magnets only snap together the right way round.", tip: "", need: ["Circuit modules", "Wire modules"], media: null },
     { chapter: "u1", shot: "3-02", title: "Lay out the wire modules", text: "Fit the diamond wire modules together into the shape you want. Use the cross-shaped piece to turn a corner or split the circuit in two, and blank pieces for decoration.", tip: "", need: ["Wire modules"], media: null },
