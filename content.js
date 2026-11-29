@@ -286,7 +286,7 @@ window.SKINKIT = {
       }, media: { video: "images/1-07c-v1.mp4", marks: [
           { t: 0, text: "Stick a strip at each end of the diamond" }
         ] } },
-    { chapter: "m2", shot: "1-05", title: "Add the three lines", text: "Peel the backing off a strip of conductive fabric tape. Stick it across the diamond so it covers one magnet at each end, and fold each end around the edge of the flap. Repeat twice more for three lines: power, ground and signal.", forType: {
+    { chapter: "m2", shot: "1-05", title: "Add the three lines", text: "Peel the backing off a strip of conductive fabric tape. Stick it across the diamond so it covers one magnet at each end, and fold each end around the edge of the flap. Repeat twice more for three lines: power, ground and signal. Then stick an arrow sticker in the middle to show which way the signal flows.", callout: "The arrow on your first module can point either way. On every module after that, follow the first one: hold the new module next to it so their magnets snap together, and point its arrow the same way. Only modules that connect let the circuit run.", forType: {
       "double-flaps": "Run each line from one flap across to the other.",
       "flat": "Cut each line long enough to cover the magnets at both ends. At the end, trim the arrow sticker so it does not cover the joint, and stick it in the middle.",
       "flap-in": "Flap-in and Flap-out are made the same way, just mirrored, so they share this video.",
