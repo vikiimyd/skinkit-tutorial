@@ -314,7 +314,7 @@ window.SKINKIT = {
         ] } },
 
     { chapter: "u1", shot: "3-03", note: true, title: "Pick a connection", text: "Choose how each pair of pieces joins, depending on the spot on your body and what the circuit needs there.", block: "joins", tip: "", need: ["Wire modules"], media: null },
-    { chapter: "u1", shot: "1-06c", title: "Connect the modules", text: "A circuit module sits across two wire modules. Magnets do all the joining, so nothing is sewn or soldered, and every piece comes apart again.", block: "connect", tip: "Two pieces only need their arrows to match in the direction you join them. Do not squeeze a circuit module in where pieces crowd together: leave a blank piece there instead.", media: { video: "images/1-06c-v5.mp4", marks: [
+    { chapter: "u1", shot: "1-06c", title: "Connect the modules", text: "A circuit module sits across two wire modules. Magnets do all the joining, so nothing is sewn or soldered, and every piece comes apart again. All the types of wire module can connect to one another, so mix them however your design needs.", block: "connect", tip: "Two pieces only need their arrows to match in the direction you join them. Do not squeeze a circuit module in where pieces crowd together: leave a blank piece there instead.", media: { video: "images/1-06c-v5.mp4", marks: [
           { t: 0, text: "Bring two wire modules edge to edge until they click in" },
           { t: 3.5, text: "Lay the circuit module across both: the magnets click it into place" },
           { t: 12, text: "Add the next wire module the same way: edge to edge until it clicks in" },
