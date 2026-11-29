@@ -200,7 +200,7 @@ window.SKINKIT = {
         ] } },
     { chapter: "m1", shot: "1-04c", title: "Cut it into diamonds", callout: "One sheet is for cutting. Save the other sheet whole for the next stage.", text: "Download our cut file (link below), open it in your cutting machine's software, load one dry sheet of skin cloth and cut. That is all. The saved sheet holds the magnets in Make the wire modules.", tip: "The diamonds have 4 cm sides and edges that fit into each other like a puzzle.", need: ["Electronic cutting machine"], media: false },
     { chapter: "m2", shot: "1-05m", title: "Gather your materials", callout: "Three layers of tape, three jobs: single-sided tape around the edges holds the sheet still, double-sided tape over the whole sheet holds the magnets, and single-sided tape on top seals them in.", text: "Lay out everything below. First you make the magnet strips, which every type of wire module uses.", materials: "modules", tip: "", media: {
-        image: "images/materials-modules-17.jpg",
+        image: "images/materials-modules-18.jpg",
         hotspots: [
           { item: "Single-sided tape", x: 20.4, y: 21.3, w: 12.6, h: 12.9 },
           { item: "Mini magnets", x: 37.1, y: 11.3, w: 11.6, h: 27.0 },
@@ -211,7 +211,7 @@ window.SKINKIT = {
           { item: "Second skin cloth sheet", x: 58.5, y: 47.2, w: 16.4, h: 40.0 },
           { item: "Cutting mat", x: 81.0, y: 28.2, w: 9.8, h: 14.3 },
           { item: "Scissors", x: 72.7, y: 69.1, w: 11.7, h: 26.4 },
-          { item: "Craft knife and ruler", x: 87.7, y: 22.2, w: 4.0, h: 69.7 },
+          { item: "Craft knife and ruler", x: 87.5, y: 22.3, w: 3.8, h: 69.6 },
           { item: "Multimeter", x: 6.1, y: 68.4, w: 6.7, h: 31.6 }
         ]
       } },
