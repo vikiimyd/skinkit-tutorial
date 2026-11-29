@@ -262,22 +262,34 @@ window.SKINKIT = {
         "double-flaps": { image: "images/template-double-flaps.png", alt: "Double flaps on the template: white strip on the input flap, black strip on the output flap." },
         "cross": { image: "images/template-cross.png", alt: "Cross on the template: one strip per arm, white on the two input arms, black on the two output arms." }
       }, callout: "A flat end takes black at the input and white at the output. A flap flips over when it folds, so it takes the opposite colour: white on an input flap, black on an output flap.", figure: { image: "images/flap-fold-v1.png", alt: "Flap-in, open and then folded under: the white magnets on the flap turn over and act as black, where a flat end's black magnets sit." }, text: "Stick one strip at each end of the diamond, with its plain edge (no red marks) along the edge of the inner square: on a flap the strip covers the flap, on a flat end it sits just inside the square. The red arrows on the template show the way the signal flows.", forType: {
-      "flat": "1 black + 1 white. Both ends are flat: black just inside the square at the input end, white just inside the square at the output end.",
-      "flap-in": "2 white. White on the input flap (it flips when the flap folds), white just inside the square at the output end.",
-      "flap-out": "2 black. Black just inside the square at the input end, black on the output flap (it flips when the flap folds).",
+      "flat": "1 black + 1 white. Both ends are flat: black just inside the square at the input end, white just inside the square at the output end. Hold the two strips together first: they should not match, because their poles are opposite. Stick them on with the double-sided tape over the magnet part. Each strip is as long as the inner square, so it lines up easily.",
+      "flap-in": "2 white. White on the input flap (it flips when the flap folds), white just inside the square at the output end. Flap-in and Flap-out are made the same way, just mirrored, so they share this video.",
+      "flap-out": "2 black. Black just inside the square at the input end, black on the output flap (it flips when the flap folds). Flap-in and Flap-out are made the same way, just mirrored, so they share this video.",
       "double-flaps": "1 white + 1 black. White on the input flap, black on the output flap. Both flip when the flaps fold.",
       "cross": "2 white + 2 black, one per arm: white on the input arms, black on the output arms. The arms fold, which flips them."
     }, tip: "", need: ["Skin cloth diamonds"], mediaByType: {
         flat: { video: "images/1-07c-flat-v4.mp4", marks: [
-          { t: 0, text: "Take one black and one white strip" },
+          { t: 0, text: "Check the two strips: they should not match" },
           { t: 9, text: "Stick one just inside each end of the square" },
-          { t: 17.5, text: "Strips in place" }
+          { t: 17.5, text: "Each strip is as long as the inner square, so it lines up easily" }
+        ] },
+        "flap-in": { video: "images/1-07c-flap-v1.mp4", marks: [
+          { t: 0, text: "Stick one strip at one end of the diamond" },
+          { t: 4.7, text: "Then one at the other end" }
+        ] },
+        "flap-out": { video: "images/1-07c-flap-v1.mp4", marks: [
+          { t: 0, text: "Stick one strip at one end of the diamond" },
+          { t: 4.7, text: "Then one at the other end" }
         ] }
       }, media: { video: "images/1-07c-v1.mp4", marks: [
           { t: 0, text: "Stick a strip at each end of the diamond" }
         ] } },
     { chapter: "m2", shot: "1-05", title: "Add the three lines", text: "Peel the backing off a strip of conductive fabric tape. Stick it across the diamond so it covers one magnet at each end, and fold each end around the edge of the flap. Repeat twice more for three lines: power, ground and signal.", forType: {
-      "double-flaps": "Run each line from one flap across to the other."
+      "double-flaps": "Run each line from one flap across to the other.",
+      "flat": "Cut each line long enough to cover the magnets at both ends. At the end, trim the arrow sticker so it does not cover the joint, and stick it in the middle.",
+      "flap-in": "Flap-in and Flap-out are made the same way, just mirrored, so they share this video.",
+      "flap-out": "Flap-in and Flap-out are made the same way, just mirrored, so they share this video.",
+      "cross": "Cut six lines of conductive tape, about 6 cm each: a little longer than the module, so each end folds over and covers the magnet on the other side. Start with the middle line. Where the lines cross, follow the arrows: only the bottom-left, middle and top-right points may connect. Cover the other crossings with tape before you lay the lines the other way, so they cannot short. Finish by sealing the centre with tape and adding two arrow stickers, one left to right and one top to bottom."
     }, tip: "", need: ["Skin cloth diamonds", "Conductive fabric tape", "Scissors"], mediaByType: {
         cross: { video: "images/1-05-cross-v3.mp4", marks: [
           { t: 0, text: "Run three lines across in one direction, then three the other way" },
@@ -289,6 +301,18 @@ window.SKINKIT = {
           { t: 5.5, text: "Press it flat, then add the next line" },
           { t: 15, text: "Three lines" },
           { t: 17.5, text: "A finished Flat module" }
+        ] },
+        "flap-in": { video: "images/1-05-flap-v1.mp4", marks: [
+          { t: 0, text: "Stick a line across, over a magnet at each end" },
+          { t: 6.5, text: "Trim the ends" },
+          { t: 14.5, text: "Fold each end around the edge of the flap" },
+          { t: 24.5, text: "Three lines" }
+        ] },
+        "flap-out": { video: "images/1-05-flap-v1.mp4", marks: [
+          { t: 0, text: "Stick a line across, over a magnet at each end" },
+          { t: 6.5, text: "Trim the ends" },
+          { t: 14.5, text: "Fold each end around the edge of the flap" },
+          { t: 24.5, text: "Three lines" }
         ] }
       }, media: { video: "images/1-05-v3.mp4", marks: [
           { t: 0, text: "Peel the backing off a strip of conductive tape" },
@@ -298,7 +322,7 @@ window.SKINKIT = {
           { t: 20, text: "That's one line" },
           { t: 22, text: "Repeat twice more for three lines" }
         ] } },
-    { chapter: "m2", shot: "1-05x", onlyFor: ["cross"], title: "Test the lines", text: "A Cross has six lines that cross each other, so check each one before you use it. Set a multimeter to continuity, touch one probe to each end of a line, and check that the meter responds. Test every line, in both directions.", tip: "If a line does not connect, press the tape down firmly again or replace that strip.", need: [{ name: "Multimeter", note: "Set to continuity" }], media: { video: "images/1-05x-test-v2.mp4", marks: [
+    { chapter: "m2", shot: "1-05x", onlyFor: ["cross"], title: "Test the lines", text: "A Cross has six lines that cross each other, so check each one before you use it. Set a multimeter to continuity, touch one probe to each end of a line, and check that the meter responds. Test every line, in both directions. The centre of a Cross shorts easily, and this is your last chance to catch it.", tip: "If a line does not connect, press the tape down firmly again or replace that strip.", need: [{ name: "Multimeter", note: "Set to continuity" }], media: { video: "images/1-05x-test-v2.mp4", marks: [
           { t: 0, text: "Turn the multimeter to continuity" },
           { t: 5, text: "Touch the probes to both ends of a line" },
           { t: 12, text: "Test every line, in both directions" }
@@ -316,7 +340,7 @@ window.SKINKIT = {
         ]
       } },
     { chapter: "u1", shot: "1-06", title: "Meet the modules", text: "There are 16 circuit modules, and each color is a different kind of job. Yellow senses, blue changes the signal, white acts, and red powers the circuit. Arrows printed on each module show which way the signal goes. You can use ready-made modules or make your own. Tap a color below to see only that kind.", tip: "", need: ["Circuit modules"], block: "modules", media: false },
-    { chapter: "u1", shot: "1-06c", title: "How the modules connect", text: "A circuit module sits across two wire modules. Magnets do all the joining, so nothing is sewn or soldered, and every piece comes apart again.", block: "connect", tip: "", media: { video: "images/1-06c-v2.mp4", marks: [
+    { chapter: "u1", shot: "1-06c", title: "How the modules connect", text: "A circuit module sits across two wire modules. Magnets do all the joining, so nothing is sewn or soldered, and every piece comes apart again.", block: "connect", tip: "Two pieces only need their arrows to match in the direction you join them. Do not squeeze a circuit module in where pieces crowd together: leave a blank piece there instead.", media: { video: "images/1-06c-v2.mp4", marks: [
           { t: 0, text: "Bring two wire modules edge to edge" },
           { t: 7, text: "Lay the circuit module across both" },
           { t: 13.5, text: "The magnets click it into place" },
@@ -329,14 +353,15 @@ window.SKINKIT = {
     { chapter: "u2", shot: "2-04", title: "Add a modifier", text: "Put a Blink module between the sensor and the LED. Now the LED blinks when something comes close. Swap modules or change their order to see what else you can make.", tip: "Nothing happens? Check every arrow points the same way and the magnets are snapped together.", need: [{ name: "A Blink module", image: "images/mat-circuit-modules.jpg" }, "Wire modules"], media: null },
     { chapter: "u3", shot: "3-01", title: "Decide where to wear it", text: "Where on your body will it go? Is that spot flat or curved? How many modules will you use? What shape fits that spot best?", tip: "Forearm and wrist are good first choices: easy to reach and easy to see.", media: null },
     { chapter: "u3", shot: "3-02", title: "Lay out the wire modules", text: "Fit the diamond wire modules together into the shape you want. Use the cross-shaped piece to turn a corner or split the circuit in two, and blank pieces for decoration.", tip: "", need: ["Wire modules"], media: { video: "images/3-02-v2.mp4", marks: [
-          { t: 0, text: "Fold a flap onto the next module" },
+          { t: 0, text: "A Flap-in or Flap-out module: fold its flap onto the next module" },
           { t: 6, text: "The magnets click together" },
           { t: 13.5, text: "Add the next one" },
           { t: 28.5, text: "A row of wire modules" }
         ] } },
-    { chapter: "u3", shot: "3-03", title: "Pick a connection", text: "Choose how each pair of pieces joins, depending on the spot on your body and what the circuit needs there.", block: "joins", tip: "", need: ["Wire modules"], media: { video: "images/3-03-v1.mp4", marks: [
+    { chapter: "u3", shot: "3-03", title: "Pick a connection", text: "Choose how each pair of pieces joins, depending on the spot on your body and what the circuit needs there.", block: "joins", tip: "", need: ["Wire modules"], media: { video: "images/3-03-v2.mp4", marks: [
           { t: 0, text: "Wire to wire: put a Flat module next to a module with a flap" },
-          { t: 2.4, text: "Fold the flap onto the Flat module so their magnets meet" }
+          { t: 2.4, text: "Fold the flap onto the Flat module so their magnets meet" },
+          { t: 7.6, text: "Line up the arrows, fold the flap under, and the two modules hold together" }
         ] } },
     { chapter: "u3", shot: "3-04", title: "Preview it on your body", text: "Hold the device on your body and look in the mirror. Rearrange pieces or swap modules until you like it.", tip: "", media: null },
     { chapter: "u3", shot: "3-05", title: "Make it permanent and decorate", text: "When the layout is final, secure the joints between wire modules with double-sided tape. Then, if you like, decorate it with washi tape, stickers, gems or markers.", tip: "Keep decorations off the magnets and metal lines so the circuit still works.", need: ["Double-sided tape", { name: "Decorations (optional)", note: "Washi tape, stickers, gems or markers" }], media: null },
