@@ -249,10 +249,9 @@ window.SKINKIT = {
           { t: 19, text: "Snip the next one, keeping a tight grip so it doesn't shift" },
           { t: 29, text: "Short strips ready: as many black-dot strips as white-dot strips" }
         ] } },
-    { chapter: "m2", shot: "1-05t", title: "Choose the modules you are going to make", text: "Your magnet strips are ready. Now turn the skin cloth diamonds into wire modules. SkinKit has five types plus a blank one. Choose the ones your design needs; you can also make several at a time. Pick a type to see its steps.", tip: "The arrow sticker shows which way the signal flows. When you lay the pieces out, keep every arrow following the same direction, from input to output.", choices: [
+    { chapter: "m2", shot: "1-05t", title: "Choose the modules you are going to make", text: "Your magnet strips are ready. Now turn the skin cloth diamonds into wire modules. SkinKit has five types plus a blank one. Flap-in and Flap-out are made the same way, so they share one entry below. Choose the ones your design needs; you can also make several at a time. Pick a type to see its steps.", tip: "The arrow sticker shows which way the signal flows. When you lay the pieces out, keep every arrow following the same direction, from input to output.", choices: [
         { id: "flat", name: "Flat", image: "images/wire-flat.jpg", go: "1-05c", text: "No flap. The slimmest connection, for flat, smooth spots on the body." },
-        { id: "flap-in", name: "Flap-in", image: "images/wire-flap-in.jpg", go: "1-05c", text: "Has a flap on the side the arrow comes from. A flap is an extra strip of skin cloth that bends like a hinge, so a circuit module sitting on it stays connected on curvy spots." },
-        { id: "flap-out", name: "Flap-out", image: "images/wire-flap-out.jpg", go: "1-05c", text: "Like Flap-in, but the flap is on the side the arrow points to. Its magnets are flipped to match the signal direction, from input to output." },
+        { id: "flap-in", name: "Flap-in / Flap-out", image: "images/wire-flap-in-out.jpg", go: "1-05c", text: "A flap on one side. A flap is an extra strip of skin cloth that bends like a hinge, so a circuit module sitting on it stays connected on curvy spots. Flap-in has the flap on the side the arrow comes from, Flap-out on the side it points to. Both are made the same way, just mirrored, so the steps show them together." },
         { id: "double-flaps", name: "Double flaps", tag: "Shown in the videos", image: "images/wire-double-flaps.jpg", go: "1-05c", text: "A flap on both sides: Flap-in and Flap-out in one piece." },
         { id: "cross", name: "Cross shape", image: "images/wire-cross-v2.jpg", go: "1-05c", text: "A four-way piece. Turns the circuit or splits it into two directions." },
         { id: "blank", name: "Blank", image: "images/wire-blank.jpg", text: "Plain skin cloth with no lines or magnets. For decoration, and to fill out the shape you wear. Nothing to add: use a diamond from Step 5 as it is." }
@@ -264,14 +263,12 @@ window.SKINKIT = {
         ] } },
     { chapter: "m2", shot: "1-07c", title: "Stick the strips on", figureByType: {
         "flat": { image: "images/flat-strips-v1.png", alt: "Three steps for Flat: pick a strip from a black-dot row and one from a white-dot row; hold them face to face, they should snap together (if they push apart, swap one); stick them on, black just inside the square at the input end and white at the output end." },
-        "flap-in": { image: "images/template-flap-in.png", alt: "Flap-in on the template: white strip on the input flap, white strip just inside the square at the output end." },
-        "flap-out": { image: "images/template-flap-out.png", alt: "Flap-out on the template: black strip just inside the square at the input end, black strip on the output flap." },
+        "flap-in": { image: "images/template-flap-in-out.png", alt: "Flap-in and Flap-out on the template. Flap-in: white strip on the input flap, white strip just inside the square at the output end. Flap-out: black strip just inside the square at the input end, black strip on the output flap." },
         "double-flaps": { image: "images/template-double-flaps.png", alt: "Double flaps on the template: white strip on the input flap, black strip on the output flap." },
         "cross": { image: "images/template-cross.png", alt: "Cross on the template: one strip per arm, white on the two input arms, black on the two output arms." }
       }, callout: "A flat end takes black at the input and white at the output. A flap flips over when it folds, so it takes the opposite colour: white on an input flap, black on an output flap.", figure: { image: "images/flap-fold-v1.png", alt: "Flap-in, open and then folded under: the white magnets on the flap turn over and act as black, where a flat end's black magnets sit." }, text: "Stick one strip at each end of the diamond, with its plain edge (no red marks) along the edge of the inner square: on a flap the strip covers the flap, on a flat end it sits just inside the square. The red arrows on the template show the way the signal flows.", forType: {
       "flat": "1 black + 1 white. Both ends are flat: black just inside the square at the input end, white just inside the square at the output end. From the strips you made, pick two with opposite poles, so they attract each other. To check, hold them face to face: if they snap together they are a pair; if they push apart, swap one for a strip from the other kind of row. Then stick them on, same side up as on the sheet, with the double-sided tape over the magnet part. Each strip is as long as the inner square, so it lines up easily.",
-      "flap-in": "2 white. White on the input flap (it flips when the flap folds), white just inside the square at the output end. Flap-in and Flap-out are made the same way, just mirrored, so they share this video.",
-      "flap-out": "2 black. Black just inside the square at the input end, black on the output flap (it flips when the flap folds). Flap-in and Flap-out are made the same way, just mirrored, so they share this video.",
+      "flap-in": "Flap-in and Flap-out are made the same way, just mirrored. The video shows one of them.\nFlap-in, 2 white: white on the input flap (it flips when the flap folds), white just inside the square at the output end.\nFlap-out, 2 black: black just inside the square at the input end, black on the output flap (it flips when the flap folds).",
       "double-flaps": "1 white + 1 black. White on the input flap, black on the output flap. Both flip when the flaps fold.",
       "cross": "You need 4 strips: 2 from white-dot rows and 2 from black-dot rows, one strip per arm.\n1. Pair them first: hold a white strip and a black strip face to face. If they snap together, they are a pair.\n2. White strips go on the two input arms, black strips on the two output arms (see the drawing).\n3. Each strip covers its arm, with its plain edge along the edge of the centre square.\n4. Stick them on with the double-sided tape over the magnets, same side up as on the sheet.\nThe arms fold under when you use the module, which flips the strips. That is why the input arms take white."
     }, tip: "", need: ["Skin cloth diamonds"], mediaByType: {
@@ -283,10 +280,6 @@ window.SKINKIT = {
         "flap-in": { video: "images/1-07c-flap-v1.mp4", marks: [
           { t: 0, text: "Stick one strip at one end of the diamond" },
           { t: 4.7, text: "Then one at the other end" }
-        ] },
-        "flap-out": { video: "images/1-07c-flap-v1.mp4", marks: [
-          { t: 0, text: "Stick one strip at one end of the diamond" },
-          { t: 4.7, text: "Then one at the other end" }
         ] }
       }, media: { video: "images/1-07c-v1.mp4", marks: [
           { t: 0, text: "Stick a strip at each end of the diamond" }
@@ -294,8 +287,7 @@ window.SKINKIT = {
     { chapter: "m2", shot: "1-05", title: "Add the three lines", titleByType: { "cross": "Add the six lines" }, figureByType: { "cross": { image: "images/cross-lines-v2.png", alt: "Cross in four steps: three conductive lines across; tape over the six crossings that must not touch; three lines down, touching only at bottom-left, middle and top-right; tape over the centre and add two arrows, left to right and bottom to top." } }, text: "Peel the backing off a strip of conductive fabric tape. Stick it across the diamond so it covers one magnet at each end, and fold each end around the edge of the flap. Repeat twice more for three lines: power, ground and signal. A Cross has six lines, three in each direction. Then stick an arrow sticker in the middle to show which way the signal flows.", callout: "The arrow on your first module can point either way. On every module after that, follow the first one: hold the new module next to it so their magnets snap together, and point its arrow the same way. Only modules that connect let the circuit run.", forType: {
       "double-flaps": "Run each line from one flap across to the other.",
       "flat": "Cut each line long enough to cover the magnets at both ends. At the end, trim the arrow sticker so it does not cover the joint, and stick it in the middle.",
-      "flap-in": "Flap-in and Flap-out are made the same way, just mirrored, so they share this video.",
-      "flap-out": "Flap-in and Flap-out are made the same way, just mirrored, so they share this video.",
+      "flap-in": "Flap-in and Flap-out are made the same way, just mirrored. The video shows one of them.",
       "cross": "1. Cut six lines of conductive tape, about 6 cm each. That is a little longer than the module, so each end folds over and covers the magnet on the other side.\n2. Lay three lines across, starting with the middle one. Keep each line straight and line its ends up with the edge of the strips. Press it flat.\n3. Before laying the other three, work out where lines may touch. Follow the arrows: only three crossings may connect, bottom-left, middle and top-right. Cover the other six crossings with a piece of tape a little wider than the line, so those lines cannot touch.\n4. Lay three lines the other way, the same way as before, over the taped spots.\n5. If a line comes out too short, you can add a short extra piece, but it looks messy and conducts less well, so cut a new line if you can.\n6. Cover everything once more with tape before the labels. The underside of each arm is not insulated, so when an arm folds over, its lines would touch the lines underneath.\n7. Add two arrow stickers: one pointing left to right, one pointing bottom to top.\nA Cross is the same in all four directions: turn it to get any turn you need, so you never stick the arrows the other way round.\nThen test every line in the next step: the centre of a Cross shorts easily."
     }, tip: "", need: ["Skin cloth diamonds", "Conductive fabric tape", "Scissors"], mediaByType: {
         flat: { video: "images/1-05-flat-v5.mp4", marks: [
@@ -309,12 +301,6 @@ window.SKINKIT = {
           { t: 14.5, text: "Fold each end around the edge of the flap" },
           { t: 24.5, text: "Three lines" }
         ] },
-        "flap-out": { video: "images/1-05-flap-v1.mp4", marks: [
-          { t: 0, text: "Stick a line across, over a magnet at each end" },
-          { t: 6.5, text: "Trim the ends" },
-          { t: 14.5, text: "Fold each end around the edge of the flap" },
-          { t: 24.5, text: "Three lines" }
-        ] }
       }, media: { video: "images/1-05-v3.mp4", marks: [
           { t: 0, text: "Peel the backing off a strip of conductive tape" },
           { t: 6.7, text: "Stick it down over a magnet on one flap" },
