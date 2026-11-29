@@ -388,6 +388,8 @@
         ${s.callout ? `<p class="sk-callout">${esc(s.callout)}</p>` : ""}
         <p class="sk-step-text">${esc(s.text)}</p>
         ${s.block ? `<div class="sk-step-block">${stepBlock(s.block)}</div>` : ""}
+        ${s.cards === "wire-types" ? `<ul class="sk-choices sk-choices--info">${((K.steps.find((x) => x.choices) || {}).choices || []).map((c) =>
+          `<li><div class="sk-choice">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy">` : ""}<span class="sk-choice-name">${esc(c.name)}</span><span class="sk-choice-text">${esc(c.brief || c.text)}</span></div></li>`).join("")}</ul>` : ""}
         ${s.figure && !hasClip(s) ? `<figure class="sk-step-fig"><a href="${esc(s.figure.image)}" target="_blank" rel="noopener"><img src="${esc(s.figure.image)}" alt="${esc(s.figure.alt || "")}" loading="lazy"></a></figure>` : ""}
         ${s.tip ? `<p class="sk-tip">${esc(s.tip)}</p>` : ""}
       </section>`).join("");
