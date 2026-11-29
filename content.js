@@ -129,7 +129,7 @@ window.SKINKIT = {
       { name: "Conductive fabric tape", note: "Becomes the three lines on each wire module.", image: "images/mat-conductive-tape.jpg" },
       { name: "Mini magnets", note: "2 mm wide, 1 mm thick.", image: "images/mat-magnets.jpg" },
       { name: "Scissors", note: "For cutting the tape and the magnet sheet into strips." },
-      { name: "Double-sided tape", note: "Covers the second skin cloth sheet, and cut into small triangles for the corners of each diamond.", image: "images/mat-tape-roll-2.jpg" },
+      { name: "Double-sided tape", note: "Covers the second skin cloth sheet, and cut into small triangles for the corners of each diamond.", image: "images/mat-double-sided-scotch.jpg" },
       { name: "Tweezers", note: "For placing and lining up the tiny magnets.", image: "images/mat-tweezers-3.jpg" },
       { name: "Single-sided tape", note: "Clear tape, like Scotch tape. Holds the skin cloth sheet still on the template, then seals the magnets in." },
       { name: "Craft knife and ruler", note: "On a cutting mat. For cutting the magnet sheet into long strips." },
