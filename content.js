@@ -133,6 +133,7 @@ window.SKINKIT = {
       { name: "Tweezers", note: "For placing and lining up the tiny magnets.", image: "images/mat-tweezers-3.jpg" },
       { name: "Single-sided tape", note: "Clear tape, like Scotch tape. Holds the skin cloth sheet still on the template, then seals the magnets in." },
       { name: "Craft knife and ruler", note: "On a cutting mat. For cutting the magnet sheet into long strips." },
+      { name: "Cutting mat", note: "Work on it so the craft knife does not cut into your table." },
       { name: "Arrow stickers", note: "Small red arrows. One goes on each wire module to show which way the signal flows." }
     ],
     use: [
@@ -207,7 +208,8 @@ window.SKINKIT = {
           { item: "Double-sided tape", x: 20.6, y: 30, w: 12, h: 15 },
           { item: "Craft knife and ruler", x: 15.9, y: 51.5, w: 7.5, h: 37.5 },
           { item: "Magnet template", x: 32.6, y: 36, w: 27.4, h: 63 },
-          { item: "Second skin cloth sheet", x: 60, y: 40, w: 17.6, h: 45 }
+          { item: "Second skin cloth sheet", x: 60, y: 40, w: 17.6, h: 45 },
+          { item: "Cutting mat", x: 80, y: 74, w: 15, h: 20 }
         ]
       } },
     { chapter: "m2", shot: "1-07a", title: "Lay the skin cloth over the template", figure: { image: "images/tape-layers-v2.png", alt: "Three stages seen from above: single-sided tape on the four edges, then double-sided tape over the whole sheet, then single-sided tape over the magnets. Below, a side view of the layers from bottom to top: template paper (not stuck), skin cloth, double-sided tape, magnets, single-sided tape." }, text: "Print the magnet template on US Letter paper at 100% (actual size, not Fit to page). Lay your second skin cloth sheet on top of it. Skin cloth is see-through, so the pattern shows. Then fix all four edges in place with single-sided tape, so the sheet cannot slide while you work on it.", tip: "One sheet holds 64 black and 64 white short strips, the magnets for up to 64 wire modules (fewer if you make Cross), so you place them all in one go.", need: ["Second skin cloth sheet", "Magnet template", "Single-sided tape"], media: { video: "images/1-07a-v6.mp4", marks: [
