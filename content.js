@@ -260,7 +260,7 @@ window.SKINKIT = {
           { t: 19.3, text: "Leave the backing on for now" }
         ] } },
     { chapter: "m2", shot: "1-07c", title: "Choose the strips and where they go", onlyFor: ["flat", "flap-in", "double-flaps", "cross"], figureByType: {
-        "flat": { image: "images/flat-strips-v2.png", alt: "Three steps for Flat: pick a strip from a black-dot row and one from a white-dot row; hold them face to face, they should snap together (if they push apart, swap one); place them, black just inside the square at the input end and white at the output end." },
+        "flat": { image: "images/flat-strips-v3.png", alt: "Three steps for Flat: pick a strip from a black-dot row and one from a white-dot row; hold them face to face, they should snap together (if they push apart, swap one); place them, black just inside the square at the input end and white at the output end." },
         "flap-in": { image: "images/template-flap-in-out.png", alt: "Flap-in and Flap-out on the template. Flap-in: white strip on the input flap, white strip just inside the square at the output end. Flap-out: black strip just inside the square at the input end, black strip on the output flap." },
         "double-flaps": { image: "images/template-double-flaps.png", alt: "Double flaps on the template: white strip on the input flap, black strip on the output flap." },
         "cross": { image: "images/template-cross.png", alt: "Cross on the template: one strip per arm, white on the two input arms, black on the two output arms." }
