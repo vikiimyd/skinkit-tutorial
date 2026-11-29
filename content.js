@@ -270,7 +270,7 @@ window.SKINKIT = {
       "double-flaps": "1 white + 1 black. White on the input flap, black on the output flap. Both flip when the flaps fold.",
       "cross": "You need 4 strips: 2 from white-dot rows and 2 from black-dot rows, one strip per arm.\n1. Pair them first: hold a white strip and a black strip face to face. If they snap together, they are a pair.\n2. White strips go on the two input arms, black strips on the two output arms (see the drawing).\n3. Each strip covers its arm, with its plain edge along the edge of the centre square.\n4. Lay them in place, same side up as on the sheet.\nThe arms fold under when you use the module, which flips the strips. That is why the input arms take white."
     }, tip: "", need: ["Skin cloth diamonds"], mediaByType: {
-        flat: { video: "images/1-07c-flat-v9.mp4", marks: [
+        flat: { video: "images/1-07c-flat-v10.mp4", marks: [
           { t: 0, text: "Hold two strips face to face: a pair snaps together" },
           { t: 2.8, text: "Lay one just inside each end of the square" },
           { t: 5.2, text: "Each strip is as long as the inner square, so it lines up easily" }
@@ -288,7 +288,7 @@ window.SKINKIT = {
       "flap-in": "Flap-in and Flap-out are made the same way, just mirrored. The video shows one of them.",
       "cross": "1. Cut six lines of conductive tape, about 6 cm each. That is a little longer than the module, so each end folds over and covers the magnet on the other side.\n2. Lay three lines across, starting with the middle one. Keep each line straight and line its ends up with the edge of the strips. Press it flat.\n3. Before laying the other three, work out where lines may touch. Follow the arrows: only three crossings may connect, bottom-left, middle and top-right. Cover the other six crossings with a piece of tape a little wider than the line, so those lines cannot touch.\n4. Lay three lines the other way, the same way as before, over the taped spots.\n5. If a line comes out too short, you can add a short extra piece, but it looks messy and conducts less well, so cut a new line if you can.\n6. Cover everything once more with tape before the labels. The underside of each arm is not insulated, so when an arm folds over, its lines would touch the lines underneath.\n7. Add two arrow stickers: one pointing left to right, one pointing bottom to top.\nA Cross is the same in all four directions: turn it to get any turn you need, so you never stick the arrows the other way round.\nThen test every line in the next step: the centre of a Cross shorts easily."
     }, tip: "Each line has to cover its magnet dots completely. A dot that is only partly covered may not connect.", need: ["Skin cloth diamonds", "Conductive fabric tape", "Scissors"], mediaByType: {
-        flat: { video: "images/1-05-flat-v9.mp4", marks: [
+        flat: { video: "images/1-05-flat-v10.mp4", marks: [
           { t: 0, text: "Lay a line of conductive tape across, over a magnet at each end, and press it flat" },
           { t: 7.3, text: "Do the same for three lines" },
           { t: 9.9, text: "A finished Flat module. The arrow shows which way the signal flows; trim it so it does not cover the joints" }
@@ -314,7 +314,7 @@ window.SKINKIT = {
         ] } },
 
     { chapter: "u1", shot: "3-03", note: true, title: "Pick a connection", text: "Choose how each pair of pieces joins, depending on the spot on your body and what the circuit needs there.", block: "joins", tip: "", need: ["Wire modules"], media: null },
-    { chapter: "u1", shot: "1-06c", title: "Connect the modules", text: "A circuit module sits across two wire modules. Magnets do all the joining, so nothing is sewn or soldered, and every piece comes apart again. All the types of wire module can connect to one another, so mix them however your design needs.", block: "connect", tip: "Two pieces only need their arrows to match in the direction you join them. Do not squeeze a circuit module in where pieces crowd together: leave a blank piece there instead.", media: { video: "images/1-06c-v5.mp4", marks: [
+    { chapter: "u1", shot: "1-06c", title: "Connect the modules", text: "A circuit module sits across two wire modules. Magnets do all the joining, so nothing is sewn or soldered, and every piece comes apart again. All the types of wire module can connect to one another, so mix them however your design needs.", block: "connect", tip: "Two pieces only need their arrows to match in the direction you join them. Do not squeeze a circuit module in where pieces crowd together: leave a blank piece there instead.", media: { video: "images/1-06c-v6.mp4", marks: [
           { t: 0, text: "Bring two wire modules edge to edge until they click in" },
           { t: 3.5, text: "Lay the circuit module across both: the magnets click it into place" },
           { t: 12, text: "Add the next wire module the same way: edge to edge until it clicks in" },
