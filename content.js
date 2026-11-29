@@ -104,7 +104,7 @@ window.SKINKIT = {
     use: {
       name: "Use the kit",
       audience: "For everyone",
-      pitch: "Learn how the modules connect, build a circuit, shape it for your body and wear it.",
+      pitch: "One short page on how the modules connect: how a circuit module sits on the wire modules, which way the arrows go, and how to lay the pieces out and join them.",
       note: ""
     },
     availability: "SkinKit is not for sale right now. Kits are used in Hybrid Body Lab workshops and courses."
@@ -150,9 +150,7 @@ window.SKINKIT = {
     // byType: after the step with choices, the chapter's steps are done once per wire module type,
     // and the step list shows one group per type.
     { id: "m2", path: "make", name: "Make the wire modules", byType: true },
-    { id: "u1", path: "use", name: "Get to know the kit" },
-    { id: "u2", path: "use", name: "Build a circuit" },
-    { id: "u3", path: "use", name: "Shape it and wear it" }
+    { id: "u1", path: "use", name: "Connect the modules" },
   ],
 
   // One step = one short looping clip. media: { video: "images/1-01.mp4" } or { image: "images/1-01.jpg" }.
@@ -315,18 +313,6 @@ window.SKINKIT = {
           { t: 12, text: "Test every line, in both directions" }
         ] } },
 
-    { chapter: "u1", shot: "2-00", title: "Gather your materials", text: "Lay out everything below so it is within reach.", materials: true, tip: "", media: {
-        image: "images/materials-use.jpg",
-        hotspots: [
-          { item: "Mini magnets", x: 8, y: 15, w: 26, h: 45, dot: [80, 55] },
-          { item: "Conductive fabric tape", x: 40, y: 19, w: 17, h: 14 },
-          { label: "Scissors", text: "For trimming tape and skin cloth.", x: 57, y: 15, w: 23, h: 21 },
-          { label: "Skin cloth", text: "Tattoo paper and stabilizer pressed together. The base of every wire module.", image: "images/mat-skin-cloth.jpg", x: 39, y: 38, w: 40, h: 46, dot: [50, 23] },
-          { item: "Double-sided tape", x: 23, y: 62, w: 15, h: 20 },
-          { item: "Circuit modules", x: 67, y: 67, w: 15, h: 15 }
-        ]
-      } },
-    { chapter: "u1", shot: "1-06", title: "Meet the modules", text: "There are 16 circuit modules, and each color is a different kind of job. Yellow senses, blue changes the signal, white acts, and red powers the circuit. Arrows printed on each module show which way the signal goes. You can use ready-made modules or make your own. Tap a color below to see only that kind.", tip: "", need: ["Circuit modules"], block: "modules", media: false },
     { chapter: "u1", shot: "1-06c", title: "How the modules connect", text: "A circuit module sits across two wire modules. Magnets do all the joining, so nothing is sewn or soldered, and every piece comes apart again.", block: "connect", tip: "Two pieces only need their arrows to match in the direction you join them. Do not squeeze a circuit module in where pieces crowd together: leave a blank piece there instead.", media: { video: "images/1-06c-v2.mp4", marks: [
           { t: 0, text: "Bring two wire modules edge to edge" },
           { t: 7, text: "Lay the circuit module across both" },
@@ -335,25 +321,17 @@ window.SKINKIT = {
           { t: 29.5, text: "Connected" }
         ] } },
     { chapter: "u1", shot: "2-01", title: "Follow the arrows", text: "There is one rule: the signal always flows in the direction of the arrows, from power to the end. Line up the arrows on the circuit modules with the arrows on the wire modules. The magnets only snap together the right way round.", tip: "", need: ["Circuit modules", "Wire modules"], media: null },
-    { chapter: "u2", shot: "2-02", title: "Start with power and an LED", text: "Connect Main power to an LED and switch it on. The LED lights up. Try this on the table first: it is the easiest way to test.", tip: "", need: [{ name: "Main power and LED modules", image: "images/mat-circuit-modules.jpg" }, "Wire modules"], media: null },
-    { chapter: "u2", shot: "2-03", title: "Add a sensor", text: "Put a Proximity sensor between the power and the LED. Now the LED only lights up when something comes close to the sensor.", tip: "", need: [{ name: "A Proximity module", image: "images/mat-circuit-modules.jpg" }, "Wire modules"], media: null },
-    { chapter: "u2", shot: "2-04", title: "Add a modifier", text: "Put a Blink module between the sensor and the LED. Now the LED blinks when something comes close. Swap modules or change their order to see what else you can make.", tip: "Nothing happens? Check every arrow points the same way and the magnets are snapped together.", need: [{ name: "A Blink module", image: "images/mat-circuit-modules.jpg" }, "Wire modules"], media: null },
-    { chapter: "u3", shot: "3-01", title: "Decide where to wear it", text: "Where on your body will it go? Is that spot flat or curved? How many modules will you use? What shape fits that spot best?", tip: "Forearm and wrist are good first choices: easy to reach and easy to see.", media: null },
-    { chapter: "u3", shot: "3-02", title: "Lay out the wire modules", text: "Fit the diamond wire modules together into the shape you want. Use the cross-shaped piece to turn a corner or split the circuit in two, and blank pieces for decoration.", tip: "", need: ["Wire modules"], media: { video: "images/3-02-v2.mp4", marks: [
+    { chapter: "u1", shot: "3-02", title: "Lay out the wire modules", text: "Fit the diamond wire modules together into the shape you want. Use the cross-shaped piece to turn a corner or split the circuit in two, and blank pieces for decoration.", tip: "", need: ["Wire modules"], media: { video: "images/3-02-v2.mp4", marks: [
           { t: 0, text: "A Flap-in or Flap-out module: fold its flap onto the next module" },
           { t: 6, text: "The magnets click together" },
           { t: 13.5, text: "Add the next one" },
           { t: 28.5, text: "A row of wire modules" }
         ] } },
-    { chapter: "u3", shot: "3-03", title: "Pick a connection", text: "Choose how each pair of pieces joins, depending on the spot on your body and what the circuit needs there.", block: "joins", tip: "", need: ["Wire modules"], media: { video: "images/3-03-v2.mp4", marks: [
+    { chapter: "u1", shot: "3-03", title: "Pick a connection", text: "Choose how each pair of pieces joins, depending on the spot on your body and what the circuit needs there.", block: "joins", tip: "", need: ["Wire modules"], media: { video: "images/3-03-v2.mp4", marks: [
           { t: 0, text: "Wire to wire: put a Flat module next to a module with a flap" },
           { t: 2.4, text: "Fold the flap onto the Flat module so their magnets meet" },
           { t: 7.6, text: "Line up the arrows, fold the flap under, and the two modules hold together" }
         ] } },
-    { chapter: "u3", shot: "3-04", title: "Preview it on your body", text: "Hold the device on your body and look in the mirror. Rearrange pieces or swap modules until you like it.", tip: "", media: null },
-    { chapter: "u3", shot: "3-05", title: "Make it permanent and decorate", text: "When the layout is final, secure the joints between wire modules with double-sided tape. Then, if you like, decorate it with washi tape, stickers, gems or markers.", tip: "Keep decorations off the magnets and metal lines so the circuit still works.", need: ["Double-sided tape", { name: "Decorations (optional)", note: "Washi tape, stickers, gems or markers" }], media: null },
-    { chapter: "u3", shot: "3-06", title: "Put it on", text: "Apply medical-grade double-sided tape to the back and press the device onto clean, dry skin. Switch on the power and try it out.", tip: "", need: [{ name: "Medical-grade double-sided tape", image: "images/mat-tape.jpg" }], media: null },
-    { chapter: "u3", shot: "3-07", title: "Take it off", text: "Peel it off slowly from one corner while holding the skin flat, the way you take off a bandage. Unsnap the electronic modules and keep them for your next project. The wire modules can't be reused once they have been stuck on skin.", tip: "Avoid hairy parts of the body when you put it on: taking it off there hurts.", media: null }
   ],
 
   glossary: [

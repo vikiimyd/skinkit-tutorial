@@ -2,7 +2,7 @@
 // Where you are is kept in the address after "#":
 //   #about        Part 1, what SkinKit is
 //   #tutorial     Part 2, choose a path
-//   #make-3       Part 2, step 3 of "Make the kit" (#use-3 for "Use the kit")
+//   #make-3       Part 2, step 3 of "Make the kit" (#use-3 opens the one-page "Use the kit" at its part 3)
 // If the host site already uses "#" for its own pages, set window.SKINKIT_USE_HASH = false
 // before this script; the page then switches parts without touching the address.
 (function () {
@@ -356,14 +356,14 @@
       const n = steps.filter(isDone).length;
       const firstOpen = steps.findIndex((s) => !isDone(s));
       const target = n && firstOpen > 0 ? firstOpen + 1 : 1;
-      const go = n && firstOpen > 0 ? `Continue at step ${target}` : n === steps.length && n ? "Go through it again" : "Start";
-      return `<a class="sk-path" href="#${p}-${target}">
+      const go = p === "use" ? "Open" : n && firstOpen > 0 ? `Continue at step ${target}` : n === steps.length && n ? "Go through it again" : "Start";
+      return `<a class="sk-path" href="#${p}-${p === "use" ? 1 : target}">
         <div class="sk-how-visual" aria-hidden="true">${visuals[p] ? visuals[p].innerHTML : ""}</div>
         <p class="sk-eyebrow">${esc(info.audience || eyebrow[p])}</p>
         <h2>${esc(info.name)}</h2>
         <p>${esc(info.pitch)}</p>
         ${info.highlight ? `<p class="sk-callout">${esc(info.highlight)}</p>` : ""}
-        <p class="sk-path-meta">${steps.length} steps: ${esc(chs.map((c) => c.name).join(", "))}${n ? ` · ${n} done` : ""}</p>
+        <p class="sk-path-meta">${p === "use" ? `One page, ${steps.length} short parts` : `${steps.length} steps: ${esc(chs.map((c) => c.name).join(", "))}${n ? ` · ${n} done` : ""}`}</p>
         ${info.note ? `<p class="sk-note">${esc(info.note)}</p>` : ""}
         <span class="sk-path-go">${go} →</span>
       </a>`;
@@ -371,6 +371,33 @@
     $("sk-paths").innerHTML = html;
     if ($("sk-intro-paths")) $("sk-intro-paths").innerHTML = html;
     $("sk-availability").textContent = K.paths.availability || "";
+  }
+
+  // ---------- Part 2: "Use the kit" on one page ----------
+  function renderUsePage(n) {
+    const box = $("sk-onepage");
+    const info = K.paths.use;
+    const steps = stepsOf("use");
+    const hasClip = (s) => s.media && (s.media.video || s.media.image || s.media.youtube);
+    box.innerHTML = `<a class="sk-toc-switch" href="#tutorial">Change path</a>` +
+      `<p class="sk-eyebrow">${esc(info.audience || "")}</p><h1 class="sk-headline">${esc(info.name)}</h1><p class="sk-lead">${esc(info.pitch)}</p>` +
+      steps.map((s, i) => `<section class="sk-one" id="sk-one-${i + 1}">
+        <h2 class="sk-step-title"><span class="sk-one-n">${i + 1}</span>${esc(titleOf(s))}</h2>
+        ${hasClip(s) ? `<div class="sk-media sk-media--wide"></div><div class="sk-scrub" hidden></div>` : ""}
+        ${s.callout ? `<p class="sk-callout">${esc(s.callout)}</p>` : ""}
+        <p class="sk-step-text">${esc(s.text)}</p>
+        ${s.block ? `<div class="sk-step-block">${stepBlock(s.block)}</div>` : ""}
+        ${s.tip ? `<p class="sk-tip">${esc(s.tip)}</p>` : ""}
+      </section>`).join("");
+    steps.forEach((s, i) => {
+      const sec = $("sk-one-" + (i + 1));
+      const mb = sec.querySelector(".sk-media");
+      if (!mb) return;
+      renderMedia(mb, s.media, "", "", s.title);
+      renderScrub(sec.querySelector(".sk-scrub"), mb.querySelector("video"), s.media.marks);
+    });
+    const target = n > 1 && $("sk-one-" + n);
+    if (target) target.scrollIntoView({ block: "start" }); else toTopOf(root);
   }
 
   // ---------- Part 2: step by step ----------
@@ -779,7 +806,14 @@
   function render(r) {
     const prevView = view;
     const m = /^(make|use)-(\d+)$/.exec(r);
-    if (m) {
+    $("sk-onepage").hidden = true;
+    if (m && m[1] === "use") {
+      showView("tutorial");
+      $("sk-chooser").hidden = true;
+      $("sk-stepper").hidden = true;
+      $("sk-onepage").hidden = false;
+      renderUsePage(parseInt(m[2], 10));
+    } else if (m) {
       showView("tutorial");
       $("sk-chooser").hidden = true;
       $("sk-stepper").hidden = false;

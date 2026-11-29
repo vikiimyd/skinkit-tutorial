@@ -374,3 +374,10 @@ button.sk-choice:hover, button.sk-choice:focus-visible { border-color: var(--sk-
 @media (prefers-reduced-motion: reduce) {
   .sk-progress-bar { transition: none; }
 }
+
+/* "Use the kit": every step on one page */
+.sk-onepage { display: grid; gap: 18px; padding-top: 40px; max-width: 860px; }
+.sk-onepage .sk-toc-switch { justify-self: start; }
+.sk-one { display: grid; gap: 14px; padding-top: 34px; border-top: 1px solid var(--sk-line); scroll-margin-top: 20px; }
+.sk-one:first-of-type { border-top: 0; padding-top: 10px; }
+.sk-one-n { display: inline-block; min-width: 1.6em; color: var(--sk-text); opacity: .55; }
