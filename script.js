@@ -363,7 +363,7 @@
         <h2>${esc(info.name)}</h2>
         <p>${esc(info.pitch)}</p>
         ${info.highlight ? `<p class="sk-callout">${esc(info.highlight)}</p>` : ""}
-        <p class="sk-path-meta">${p === "use" ? `One page, ${steps.length} short parts` : `${steps.length} steps: ${esc(chs.map((c) => c.name).join(", "))}${n ? ` · ${n} done` : ""}`}</p>
+        <p class="sk-path-meta">${p === "use" ? `One page: one step to connect the modules, plus a few things to keep in mind` : `${steps.length} steps: ${esc(chs.map((c) => c.name).join(", "))}${n ? ` · ${n} done` : ""}`}</p>
         ${info.note ? `<p class="sk-note">${esc(info.note)}</p>` : ""}
         <span class="sk-path-go">${go} →</span>
       </a>`;
@@ -381,8 +381,9 @@
     const hasClip = (s) => s.media && (s.media.video || s.media.image || s.media.youtube);
     box.innerHTML = `<a class="sk-toc-switch" href="#tutorial">Change path</a>` +
       `<p class="sk-eyebrow">${esc(info.audience || "")}</p><h1 class="sk-headline">${esc(info.name)}</h1><p class="sk-lead">${esc(info.pitch)}</p>` +
-      steps.map((s, i) => `<section class="sk-one" id="sk-one-${i + 1}">
-        <h2 class="sk-step-title"><span class="sk-one-n">${i + 1}</span>${esc(titleOf(s))}</h2>
+      steps.map((s, i) => `<section class="sk-one${s.note ? " sk-one--note" : ""}" id="sk-one-${i + 1}">
+        ${s.note ? `<p class="sk-eyebrow">Good to know</p><h3 class="sk-step-title sk-one-note-title">${esc(titleOf(s))}</h3>`
+          : `<h2 class="sk-step-title">${esc(titleOf(s))}</h2>`}
         ${hasClip(s) ? `<div class="sk-media sk-media--wide"></div><div class="sk-scrub" hidden></div>` : ""}
         ${s.callout ? `<p class="sk-callout">${esc(s.callout)}</p>` : ""}
         <p class="sk-step-text">${esc(s.text)}</p>
