@@ -484,7 +484,7 @@
     const picked = moduleTypes.find((t) => t.id === moduleType);
     typeBox.hidden = !notes;
     typeBox.innerHTML = notes
-      ? `<div class="sk-type-chips" role="group" aria-label="Wire module type">${moduleTypes.map((t) =>
+      ? `<div class="sk-type-chips" role="group" aria-label="Wire module type">${moduleTypes.filter((t) => !s.onlyFor || s.onlyFor.includes(t.id)).map((t) =>
           `<button type="button" class="sk-chip" data-type="${esc(t.id)}" aria-pressed="${t.id === moduleType}">${esc(t.name)}</button>`).join("")}</div>` +
         (picked && notes[moduleType] ? `<p class="sk-type-note"><strong>${esc(picked.name)}:</strong> ${esc(notes[moduleType])}</p>` : "")
       : "";
@@ -591,7 +591,7 @@
       const items = steps.map((s, i) => ({ s, i })).filter((x) => x.s.chapter === c.id);
       const typed = items.filter((x) => typedStep(x.s));
       if (!c.byType || !typed.length) return `<h4>${esc(c.name)}</h4>` + items.map((x) => stepBtn(x)).join("");
-      // One group per wire module type; the picked type is open and lists its steps. Blank has nothing to make.
+      // One group per wire module type; the picked type is open and lists its steps (Blank only tapes the corners).
       const choices = (items.find((x) => x.s.choices) || {}).s.choices || [];
       const groups = choices.map((t) => {
         if (!t.go) return `<p class="sk-toc-type is-blank">${esc(t.name)} <small>nothing to make</small></p>`;
