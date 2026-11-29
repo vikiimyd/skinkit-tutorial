@@ -298,11 +298,10 @@ window.SKINKIT = {
           { t: 10, text: "Fold the arms under" },
           { t: 18, text: "Finished Cross" }
         ] },
-        flat: { video: "images/1-05-flat-v4.mp4", marks: [
-          { t: 0, text: "Lay a strip of conductive tape across, over a magnet at each end" },
-          { t: 5.5, text: "Press it flat, then add the next line" },
-          { t: 15, text: "Three lines" },
-          { t: 17.5, text: "A finished Flat module" }
+        flat: { video: "images/1-05-flat-v5.mp4", marks: [
+          { t: 0, text: "Lay a line of conductive tape across, over a magnet at each end, and press it flat" },
+          { t: 7.3, text: "Do the same for three lines" },
+          { t: 9.9, text: "A finished Flat module" }
         ] },
         "flap-in": { video: "images/1-05-flap-v1.mp4", marks: [
           { t: 0, text: "Stick a line across, over a magnet at each end" },
