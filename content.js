@@ -119,7 +119,7 @@ window.SKINKIT = {
       { name: "Plastic scraper", note: "Presses the layers flat and pushes out bubbles." },
       { name: "Scissors and water", note: "" },
       { name: "Foam brush or sponge", note: "Anything that wets the paper backing works. Spread water over it so it lifts off." },
-      { name: "Electronic cutting machine", note: "Cuts the skin cloth into diamonds with 4 cm sides. We share the cut file, so you can download it and cut the same shapes.", link: { text: "Download the cut file", href: "" } }
+      { name: "Electronic cutting machine", note: "Cuts the skin cloth into diamonds with 4 cm sides. We share the cut file, so you can download it and cut the same shapes.", link: { text: "Download the cut file (Silhouette Studio, .studio3)", href: "files/skinkit-diamonds-40mm.studio3", download: "skinkit-diamonds-40mm.studio3" } }
     ],
     // Second half of the make path: turning skin cloth into wire modules (step with materials: "modules")
     modules: [

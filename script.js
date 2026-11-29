@@ -494,7 +494,7 @@
   }
   function matLink(l) {
     return l.href
-      ? `<a class="sk-mat-link" href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.text)} ↓</a>`
+      ? `<a class="sk-mat-link" href="${esc(l.href)}"${l.download ? ` download="${esc(l.download)}"` : ` target="_blank" rel="noopener"`}>${esc(l.text)} ↓</a>`
       : `<span class="sk-mat-link is-soon">${esc(l.text)} (link coming soon)</span>`;
   }
   function addHotspots(box, spots, path) {
