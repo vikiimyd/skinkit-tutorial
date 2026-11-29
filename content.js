@@ -118,7 +118,7 @@ window.SKINKIT = {
       { name: "Water-soluble stabilizer", note: "Sulky water-soluble textile stabilizer, the middle layer.", image: "images/mat-stabilizer.jpg" },
       { name: "Plastic scraper", note: "Presses the layers flat and pushes out bubbles." },
       { name: "Scissors and water", note: "" },
-      { name: "Foam brush", note: "Spreads water over the paper backing so it lifts off." },
+      { name: "Foam brush or sponge", note: "Anything that wets the paper backing works. Spread water over it so it lifts off." },
       { name: "Electronic cutting machine", note: "Cuts the skin cloth into diamonds with 4 cm sides. We share the cut file, so you can download it and cut the same shapes.", link: { text: "Download the cut file", href: "" } }
     ],
     // Second half of the make path: turning skin cloth into wire modules (step with materials: "modules")
@@ -168,7 +168,7 @@ window.SKINKIT = {
   wireBase: "double-flaps",
   steps: [
     { chapter: "m1", shot: "1-01", title: "Gather your materials", callout: "You make two sheets of skin cloth: one for the cutting machine to cut into diamonds, and one for the magnets that you cut with scissors.", text: "Lay out everything below so it is within reach. The list is for both sheets.", materials: true, tip: "", media: {
-        image: "images/materials-make.jpg",
+        image: "images/materials-make-v2.jpg",
         // Clickable things on the photo, in % of its width/height (a dot marks each one; dot: [x, y] in % of the area moves it). item = a name from materials (uses its note and image);
         // label/text/image override or describe things that are not on the list.
         hotspots: [
@@ -176,7 +176,8 @@ window.SKINKIT = {
           { item: "Plastic scraper", x: 47, y: 4, w: 15, h: 19 },
           { item: "Temporary tattoo paper", x: 15, y: 28, w: 29, h: 69 },
           { label: "Adhesive sheets", text: "Come in the tattoo paper package. One goes on the shiny side of each tattoo paper.", image: "images/mat-adhesive.jpg", x: 47, y: 29, w: 28, h: 66 },
-          { label: "Scissors", text: "For cutting the stabilizer to the size of the paper.", x: 74, y: 16, w: 12, h: 51 }
+          { label: "Scissors", text: "For cutting the stabilizer to the size of the paper.", x: 74, y: 16, w: 12, h: 51 },
+          { item: "Foam brush or sponge", x: 76.4, y: 74.2, w: 22.5, h: 22.8 }
         ]
       } },
     { chapter: "m1", shot: "1-02", title: "Add adhesive to two tattoo papers", text: "Take two sheets of temporary tattoo paper. On the shiny silicone side of each, apply the double-sided adhesive sheet that comes in the package. You end up with two identical sheets, each with adhesive on its shiny side.", tip: "", need: ["Temporary tattoo paper", { name: "Adhesive sheets", note: "From the tattoo paper package", image: "images/mat-adhesive.jpg" }, "Plastic scraper"], media: { video: "images/1-02-v7.mp4", marks: [
@@ -192,7 +193,7 @@ window.SKINKIT = {
           { t: 10.43, text: "Add the second tattoo paper on the other side" },
           { t: 16.73, text: "Press out the bubbles again" }
         ] } },
-    { chapter: "m1", shot: "1-04", title: "Peel and dry", text: "Wet both sides with water. The paper backings will lift off easily. Let it dry for a few days. This is your skin cloth. Repeat Steps 2 to 4 to make the second sheet.", tip: "", need: ["Water", "Foam brush"], media: { video: "images/1-04-v7.mp4", marks: [
+    { chapter: "m1", shot: "1-04", title: "Peel and dry", text: "Wet both sides with water. The paper backings will lift off easily. Let it dry for a few days. This is your skin cloth. Repeat Steps 2 to 4 to make the second sheet.", tip: "", need: ["Water", "Foam brush or sponge"], media: { video: "images/1-04-v7.mp4", marks: [
           { t: 0, text: "Wet the paper backing" },
           { t: 5.43, text: "Flip it over" },
           { t: 7.37, text: "Wet the other side" },
