@@ -432,3 +432,6 @@ button.sk-choice:hover, button.sk-choice:focus-visible { border-color: var(--sk-
   .sk-one-clip { grid-template-columns: minmax(0, 1fr); gap: 16px; }
 }
 @media (max-width: 760px) { .sk-one-split { grid-template-columns: minmax(0, 1fr); gap: 12px; } }
+.sk-one-split { align-items: start; }
+#sk-root .sk-one-split .sk-step-fig img { max-height: 300px; }
+.sk-one .sk-conn-types img { aspect-ratio: 16 / 7; }
