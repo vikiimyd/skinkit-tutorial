@@ -279,9 +279,7 @@ window.SKINKIT = {
           { t: 0, text: "Lay one strip at one end of the diamond" },
           { t: 4.7, text: "Then one at the other end" }
         ] }
-      }, media: { video: "images/1-07c-v1.mp4", marks: [
-          { t: 0, text: "Lay a strip at each end of the diamond" }
-        ] } },
+      }, media: null },
     { chapter: "m2", shot: "1-05", title: "Add the three lines", onlyFor: ["flat", "flap-in", "double-flaps", "cross"], titleByType: { "cross": "Add the six lines" }, figureByType: { "cross": { image: "images/cross-lines-v2.png", alt: "Cross in four steps: three conductive lines across; tape over the six crossings that must not touch; three lines down, touching only at bottom-left, middle and top-right; tape over the centre and add two arrows, left to right and bottom to top." } }, text: "Peel the backing off a strip of conductive fabric tape. Stick it across the diamond so it fully covers one magnet at each end, and fold each end around the edge of the flap. Repeat twice more for three lines: power, ground and signal. A Cross has six lines, three in each direction. Then stick an arrow sticker in the middle to show which way the signal flows.", callout: "The arrow on your first module can point either way. On every module after that, follow the first one: hold the new module next to it so their magnets snap together, and point its arrow the same way. Only modules that connect let the circuit run.", forType: {
       "double-flaps": "Run each line from one flap across to the other.",
       "flat": "Cut each line long enough to cover the magnets at both ends. At the end, trim the arrow sticker so it does not cover the joint, and stick it in the middle.",
