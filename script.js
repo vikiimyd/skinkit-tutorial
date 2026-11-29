@@ -404,6 +404,10 @@
       const figInBox = !(media && (media.video || media.image || media.youtube)) && !!figData && s.media !== false;
       $("sk-step-media").classList.toggle("sk-media--fig", figInBox);
       renderMedia($("sk-step-media"), figInBox ? { image: figData.image } : media, otherType ? typeName : "Clip " + s.shot, otherType ? "Video coming soon" : "Video goes here", figInBox ? (figData.alt || s.title) : s.title);
+      if (figInBox) {
+        const im = $("sk-step-media").querySelector("img");
+        if (im) { im.style.cursor = "zoom-in"; im.title = "Open full size"; im.addEventListener("click", () => window.open(figData.image, "_blank", "noopener")); }
+      }
       if (media && media.image && media.hotspots) addHotspots($("sk-step-media"), media.hotspots, path);
       const block = $("sk-step-block");
       block.hidden = !s.block;

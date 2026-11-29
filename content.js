@@ -286,18 +286,13 @@ window.SKINKIT = {
       }, media: { video: "images/1-07c-v1.mp4", marks: [
           { t: 0, text: "Stick a strip at each end of the diamond" }
         ] } },
-    { chapter: "m2", shot: "1-05", title: "Add the three lines", text: "Peel the backing off a strip of conductive fabric tape. Stick it across the diamond so it covers one magnet at each end, and fold each end around the edge of the flap. Repeat twice more for three lines: power, ground and signal. Then stick an arrow sticker in the middle to show which way the signal flows.", callout: "The arrow on your first module can point either way. On every module after that, follow the first one: hold the new module next to it so their magnets snap together, and point its arrow the same way. Only modules that connect let the circuit run.", forType: {
+    { chapter: "m2", shot: "1-05", title: "Add the three lines", figureByType: { "cross": { image: "images/cross-lines-v1.png", alt: "Cross in four steps: three conductive lines across; tape over the six crossings that must not touch; three lines down, touching only at bottom-left, middle and top-right; tape over the centre and add two arrows, left to right and top to bottom." } }, text: "Peel the backing off a strip of conductive fabric tape. Stick it across the diamond so it covers one magnet at each end, and fold each end around the edge of the flap. Repeat twice more for three lines: power, ground and signal. Then stick an arrow sticker in the middle to show which way the signal flows.", callout: "The arrow on your first module can point either way. On every module after that, follow the first one: hold the new module next to it so their magnets snap together, and point its arrow the same way. Only modules that connect let the circuit run.", forType: {
       "double-flaps": "Run each line from one flap across to the other.",
       "flat": "Cut each line long enough to cover the magnets at both ends. At the end, trim the arrow sticker so it does not cover the joint, and stick it in the middle.",
       "flap-in": "Flap-in and Flap-out are made the same way, just mirrored, so they share this video.",
       "flap-out": "Flap-in and Flap-out are made the same way, just mirrored, so they share this video.",
       "cross": "Cut six lines of conductive tape, about 6 cm each: a little longer than the module, so each end folds over and covers the magnet on the other side. Start with the middle line. Where the lines cross, follow the arrows: only the bottom-left, middle and top-right points may connect. Cover the other crossings with tape before you lay the lines the other way, so they cannot short. Finish by sealing the centre with tape and adding two arrow stickers, one left to right and one top to bottom."
     }, tip: "", need: ["Skin cloth diamonds", "Conductive fabric tape", "Scissors"], mediaByType: {
-        cross: { video: "images/1-05-cross-v3.mp4", marks: [
-          { t: 0, text: "Run three lines across in one direction, then three the other way" },
-          { t: 10, text: "Fold the arms under" },
-          { t: 18, text: "Finished Cross" }
-        ] },
         flat: { video: "images/1-05-flat-v5.mp4", marks: [
           { t: 0, text: "Lay a line of conductive tape across, over a magnet at each end, and press it flat" },
           { t: 7.3, text: "Do the same for three lines" },
