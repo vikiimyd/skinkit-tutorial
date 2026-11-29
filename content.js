@@ -172,12 +172,12 @@ window.SKINKIT = {
         // Clickable things on the photo, in % of its width/height (a dot marks each one; dot: [x, y] in % of the area moves it). item = a name from materials (uses its note and image);
         // label/text/image override or describe things that are not on the list.
         hotspots: [
-          { item: "Water-soluble stabilizer", x: 11, y: 6, w: 35, h: 20 },
-          { item: "Plastic scraper", x: 47, y: 4, w: 15, h: 19 },
-          { item: "Temporary tattoo paper", x: 15, y: 28, w: 29, h: 69 },
-          { label: "Adhesive sheets", text: "Come in the tattoo paper package. One goes on the shiny side of each tattoo paper.", image: "images/mat-adhesive.jpg", x: 47, y: 29, w: 28, h: 66 },
-          { label: "Scissors", text: "For cutting the stabilizer to the size of the paper.", x: 74, y: 16, w: 12, h: 51 },
-          { item: "Foam brush or sponge", x: 1.5, y: 43, w: 12, h: 42.5 }
+          { item: "Water-soluble stabilizer", x: 16.5, y: 6, w: 35, h: 20 },
+          { item: "Plastic scraper", x: 52.5, y: 4, w: 15, h: 19 },
+          { item: "Temporary tattoo paper", x: 20.5, y: 28, w: 29, h: 69 },
+          { label: "Adhesive sheets", text: "Come in the tattoo paper package. One goes on the shiny side of each tattoo paper.", image: "images/mat-adhesive.jpg", x: 52.5, y: 29, w: 28, h: 66 },
+          { label: "Scissors", text: "For cutting the stabilizer to the size of the paper.", x: 79.5, y: 16, w: 12, h: 51 },
+          { item: "Foam brush or sponge", x: 7.0, y: 43, w: 12, h: 42.5 }
         ]
       } },
     { chapter: "m1", shot: "1-02", title: "Add adhesive to two tattoo papers", text: "Take two sheets of temporary tattoo paper. On the shiny silicone side of each, apply the double-sided adhesive sheet that comes in the package. You end up with two identical sheets, each with adhesive on its shiny side.", tip: "", need: ["Temporary tattoo paper", { name: "Adhesive sheets", note: "From the tattoo paper package", image: "images/mat-adhesive.jpg" }, "Plastic scraper"], media: { video: "images/1-02-v7.mp4", marks: [
