@@ -258,20 +258,20 @@ window.SKINKIT = {
           { t: 19.3, text: "Leave the backing on for now" }
         ] } },
     { chapter: "m2", shot: "1-07c", title: "Stick the strips on", figureByType: {
-        "flat": { image: "images/template-flat.png", alt: "Flat on the template: a black strip just inside the square at the input end, a white strip just inside the square at the output end." },
+        "flat": { image: "images/flat-strips-v1.png", alt: "Three steps for Flat: pick a strip from a black-dot row and one from a white-dot row; hold them face to face, they should snap together (if they push apart, swap one); stick them on, black just inside the square at the input end and white at the output end." },
         "flap-in": { image: "images/template-flap-in.png", alt: "Flap-in on the template: white strip on the input flap, white strip just inside the square at the output end." },
         "flap-out": { image: "images/template-flap-out.png", alt: "Flap-out on the template: black strip just inside the square at the input end, black strip on the output flap." },
         "double-flaps": { image: "images/template-double-flaps.png", alt: "Double flaps on the template: white strip on the input flap, black strip on the output flap." },
         "cross": { image: "images/template-cross.png", alt: "Cross on the template: one strip per arm, white on the two input arms, black on the two output arms." }
       }, callout: "A flat end takes black at the input and white at the output. A flap flips over when it folds, so it takes the opposite colour: white on an input flap, black on an output flap.", figure: { image: "images/flap-fold-v1.png", alt: "Flap-in, open and then folded under: the white magnets on the flap turn over and act as black, where a flat end's black magnets sit." }, text: "Stick one strip at each end of the diamond, with its plain edge (no red marks) along the edge of the inner square: on a flap the strip covers the flap, on a flat end it sits just inside the square. The red arrows on the template show the way the signal flows.", forType: {
-      "flat": "1 black + 1 white. Both ends are flat: black just inside the square at the input end, white just inside the square at the output end. Hold the two strips together first: they should not match, because their poles are opposite. Stick them on with the double-sided tape over the magnet part. Each strip is as long as the inner square, so it lines up easily.",
+      "flat": "1 black + 1 white. Both ends are flat: black just inside the square at the input end, white just inside the square at the output end. From the strips you made, pick two with opposite poles, so they attract each other. To check, hold them face to face: if they snap together they are a pair; if they push apart, swap one for a strip from the other kind of row. Then stick them on, same side up as on the sheet, with the double-sided tape over the magnet part. Each strip is as long as the inner square, so it lines up easily.",
       "flap-in": "2 white. White on the input flap (it flips when the flap folds), white just inside the square at the output end. Flap-in and Flap-out are made the same way, just mirrored, so they share this video.",
       "flap-out": "2 black. Black just inside the square at the input end, black on the output flap (it flips when the flap folds). Flap-in and Flap-out are made the same way, just mirrored, so they share this video.",
       "double-flaps": "1 white + 1 black. White on the input flap, black on the output flap. Both flip when the flaps fold.",
       "cross": "2 white + 2 black, one per arm: white on the input arms, black on the output arms. The arms fold, which flips them."
     }, tip: "", need: ["Skin cloth diamonds"], mediaByType: {
         flat: { video: "images/1-07c-flat-v4.mp4", marks: [
-          { t: 0, text: "Check the two strips: they should not match" },
+          { t: 0, text: "Hold two strips face to face: a pair snaps together" },
           { t: 9, text: "Stick one just inside each end of the square" },
           { t: 17.5, text: "Each strip is as long as the inner square, so it lines up easily" }
         ] },
