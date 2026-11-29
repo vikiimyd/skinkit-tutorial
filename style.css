@@ -384,3 +384,4 @@ button.sk-choice:hover, button.sk-choice:focus-visible { border-color: var(--sk-
 .sk-one--note { gap: 10px; }
 .sk-one--note .sk-eyebrow { margin: 0; }
 .sk-one-note-title { font-size: 20px; padding-top: 0; }
+.sk-one .sk-step-text { white-space: pre-line; }
