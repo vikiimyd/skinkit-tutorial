@@ -134,7 +134,8 @@ window.SKINKIT = {
       { name: "Single-sided tape", note: "Clear tape, like Scotch tape. Holds the skin cloth sheet still on the template, then seals the magnets in." },
       { name: "Craft knife and ruler", note: "On a cutting mat. For cutting the magnet sheet into long strips." },
       { name: "Cutting mat", note: "Work on it so the craft knife does not cut into your table." },
-      { name: "Arrow stickers", note: "Small red arrows. One goes on each wire module to show which way the signal flows." }
+      { name: "Arrow stickers", note: "Small red arrows. One goes on each wire module to show which way the signal flows." },
+      { name: "Multimeter", note: "Only if you make a Cross: you test its lines for shorts at the end.", image: "images/mat-multimeter.jpg" }
     ],
     use: [
       { name: "Circuit modules", note: "The colored blocks, 2 × 2 cm each.", image: "images/mat-circuit-modules.jpg" },
@@ -320,7 +321,7 @@ window.SKINKIT = {
           { t: 20, text: "That's one line" },
           { t: 22, text: "Repeat twice more for three lines" }
         ] } },
-    { chapter: "m2", shot: "1-05x", onlyFor: ["cross"], title: "Test the lines", text: "A Cross has six lines that cross each other, so check each one before you use it. Set a multimeter to continuity, touch one probe to each end of a line, and check that the meter responds. Test every line, in both directions. The centre of a Cross shorts easily, and this is your last chance to catch it.", tip: "If a line does not connect, press the tape down firmly again or replace that strip.", need: [{ name: "Multimeter", note: "Set to continuity" }], media: { video: "images/1-05x-test-v2.mp4", marks: [
+    { chapter: "m2", shot: "1-05x", onlyFor: ["cross"], title: "Test the lines", text: "A Cross has six lines that cross each other, so check each one before you use it. Set a multimeter to continuity, touch one probe to each end of a line, and check that the meter responds. Test every line, in both directions. The centre of a Cross shorts easily, and this is your last chance to catch it.", tip: "If a line does not connect, press the tape down firmly again or replace that strip.", need: [{ name: "Multimeter", note: "Set to continuity", image: "images/mat-multimeter.jpg" }], media: { video: "images/1-05x-test-v2.mp4", marks: [
           { t: 0, text: "Turn the multimeter to continuity" },
           { t: 5, text: "Touch the probes to both ends of a line" },
           { t: 12, text: "Test every line, in both directions" }
