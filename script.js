@@ -65,6 +65,8 @@
   // "Done" is kept per type on those steps, so ticking Flat's magnets doesn't tick Cross's
   const doneKey = (s) => (typedStep(s) ? s.shot + "@" + moduleType : s.shot);
   const isDone = (s) => done.has(doneKey(s));
+  // titleByType: { cross: "..." } gives a step its own title for one wire module type
+  const titleOf = (s) => (s.titleByType && s.titleByType[moduleType]) || s.title;
   function setModuleType(id) {
     moduleType = id;
     try { localStorage.setItem(TYPE_KEY, id); } catch (e) { /* private mode: keep it in memory */ }
@@ -415,7 +417,7 @@
       if (s.block === "modules") renderModules();
       renderScrub($("sk-step-scrub"), $("sk-step-media").querySelector("video"), media && media.marks);
     }
-    $("sk-step-title").textContent = s.title;
+    $("sk-step-title").textContent = titleOf(s);
     $("sk-step-callout").textContent = s.callout || "";
     // An optional drawing that backs up the callout: figure: { image, alt }
     const fig = $("sk-step-fig");
@@ -557,7 +559,7 @@
   function renderToc() {
     const steps = stepsOf(cur.path);
     const stepBtn = ({ s, i }, sub) =>
-      `<button type="button" data-n="${i + 1}"${sub ? ' class="is-sub"' : ""}${i === cur.i ? ' aria-current="step"' : ""}><span class="sk-check">${isDone(s) ? "✓" : i + 1}</span><span>${esc(s.title)}</span></button>`;
+      `<button type="button" data-n="${i + 1}"${sub ? ' class="is-sub"' : ""}${i === cur.i ? ' aria-current="step"' : ""}><span class="sk-check">${isDone(s) ? "✓" : i + 1}</span><span>${esc(titleOf(s))}</span></button>`;
     $("sk-toc").innerHTML = chaptersOf(cur.path).map((c) => {
       const items = steps.map((s, i) => ({ s, i })).filter((x) => x.s.chapter === c.id);
       const typed = items.filter((x) => typedStep(x.s));
