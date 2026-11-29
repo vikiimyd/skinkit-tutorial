@@ -168,7 +168,7 @@ window.SKINKIT = {
   wireBase: "double-flaps",
   steps: [
     { chapter: "m1", shot: "1-01", title: "Gather your materials", callout: "You make two sheets of skin cloth: one for the cutting machine to cut into diamonds, and one for the magnets that you cut with scissors.", text: "Lay out everything below so it is within reach. The list is for both sheets.", materials: true, tip: "", media: {
-        image: "images/materials-make-v3.jpg",
+        image: "images/materials-make-v4.jpg",
         // Clickable things on the photo, in % of its width/height (a dot marks each one; dot: [x, y] in % of the area moves it). item = a name from materials (uses its note and image);
         // label/text/image override or describe things that are not on the list.
         hotspots: [
