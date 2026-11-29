@@ -117,6 +117,8 @@
 /* Media placeholders, like the lab site's #EEE image boxes */
 .sk-media { position: relative; aspect-ratio: 16 / 9; max-width: 100%; background: var(--sk-placeholder); overflow: hidden; }
 .sk-media--square { aspect-ratio: 1 / 1; }
+.sk-media--fig { background: #fff; border: 1px solid var(--sk-line); }
+.sk-media.sk-media--fig img { object-fit: contain; padding: 12px; box-sizing: border-box; }
 .sk-media video, .sk-media img, .sk-media iframe { width: 100%; height: 100%; object-fit: cover; border: 0; display: block; }
 .sk-placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; color: var(--sk-muted); text-align: center; padding: 12px; font-size: 13px; }
 .sk-placeholder strong { font-family: var(--sk-font-heading); font-weight: 400; text-transform: uppercase; letter-spacing: .08em; color: var(--sk-h3); }

@@ -384,6 +384,8 @@
     const otherType = !typeMedia && !!(s.forType && K.wireBase && moduleType !== K.wireBase);
     const typeKey = s.forType ? moduleType : "";
     const changed = cur.path !== path || cur.i !== i || cur.type !== typeKey;
+    // figureByType: { flat: {image, alt}, ... } shows the drawing for the picked wire module type
+    const figData = (s.figureByType && s.figureByType[moduleType]) || s.figure;
     cur.path = path;
     cur.i = i;
     cur.type = typeKey;
@@ -398,7 +400,10 @@
       $("sk-step-media").hidden = s.media === false;
       const media = typeMedia || (otherType && s.media && s.media.video ? null : s.media);
       const typeName = otherType ? (moduleTypes.find((t) => t.id === moduleType) || {}).name : "";
-      renderMedia($("sk-step-media"), media, otherType ? typeName : "Clip " + s.shot, otherType ? "Video coming soon" : "Video goes here", s.title);
+      // No clip yet but a drawing: show the drawing in the media box instead of an empty placeholder
+      const figInBox = !(media && (media.video || media.image || media.youtube)) && !!figData && s.media !== false;
+      $("sk-step-media").classList.toggle("sk-media--fig", figInBox);
+      renderMedia($("sk-step-media"), figInBox ? { image: figData.image } : media, otherType ? typeName : "Clip " + s.shot, otherType ? "Video coming soon" : "Video goes here", figInBox ? (figData.alt || s.title) : s.title);
       if (media && media.image && media.hotspots) addHotspots($("sk-step-media"), media.hotspots, path);
       const block = $("sk-step-block");
       block.hidden = !s.block;
@@ -409,10 +414,8 @@
     $("sk-step-title").textContent = s.title;
     $("sk-step-callout").textContent = s.callout || "";
     // An optional drawing that backs up the callout: figure: { image, alt }
-    // figureByType: { flat: {image, alt}, ... } shows the drawing for the picked wire module type
-    const figData = (s.figureByType && s.figureByType[moduleType]) || s.figure;
     const fig = $("sk-step-fig");
-    fig.hidden = !figData;
+    fig.hidden = !figData || $("sk-step-media").classList.contains("sk-media--fig");
     fig.innerHTML = figData ? `<a href="${esc(figData.image)}" target="_blank" rel="noopener"><img src="${esc(figData.image)}" alt="${esc(figData.alt || "")}" loading="lazy"></a>` +
       `<figcaption>${canHover ? "Click" : "Tap"} to open it full size.</figcaption>` : "";
     $("sk-step-text").textContent = s.text;
