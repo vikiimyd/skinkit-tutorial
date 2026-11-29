@@ -294,7 +294,7 @@ button.sk-choice:hover, button.sk-choice:focus-visible { border-color: var(--sk-
 .sk-type[hidden] { display: none; }
 .sk-type-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .sk-type-chips .sk-chip { padding: 5px 10px; font-size: 12px !important; }
-.sk-type-note { padding: 10px 14px; background: #f3f3f3; color: var(--sk-text); }
+.sk-type-note { padding: 10px 14px; background: #f3f3f3; color: var(--sk-text); white-space: pre-line; }
 .sk-type-note strong { color: var(--sk-heading); font-weight: 600; }
 #sk-root .sk-media[hidden] { display: none; }
 @media (max-width: 760px) { .sk-choices { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } }
