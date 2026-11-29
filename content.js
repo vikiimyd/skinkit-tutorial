@@ -191,12 +191,12 @@ window.SKINKIT = {
           { t: 10.98, text: "Add the second tattoo paper on the other side" },
           { t: 17.5, text: "Press out the bubbles again" }
         ] } },
-    { chapter: "m1", shot: "1-04", title: "Peel and dry", text: "Wet both sides with water. The paper backings will lift off easily. Let it dry. This is your skin cloth. Repeat Steps 2 to 4 to make the second sheet.", tip: "", need: ["Water", "Foam brush or sponge"], media: { video: "images/1-04-v9.mp4", marks: [
+    { chapter: "m1", shot: "1-04", title: "Peel and dry", text: "Wet both sides with water. The paper backings will lift off easily. Let it dry for about an hour. This is your skin cloth. Repeat Steps 2 to 4 to make the second sheet.", tip: "", need: ["Water", "Foam brush or sponge"], media: { video: "images/1-04-v10.mp4", marks: [
           { t: 0, text: "Wet the paper backing" },
           { t: 5.52, text: "Flip it over" },
           { t: 7.63, text: "Wet the other side" },
           { t: 12.08, text: "Peel the backing papers off slowly" },
-          { t: 21.38, text: "Let it dry" }
+          { t: 21.38, text: "Let it dry for about an hour" }
         ] } },
     { chapter: "m1", shot: "1-04c", title: "Cut it into diamonds", callout: "One sheet is for cutting. Save the other sheet whole for the next stage.", text: "Download our cut file (link below), open it in your cutting machine's software, load one dry sheet of skin cloth and cut. That is all. The saved sheet holds the magnets in Make the wire modules.", tip: "The diamonds have 4 cm sides and edges that fit into each other like a puzzle.", need: ["Electronic cutting machine"], media: false },
     { chapter: "m2", shot: "1-05m", title: "Gather your materials", callout: "Three layers of tape, three jobs: single-sided tape around the edges holds the sheet still, double-sided tape over the whole sheet holds the magnets, and single-sided tape on top seals them in.", text: "Lay out everything below. First you make the magnet strips, which every type of wire module uses.", materials: "modules", tip: "", media: {
