@@ -385,3 +385,9 @@ button.sk-choice:hover, button.sk-choice:focus-visible { border-color: var(--sk-
 .sk-one--note .sk-eyebrow { margin: 0; }
 .sk-one-note-title { font-size: 20px; padding-top: 0; }
 .sk-one .sk-step-text { white-space: pre-line; }
+/* "Which wire modules to pick": all five pieces in one row */
+.sk-choices.sk-choices--info { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.sk-choices--info .sk-choice { padding: 8px 8px 12px; gap: 5px; }
+.sk-choices--info .sk-choice-name { font-size: 12px; letter-spacing: .06em; }
+.sk-choices--info .sk-choice-text { font-size: 12px; line-height: 1.55; }
+@media (max-width: 700px) { .sk-choices.sk-choices--info { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
