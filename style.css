@@ -435,3 +435,5 @@ button.sk-choice:hover, button.sk-choice:focus-visible { border-color: var(--sk-
 .sk-one-split { align-items: start; }
 #sk-root .sk-one-split .sk-step-fig img { max-height: 300px; }
 .sk-one .sk-conn-types img { aspect-ratio: 16 / 7; }
+#sk-root .sk-sound { position: absolute; right: 12px; bottom: 12px; z-index: 2; padding: 6px 12px; font-size: 13px; color: #fff; background: rgba(20,20,20,.62); border: 0; border-radius: 999px; cursor: pointer; }
+#sk-root .sk-sound[aria-pressed="true"] { background: rgba(20,20,20,.4); }

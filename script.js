@@ -106,6 +106,16 @@
         v.addEventListener("click", () => (v.paused ? v.play() : v.pause()));
       }
       box.appendChild(v);
+      // Clips whose sound matters (a meter's beep) get a sound switch; they start muted like the rest
+      if (media.sound) {
+        const sb = document.createElement("button");
+        sb.type = "button";
+        sb.className = "sk-sound";
+        const set = () => { sb.textContent = v.muted ? "Sound off · tap to hear the beep" : "Sound on"; sb.setAttribute("aria-pressed", String(!v.muted)); };
+        sb.addEventListener("click", (e) => { e.stopPropagation(); v.muted = !v.muted; if (!v.muted) v.play(); set(); });
+        set();
+        box.appendChild(sb);
+      }
       // Paused sign: shows while the clip is stopped, so it does not look frozen
       if (!reduceMotion) {
         const sign = document.createElement("div");
