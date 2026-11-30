@@ -484,6 +484,7 @@
     const fig = $("sk-step-fig");
     fig.hidden = !figData || $("sk-step-media").classList.contains("sk-media--fig");
     fig.innerHTML = figData ? `<a href="${esc(figData.image)}" target="_blank" rel="noopener"><img src="${esc(figData.image)}" alt="${esc(figData.alt || "")}" loading="lazy"></a>` +
+      (figData.more || []).map((m) => `<a href="${esc(m.image)}" target="_blank" rel="noopener"><img src="${esc(m.image)}" alt="${esc(m.alt || "")}" loading="lazy"></a>`).join("") +
       `<figcaption>${canHover ? "Click" : "Tap"} to open it full size.</figcaption>` : "";
     $("sk-step-text").textContent = s.text;
     $("sk-step-tip").textContent = s.tip || "";
