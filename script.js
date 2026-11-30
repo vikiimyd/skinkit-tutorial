@@ -544,7 +544,11 @@
     $("sk-prev").disabled = i === 0;
     const last = i === steps.length - 1;
     const nextBtn = $("sk-next");
-    nextBtn.textContent = !last ? "Next" : path === "make" ? "Next: use the kit" : "Finish";
+    // The last make step asks what to do next instead of jumping straight to Use
+    const endMake = last && path === "make";
+    nextBtn.hidden = endMake;
+    $("sk-step-end").hidden = !endMake;
+    nextBtn.textContent = !last ? "Next" : "Finish";
     $("sk-progress-bar").style.width = ((i + 1) / steps.length) * 100 + "%";
   }
 
@@ -661,7 +665,7 @@
     const steps = stepsOf(cur.path);
     const n = cur.i + d;
     if (n < 0) return;
-    if (n >= steps.length) { go(cur.path === "make" ? "use-1" : "tutorial"); return; }
+    if (n >= steps.length) { if (cur.path === "make") $("sk-end-use").focus(); else go("tutorial"); return; }
     go(cur.path + "-" + (n + 1));
   }
   $("sk-step-choices").addEventListener("click", (e) => {
@@ -679,6 +683,11 @@
   });
   $("sk-prev").addEventListener("click", () => stepBy(-1));
   $("sk-next").addEventListener("click", () => stepBy(1));
+  $("sk-end-use").addEventListener("click", () => go("use-1"));
+  $("sk-end-another").addEventListener("click", () => {
+    const idx = stepsOf("make").findIndex((x) => x.choices);
+    if (idx >= 0) go("make-" + (idx + 1));
+  });
   document.addEventListener("keydown", (e) => {
     if ($("sk-stepper").hidden || $("sk-tutorial").hidden) return;
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;

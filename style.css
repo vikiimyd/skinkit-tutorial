@@ -438,3 +438,7 @@ button.sk-choice:hover, button.sk-choice:focus-visible { border-color: var(--sk-
 #sk-root .sk-sound { position: absolute; right: 12px; bottom: 12px; z-index: 2; padding: 6px 12px; font-size: 13px; color: #fff; background: rgba(20,20,20,.62); border: 0; border-radius: 999px; cursor: pointer; }
 #sk-root .sk-sound[aria-pressed="true"] { background: rgba(20,20,20,.4); }
 #sk-root .sk-step-fig a + a img { margin-top: 14px; }
+.sk-step-end { margin-top: 18px; padding: 18px 20px; border: 1px solid var(--sk-line); background: #fff; display: grid; gap: 12px; }
+.sk-step-end[hidden] { display: none; }
+.sk-step-end-title { margin: 0; font-size: 16px; color: var(--sk-heading); }
+.sk-step-end-btns { display: flex; flex-wrap: wrap; gap: 10px; }
