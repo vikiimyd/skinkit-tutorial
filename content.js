@@ -276,19 +276,20 @@ window.SKINKIT = {
       "flap-in": "Flap-in and Flap-out are made the same way, just mirrored. The video shows one of them.",
       "cross": "1. Cut six lines of conductive tape, about 6 cm each (this length matters). That is a little longer than the module, so each end folds over and covers the magnet on the other side.\n2. Lay three lines across, starting with the middle one. Keep each line straight and line its ends up with the edge of the strips. Press it flat.\n3. Before laying the other three, work out where lines may touch. Follow the arrows: only three crossings may connect, bottom-left, middle and top-right. Cover the other six crossings with a piece of tape a little wider than the line, so those lines cannot touch.\n4. Lay three lines the other way, the same way as before, over the taped spots.\n5. If a line comes out too short, you can add a short extra piece, but it looks messy and conducts less well, so cut a new line if you can.\n6. Cover everything once more with tape before the labels. The underside of each arm is not insulated, so when an arm folds over, its lines would touch the lines underneath.\n7. Add two arrow stickers: one pointing left to right, one pointing bottom to top.\nA Cross is the same in all four directions: turn it to get any turn you need, so you never stick the arrows the other way round.\nThen test every line in the next step: the centre of a Cross shorts easily."
     }, tip: "Each line has to cover its magnet dots completely. A dot that is only partly covered may not connect.", need: ["Skin cloth diamonds", "Conductive fabric tape", "Scissors"], mediaByType: {
-        cross: { video: "images/1-05-cross-v12.mp4", marks: [
-          { t: 0, text: "Prepare six lines of conductive tape, about 6 cm each" },
+        cross: { video: "images/1-05-cross-v13.mp4", marks: [
+          { t: 0.0, text: "Prepare six lines of conductive tape, about 6 cm each" },
           { t: 3.0, text: "Stick one end of a line on the strip and press it flat across" },
           { t: 11.67, text: "Lay the other two lines the same way, folding each end over the edge" },
           { t: 25.75, text: "Three lines across" },
           { t: 27.75, text: "Trim the ends" },
-          { t: 30.17, text: "Tape over the crossings that must not touch" },
-          { t: 35.33, text: "Cover the next crossing the same way" },
-          { t: 39.57, text: "And the next, so only three crossings stay open" },
-          { t: 42.57, text: "Press the tape flat over each covered crossing" },
-          { t: 46.43, text: "Lay three lines the other way, over the taped spots" },
-          { t: 53.6, text: "One line down" },
-          { t: 55.6, text: "Six lines: only the bottom-left, middle and top-right crossings connect" }
+          { t: 30.2, text: "Where to tape: the six crossings that must not touch" },
+          { t: 34.17, text: "Tape over the crossings that must not touch" },
+          { t: 39.33, text: "Cover the next crossing the same way" },
+          { t: 43.57, text: "And the next, so only three crossings stay open" },
+          { t: 46.57, text: "Press the tape flat over each covered crossing" },
+          { t: 50.43, text: "Lay three lines the other way, over the taped spots" },
+          { t: 57.6, text: "One line down" },
+          { t: 59.6, text: "Six lines: only the bottom-left, middle and top-right crossings connect" }
         ] },
         flat: { video: "images/1-05-flat-v11.mp4", marks: [
           { t: 0, text: "Put double-sided tape on each magnet strip" },
