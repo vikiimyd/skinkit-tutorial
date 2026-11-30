@@ -276,7 +276,7 @@ window.SKINKIT = {
       "flap-in": "Flap-in and Flap-out are made the same way, just mirrored. The video shows one of them. First stick the two magnet strips down with double-sided tape (the video shows this step on a Flat module): one on the flap, one just inside the square at the other end.",
       "cross": "1. Cut six lines of conductive tape, about 6 cm each (this length matters). That is a little longer than the module, so each end folds over and covers the magnet on the other side.\n2. Lay three lines across, starting with the middle one. Keep each line straight and line its ends up with the edge of the strips. Press it flat.\n3. Before laying the other three, work out where lines may touch. Follow the arrows: only three crossings may connect, bottom-left, middle and top-right. Cover the other six crossings with a piece of tape a little wider than the line, so those lines cannot touch.\n4. Lay three lines the other way, the same way as before, over the taped spots.\n5. If a line comes out too short, you can add a short extra piece, but it looks messy and conducts less well, so cut a new line if you can.\n6. Cover everything once more with tape before the labels. The underside of each arm is not insulated, so when an arm folds over, its lines would touch the lines underneath.\n7. Add two arrow stickers: one pointing right to left, one pointing bottom to top.\nA Cross is the same in all four directions: turn it to get any turn you need, so you never stick the arrows the other way round.\nThen test every line in the next step: the centre of a Cross shorts easily."
     }, tip: "Each line has to cover its magnet dots completely. A dot that is only partly covered may not connect.", need: ["Skin cloth diamonds", "Conductive fabric tape", "Scissors"], mediaByType: {
-        cross: { video: "images/1-05-cross-v17.mp4", marks: [
+        cross: { video: "images/1-05-cross-v18.mp4", marks: [
           { t: 0, text: "Where the strips go: white on the right and bottom arms, black on the left and top, each stuck down with double-sided tape" },
           { t: 4.0, text: "Prepare six lines of conductive tape, about 6 cm each" },
           { t: 7.0, text: "Stick one end of a line on the strip and press it flat across" },
@@ -292,9 +292,7 @@ window.SKINKIT = {
           { t: 61.6, text: "One line down" },
           { t: 63.6, text: "Six lines: only the bottom-left, middle and top-right crossings connect" },
           { t: 66.1, text: "Seal the centre: one piece of tape a little bigger than the centre square, over all nine crossings" },
-          { t: 70.12, text: "Cover the whole centre with tape, so folded arms cannot short" },
-          { t: 75.12, text: "Add two arrow stickers: right to left and bottom to top" },
-          { t: 81.12, text: "A finished Cross" }
+          { t: 70.12, text: "Cover the whole centre with tape, so folded arms cannot short" }
         ] },
         flat: { video: "images/1-05-flat-v14.mp4", marks: [
           { t: 0.0, text: "Put double-sided tape on each magnet strip" },
@@ -323,12 +321,14 @@ window.SKINKIT = {
           { t: 24.0, text: "That's one line" },
           { t: 26.5, text: "Repeat twice more for three lines" }
         ] } },
-    { chapter: "m2", shot: "1-05x", onlyFor: ["cross"], title: "Test the lines", figure: { image: "images/cross-test-v1.png", alt: "Which pairs should beep on a Cross: both ends of the same line, and same names across the centre, for example the power end on the right to the power end at the bottom. Different names should stay silent, for example the ground end on the right to the power end at the top. If a silent pair beeps, tape that crossing again; if a beeping pair is silent, press the line down or replace it." }, text: "A Cross has six lines that cross each other, so check each one before you use it. Set a multimeter to continuity, touch one probe to each end of a line, and listen: the meter beeps when the line connects and stays silent when it does not. Turn the sound on in the video to hear it. Test every line, in both directions. The centre of a Cross shorts easily, and this is your last chance to catch it.", tip: "If a line does not connect, press the tape down firmly again or replace that strip.", need: [{ name: "Multimeter", note: "Set to continuity", image: "images/mat-multimeter.jpg" }], media: { video: "images/1-05x-test-v6.mp4", sound: true, marks: [
+    { chapter: "m2", shot: "1-05x", onlyFor: ["cross"], title: "Test the lines", figure: { image: "images/cross-test-v1.png", alt: "Which pairs should beep on a Cross: both ends of the same line, and same names across the centre, for example the power end on the right to the power end at the bottom. Different names should stay silent, for example the ground end on the right to the power end at the top. If a silent pair beeps, tape that crossing again; if a beeping pair is silent, press the line down or replace it." }, text: "A Cross has six lines that cross each other, so check each one before you use it. Set a multimeter to continuity, touch one probe to each end of a line, and listen: the meter beeps when the line connects and stays silent when it does not. Turn the sound on in the video to hear it. Test every line, in both directions. The centre of a Cross shorts easily, and this is your last chance to catch it.", tip: "If a line does not connect, press the tape down firmly again or replace that strip.", need: [{ name: "Multimeter", note: "Set to continuity", image: "images/mat-multimeter.jpg" }], media: { video: "images/1-05x-test-v7.mp4", sound: true, marks: [
           { t: 0, text: "Turn the multimeter to continuity" },
           { t: 3, text: "Test 1: these two ends should connect, so it beeps. A taped pair next to them stays silent" },
           { t: 10.5, text: "Test 2: the middle line only connects to the middle: beep" },
           { t: 16.5, text: "Test 3: the bottom line only connects to the left: beep" },
-          { t: 21.8, text: "Check every line" }
+          { t: 21.8, text: "Check every line" },
+          { t: 25.37, text: "Once every line tests right, add two arrow stickers: right to left and bottom to top" },
+          { t: 31.37, text: "A finished Cross" }
         ] } },
 
     { chapter: "u1", shot: "3-02", note: true, noteLabel: "What you will use", title: "Which wire modules to pick", cards: "wire-types", text: "There is no fixed recipe: mix the five wire modules however your design needs. As a guide:", tip: "", need: ["Wire modules"], media: null },
