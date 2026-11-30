@@ -626,7 +626,7 @@
     const steps = stepsOf(cur.path);
     const stepBtn = ({ s, i }, sub) =>
       `<button type="button" data-n="${i + 1}"${sub ? ' class="is-sub"' : ""}${i === cur.i ? ' aria-current="step"' : ""}><span class="sk-check">${isDone(s) ? "✓" : i + 1}</span><span>${esc(titleOf(s))}</span></button>`;
-    $("sk-toc").innerHTML = chaptersOf(cur.path).map((c) => {
+    $("sk-toc").innerHTML = (cur.path === "make" ? `<a class="sk-toc-jump" href="#use-1">Done making? Use the kit →</a>` : "") + chaptersOf(cur.path).map((c) => {
       const items = steps.map((s, i) => ({ s, i })).filter((x) => x.s.chapter === c.id);
       const typed = items.filter((x) => typedStep(x.s));
       if (!c.byType || !typed.length) return `<h4>${esc(c.name)}</h4>` + items.map((x) => stepBtn(x)).join("");
@@ -639,7 +639,9 @@
           (open ? typed.map((x) => stepBtn(x, true)).join("") : "");
       }).join("");
       return `<h4>${esc(c.name)}</h4>` + items.filter((x) => !typedStep(x.s)).map((x) => stepBtn(x)).join("") + groups;
-    }).join("");
+    }).join("") +
+      // From Make, the way on to Use is always in view, so nobody has to go back and pick it
+      (cur.path === "make" ? `<a class="sk-toc-use" href="#use-1"><span>Next</span>Use the kit →</a>` : "");
   }
 
   $("sk-toc").addEventListener("click", (e) => {

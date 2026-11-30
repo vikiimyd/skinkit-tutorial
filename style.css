@@ -442,3 +442,9 @@ button.sk-choice:hover, button.sk-choice:focus-visible { border-color: var(--sk-
 .sk-step-end[hidden] { display: none; }
 .sk-step-end-title { margin: 0; font-size: 16px; color: var(--sk-heading); }
 .sk-step-end-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+#sk-root .sk-toc-use { display: block; margin-top: 22px; padding: 14px 16px; border: 1px solid var(--sk-heading); color: var(--sk-heading); text-decoration: none; font-family: var(--sk-font-heading); text-transform: uppercase; letter-spacing: .08em; font-size: 14px; }
+#sk-root .sk-toc-use span { display: block; font-family: inherit; font-size: 11px; color: var(--sk-muted); letter-spacing: .1em; margin-bottom: 4px; }
+#sk-root .sk-toc-use:hover { background: var(--sk-heading); color: #fff; }
+#sk-root .sk-toc-use:hover span { color: #ddd; }
+#sk-root .sk-toc-jump { display: block; margin: 4px 0 14px; padding: 9px 12px; background: var(--sk-heading); color: #fff; text-decoration: none; font-size: 13px; letter-spacing: .03em; }
+#sk-root .sk-toc-jump:hover { opacity: .85; }
