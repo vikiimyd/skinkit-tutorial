@@ -294,14 +294,15 @@ window.SKINKIT = {
           { t: 70.1, text: "Add two arrow stickers: right to left and bottom to top" },
           { t: 76.1, text: "A finished Cross" }
         ] },
-        flat: { video: "images/1-05-flat-v13.mp4", marks: [
-          { t: 0, text: "Put double-sided tape on each magnet strip" },
-          { t: 2.8, text: "Press one strip down just inside the square" },
-          { t: 5.8, text: "Then the other strip at the other end" },
-          { t: 8.8, text: "Strips in place, held down with double-sided tape" },
-          { t: 11.3, text: "Lay a line of conductive tape across, over a magnet at each end, and press it flat" },
-          { t: 18.6, text: "Do the same for three lines" },
-          { t: 21.2, text: "A finished Flat module. The arrow shows which way the signal flows; trim it so it does not cover the joints" }
+        flat: { video: "images/1-05-flat-v14.mp4", marks: [
+          { t: 0.0, text: "Put double-sided tape on each magnet strip" },
+          { t: 2.82, text: "Where the strips go: one just inside each end of the square, black at the input, white at the output" },
+          { t: 6.8, text: "Press one strip down just inside the square" },
+          { t: 9.8, text: "Then the other strip at the other end" },
+          { t: 12.8, text: "Strips in place, held down with double-sided tape" },
+          { t: 15.3, text: "Lay a line of conductive tape across, over a magnet at each end, and press it flat" },
+          { t: 22.6, text: "Do the same for three lines" },
+          { t: 25.2, text: "A finished Flat module. The arrow shows which way the signal flows; trim it so it does not cover the joints" }
         ] },
         "flap-in": { video: "images/1-05-flap-v9.mp4", marks: [
           { t: 0, text: "Peel the paper backing off the magnet strip" },
