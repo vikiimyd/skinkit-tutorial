@@ -282,6 +282,9 @@ window.SKINKIT = {
           { t: 22.75, text: "Three lines across" },
           { t: 24.75, text: "Trim the ends" },
           { t: 27.17, text: "Tape over the crossings that must not touch" },
+          { t: 32.33, text: "Cover the next crossing the same way" },
+          { t: 36.57, text: "And the next, so only three crossings stay open" },
+          { t: 39.57, text: "Press the tape flat over each covered crossing" },
           { t: 43.43, text: "Lay three lines the other way, over the taped spots" },
           { t: 50.6, text: "One line down" },
           { t: 52.6, text: "Six lines: only the bottom-left, middle and top-right crossings connect" }
