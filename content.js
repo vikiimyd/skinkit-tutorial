@@ -281,7 +281,7 @@ window.SKINKIT = {
           { t: 3.0, text: "Stick one end of a line on the strip and press it flat across" },
           { t: 11.67, text: "Lay the other two lines the same way, folding each end over the edge" },
           { t: 25.75, text: "Three lines across" },
-          { t: 27.75, text: "Trim the ends" },
+          { t: 27.75, text: "Cut small pieces of tape to keep the crossings apart" },
           { t: 30.2, text: "Where to tape: the six crossings that must not touch" },
           { t: 34.17, text: "Tape over the crossings that must not touch" },
           { t: 39.33, text: "Cover the next crossing the same way" },
