@@ -434,7 +434,7 @@
     // Wire module types other than the one filmed get a blank video box on the steps that differ by type
     // mediaByType: { cross: {video, marks}, ... } gives a type its own clip
     const typeMedia = s.mediaByType && s.mediaByType[moduleType];
-    const otherType = !typeMedia && !!(s.forType && K.wireBase && moduleType !== K.wireBase);
+    const otherType = !typeMedia && !s.sharedMedia && !!(s.forType && K.wireBase && moduleType !== K.wireBase);
     const typeKey = s.forType ? moduleType : "";
     const changed = cur.path !== path || cur.i !== i || cur.type !== typeKey;
     // figureByType: { flat: {image, alt}, ... } shows the drawing for the picked wire module type
