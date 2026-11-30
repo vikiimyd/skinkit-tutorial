@@ -448,3 +448,5 @@ button.sk-choice:hover, button.sk-choice:focus-visible { border-color: var(--sk-
 #sk-root .sk-toc-use:hover span { color: #ddd; }
 #sk-root .sk-toc-jump { display: block; margin: 4px 0 14px; padding: 9px 12px; background: var(--sk-heading); color: #fff; text-decoration: none; font-size: 13px; letter-spacing: .03em; }
 #sk-root .sk-toc-jump:hover { opacity: .85; }
+/* The step list stays in view while the step scrolls */
+aside.sk-toc { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow-y: auto; overscroll-behavior: contain; padding-right: 6px; }

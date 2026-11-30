@@ -640,8 +640,7 @@
       }).join("");
       return `<h4>${esc(c.name)}</h4>` + items.filter((x) => !typedStep(x.s)).map((x) => stepBtn(x)).join("") + groups;
     }).join("") +
-      // From Make, the way on to Use is always in view, so nobody has to go back and pick it
-      (cur.path === "make" ? `<a class="sk-toc-use" href="#use-1"><span>Next</span>Use the kit →</a>` : "");
+      "";
   }
 
   $("sk-toc").addEventListener("click", (e) => {
