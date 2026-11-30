@@ -272,7 +272,7 @@ window.SKINKIT = {
     }, tip: "", need: ["Skin cloth diamonds"], media: null },
     { chapter: "m2", shot: "1-05", title: "Add the three lines", onlyFor: ["flat", "flap-in", "double-flaps", "cross"], titleByType: { "cross": "Add the six lines" }, figureByType: { "cross": { image: "images/cross-lines-v2.png", alt: "Cross in four steps: three conductive lines across; tape over the six crossings that must not touch; three lines down, touching only at bottom-left, middle and top-right; tape over the centre and add two arrows, left to right and bottom to top." } }, text: "Peel the backing off a strip of conductive fabric tape. Stick it across the diamond so it fully covers one magnet at each end, and fold each end around the edge of the flap. Repeat twice more for three lines: power, ground and signal. A Cross has six lines, three in each direction. Then stick an arrow sticker in the middle to show which way the signal flows.", callout: "The arrow on your first module can point either way. On every module after that, follow the first one: hold the new module next to it so their magnets snap together, and point its arrow the same way. Only modules that connect let the circuit run.", forType: {
       "double-flaps": "Run each line from one flap across to the other.",
-      "flat": "Cut each line long enough to cover the magnets at both ends. At the end, trim the arrow sticker so it does not cover the joint, and stick it in the middle.",
+      "flat": "First stick the two magnet strips down with double-sided tape, one just inside each end of the square. Then cut each line long enough to cover the magnets at both ends. At the end, trim the arrow sticker so it does not cover the joint, and stick it in the middle.",
       "flap-in": "Flap-in and Flap-out are made the same way, just mirrored. The video shows one of them.",
       "cross": "1. Cut six lines of conductive tape, about 6 cm each (this length matters). That is a little longer than the module, so each end folds over and covers the magnet on the other side.\n2. Lay three lines across, starting with the middle one. Keep each line straight and line its ends up with the edge of the strips. Press it flat.\n3. Before laying the other three, work out where lines may touch. Follow the arrows: only three crossings may connect, bottom-left, middle and top-right. Cover the other six crossings with a piece of tape a little wider than the line, so those lines cannot touch.\n4. Lay three lines the other way, the same way as before, over the taped spots.\n5. If a line comes out too short, you can add a short extra piece, but it looks messy and conducts less well, so cut a new line if you can.\n6. Cover everything once more with tape before the labels. The underside of each arm is not insulated, so when an arm folds over, its lines would touch the lines underneath.\n7. Add two arrow stickers: one pointing left to right, one pointing bottom to top.\nA Cross is the same in all four directions: turn it to get any turn you need, so you never stick the arrows the other way round.\nThen test every line in the next step: the centre of a Cross shorts easily."
     }, tip: "Each line has to cover its magnet dots completely. A dot that is only partly covered may not connect.", need: ["Skin cloth diamonds", "Conductive fabric tape", "Scissors"], mediaByType: {
@@ -289,10 +289,14 @@ window.SKINKIT = {
           { t: 50.6, text: "One line down" },
           { t: 52.6, text: "Six lines: only the bottom-left, middle and top-right crossings connect" }
         ] },
-        flat: { video: "images/1-05-flat-v10.mp4", marks: [
-          { t: 0, text: "Lay a line of conductive tape across, over a magnet at each end, and press it flat" },
-          { t: 7.3, text: "Do the same for three lines" },
-          { t: 9.9, text: "A finished Flat module. The arrow shows which way the signal flows; trim it so it does not cover the joints" }
+        flat: { video: "images/1-05-flat-v11.mp4", marks: [
+          { t: 0, text: "Put double-sided tape on each magnet strip" },
+          { t: 5, text: "Press one strip down just inside the square" },
+          { t: 12, text: "Then the other strip at the other end" },
+          { t: 18, text: "Strips in place, held down with double-sided tape" },
+          { t: 20.5, text: "Lay a line of conductive tape across, over a magnet at each end, and press it flat" },
+          { t: 27.8, text: "Do the same for three lines" },
+          { t: 30.4, text: "A finished Flat module. The arrow shows which way the signal flows; trim it so it does not cover the joints" }
         ] },
         "flap-in": { video: "images/1-05-flap-v5.mp4", marks: [
           { t: 0, text: "Peel the backing off a strip of conductive tape" },
