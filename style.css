@@ -450,3 +450,8 @@ button.sk-choice:hover, button.sk-choice:focus-visible { border-color: var(--sk-
 #sk-root .sk-toc-jump:hover { opacity: .85; }
 /* The step list stays in view while the step scrolls */
 aside.sk-toc { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow-y: auto; overscroll-behavior: contain; padding-right: 6px; }
+#sk-root .sk-toc .sk-toc-ch { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 12px; padding: 8px 8px 8px 9px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--sk-muted); border-top: 1px solid var(--sk-line); }
+#sk-root .sk-toc .sk-toc-ch::before { content: "+"; color: var(--sk-muted); margin-right: 2px; }
+#sk-root .sk-toc .sk-toc-ch span { flex: 1; }
+#sk-root .sk-toc .sk-toc-ch small { text-transform: none; letter-spacing: 0; font-size: 12px; white-space: nowrap; }
+#sk-root .sk-toc .sk-toc-ch:hover { color: var(--sk-heading); }

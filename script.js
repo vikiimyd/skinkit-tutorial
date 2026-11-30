@@ -629,6 +629,12 @@
     $("sk-toc").innerHTML = (cur.path === "make" ? `<a class="sk-toc-jump" href="#use-1">Done making? Use the kit →</a>` : "") + chaptersOf(cur.path).map((c) => {
       const items = steps.map((s, i) => ({ s, i })).filter((x) => x.s.chapter === c.id);
       const typed = items.filter((x) => typedStep(x.s));
+      // Only the chapter you are in is open; the others fold to one line that jumps to their first step
+      const here = items.some((x) => x.i === cur.i);
+      if (!here && items.length) {
+        const done = items.filter((x) => isDone(x.s)).length;
+        return `<button type="button" class="sk-toc-ch" data-n="${items[0].i + 1}" aria-expanded="false"><span>${esc(c.name)}</span><small>${done ? done + "/" : ""}${items.length} steps</small></button>`;
+      }
       if (!c.byType || !typed.length) return `<h4>${esc(c.name)}</h4>` + items.map((x) => stepBtn(x)).join("");
       // One group per wire module type; the picked type is open and lists its steps (Blank only tapes the corners).
       const choices = (items.find((x) => x.s.choices) || {}).s.choices || [];
