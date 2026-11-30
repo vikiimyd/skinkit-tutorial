@@ -303,14 +303,14 @@ window.SKINKIT = {
           { t: 18.6, text: "Do the same for three lines" },
           { t: 21.2, text: "A finished Flat module. The arrow shows which way the signal flows; trim it so it does not cover the joints" }
         ] },
-        "flap-in": { video: "images/1-05-flap-v8.mp4", marks: [
-          { t: 0, text: "Put double-sided tape on each magnet strip (shown here on a Flat module, it works the same)" },
-          { t: 5.02, text: "Peel the backing off the double-sided tape" },
-          { t: 14.32, text: "Where the strips go: one on the flap, one just inside the square at the other end" },
-          { t: 18.32, text: "Press the strip down onto the flap" },
-          { t: 21.79, text: "Lay a line of conductive tape from the magnet on the flap to the magnet at the other end, and press it flat" },
-          { t: 27.89, text: "One line" },
-          { t: 30.09, text: "Repeat twice more for three lines: power, signal and ground" }
+        "flap-in": { video: "images/1-05-flap-v9.mp4", marks: [
+          { t: 0, text: "Peel the paper backing off the magnet strip" },
+          { t: 9.3, text: "Put double-sided tape on the strip (shown here on a Flat module, it works the same)" },
+          { t: 12.12, text: "Where the strips go: one on the flap, one just inside the square at the other end" },
+          { t: 16.12, text: "Press the strip down onto the flap" },
+          { t: 19.59, text: "Lay a line of conductive tape from the magnet on the flap to the magnet at the other end, and press it flat" },
+          { t: 25.69, text: "One line" },
+          { t: 27.89, text: "Repeat twice more for three lines: power, signal and ground" }
         ] },
       }, media: { video: "images/1-05-v5.mp4", marks: [
           { t: 0, text: "Stick a line of conductive tape on, starting over the magnet on one flap" },
