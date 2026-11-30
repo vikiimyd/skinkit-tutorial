@@ -106,6 +106,19 @@
         v.addEventListener("click", () => (v.paused ? v.play() : v.pause()));
       }
       box.appendChild(v);
+      // Phones and upright tablets: a button to watch the clip full screen, where card text is readable
+      const fs = document.createElement("button");
+      fs.type = "button";
+      fs.className = "sk-fs";
+      fs.setAttribute("aria-label", "Watch full screen");
+      fs.textContent = "\u2922";
+      fs.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (v.requestFullscreen) v.requestFullscreen().catch(() => {});
+        else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen();
+        v.play();
+      });
+      box.appendChild(fs);
       // Clips whose sound matters (a meter's beep) get a sound switch; they start muted like the rest
       if (media.sound) {
         const sb = document.createElement("button");
@@ -455,10 +468,11 @@
     const ch = chapterById[s.chapter];
 
     $("sk-toc-path").textContent = K.paths[path].name;
-    $("sk-toc-toggle-label").textContent = `Step ${i + 1} of ${steps.length} · All steps`;
+
     renderToc();
     const typeLabel = typedStep(s) ? (moduleTypes.find((t) => t.id === moduleType) || {}).name : "";
     $("sk-step-meta").textContent = `Step ${i + 1} of ${steps.length} · ${ch.name}${typeLabel ? " · " + typeLabel : ""}`;
+    $("sk-toc-toggle-label").textContent = $("sk-step-meta").textContent;
     if (changed) {
       document.querySelectorAll("#sk-root .sk-step > .sk-pop").forEach((n) => n.remove());
       $("sk-step-media").hidden = s.media === false;
