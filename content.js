@@ -277,7 +277,7 @@ window.SKINKIT = {
       "flap-in": "Flap-in and Flap-out are made the same way, just mirrored. The video shows one of them. First stick the two magnet strips down with double-sided tape (the video shows this step on a Flat module): one on the flap, one just inside the square at the other end.",
       "cross": "1. Cut six lines of conductive tape, about 6 cm each (this length matters). That is a little longer than the module, so each end folds over and covers the magnet on the other side.\n2. Lay three lines across, starting with the middle one. Keep each line straight and line its ends up with the edge of the strips. Press it flat.\n3. Before laying the other three, work out where lines may touch. Follow the arrows: only three crossings may connect, bottom-left, middle and top-right. Cover the other six crossings with a piece of tape a little wider than the line, so those lines cannot touch.\n4. Lay three lines the other way, the same way as before, over the taped spots.\n5. If a line comes out too short, you can add a short extra piece, but it looks messy and conducts less well, so cut a new line if you can.\n6. Cover everything once more with tape before the labels. The underside of each arm is not insulated, so when an arm folds over, its lines would touch the lines underneath.\nA Cross is the same in all four directions: turn it to get any turn you need, so you never stick the arrows the other way round.\nThen test every line in the next step: the centre of a Cross shorts easily."
     }, tip: "Each line has to cover its magnet dots completely. A dot that is only partly covered may not connect.", need: ["Skin cloth diamonds", "Conductive fabric tape", "Scissors"], mediaByType: {
-        cross: { video: "images/1-05-cross-v18.mp4", marks: [
+        cross: { video: "images/1-05-cross-v19.mp4", marks: [
           { t: 0, text: "Where the strips go: white on the right and bottom arms, black on the left and top, each stuck down with double-sided tape" },
           { t: 4.0, text: "Prepare six lines of conductive tape, about 6 cm each" },
           { t: 7.0, text: "Stick one end of a line on the strip and press it flat across" },
@@ -295,7 +295,7 @@ window.SKINKIT = {
           { t: 66.1, text: "Seal the centre: one piece of tape a little bigger than the centre square, over all nine crossings" },
           { t: 70.12, text: "Cover the whole centre with tape, so folded arms cannot short" }
         ] },
-        flat: { video: "images/1-05-flat-v14.mp4", marks: [
+        flat: { video: "images/1-05-flat-v15.mp4", marks: [
           { t: 0.0, text: "Put double-sided tape on each magnet strip" },
           { t: 2.82, text: "Where the strips go: one just inside each end of the square, black at the input, white at the output" },
           { t: 6.8, text: "Press one strip down just inside the square" },
@@ -305,7 +305,7 @@ window.SKINKIT = {
           { t: 22.6, text: "Do the same for three lines" },
           { t: 25.2, text: "A finished Flat module. The arrow shows which way the signal flows; trim it so it does not cover the joints" }
         ] },
-        "flap-in": { video: "images/1-05-flap-v9.mp4", marks: [
+        "flap-in": { video: "images/1-05-flap-v10.mp4", marks: [
           { t: 0, text: "Peel the paper backing off the magnet strip" },
           { t: 9.3, text: "Put double-sided tape on the strip (shown here on a Flat module, it works the same)" },
           { t: 12.12, text: "Where the strips go: one on the flap, one just inside the square at the other end" },
@@ -314,7 +314,7 @@ window.SKINKIT = {
           { t: 25.69, text: "One line" },
           { t: 27.89, text: "Repeat twice more for three lines: power, signal and ground" }
         ] },
-      }, media: { video: "images/1-05-v8.mp4", marks: [
+      }, media: { video: "images/1-05-v9.mp4", marks: [
           { t: 0, text: "Where the strips go: white on the input flap, black on the output flap, each stuck down with double-sided tape" },
           { t: 4.0, text: "Stick a line of conductive tape on, starting over the magnet on one flap" },
           { t: 10.7, text: "Lay it across the diamond and press it flat" },
