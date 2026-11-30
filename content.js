@@ -314,7 +314,7 @@ window.SKINKIT = {
           { t: 25.69, text: "One line" },
           { t: 27.89, text: "Repeat twice more for three lines: power, signal and ground" }
         ] },
-      }, media: { video: "images/1-05-v9.mp4", marks: [
+      }, media: { video: "images/1-05-v10.mp4", marks: [
           { t: 0, text: "Where the strips go: white on the input flap, black on the output flap, each stuck down with double-sided tape" },
           { t: 4.0, text: "Stick a line of conductive tape on, starting over the magnet on one flap" },
           { t: 10.7, text: "Lay it across the diamond and press it flat" },
