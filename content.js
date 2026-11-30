@@ -303,12 +303,12 @@ window.SKINKIT = {
           { t: 27.8, text: "Do the same for three lines" },
           { t: 30.4, text: "A finished Flat module. The arrow shows which way the signal flows; trim it so it does not cover the joints" }
         ] },
-        "flap-in": { video: "images/1-05-flap-v5.mp4", marks: [
+        "flap-in": { video: "images/1-05-flap-v6.mp4", marks: [
           { t: 0, text: "Peel the backing off a strip of conductive tape" },
-          { t: 7, text: "Stick it on, starting over the magnet on the flap, and across to a magnet at the other end" },
-          { t: 18.5, text: "Trim the ends" },
-          { t: 26.5, text: "Fold each end around the edge of the flap" },
-          { t: 36.5, text: "Three lines" }
+          { t: 9.3, text: "Stick it on, starting over the magnet on the flap" },
+          { t: 12.77, text: "Lay it across to the magnet at the other end and press it flat" },
+          { t: 18.87, text: "One line" },
+          { t: 21.07, text: "Repeat twice more for three lines: power, signal and ground" }
         ] },
       }, media: { video: "images/1-05-v5.mp4", marks: [
           { t: 0, text: "Stick a line of conductive tape on, starting over the magnet on one flap" },
