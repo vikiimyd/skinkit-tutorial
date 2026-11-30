@@ -313,13 +313,13 @@ window.SKINKIT = {
           { t: 25.69, text: "One line" },
           { t: 27.89, text: "Repeat twice more for three lines: power, signal and ground" }
         ] },
-      }, media: { video: "images/1-05-v7.mp4", marks: [
+      }, media: { video: "images/1-05-v8.mp4", marks: [
           { t: 0, text: "Where the strips go: white on the input flap, black on the output flap, each stuck down with double-sided tape" },
           { t: 4.0, text: "Stick a line of conductive tape on, starting over the magnet on one flap" },
           { t: 10.7, text: "Lay it across the diamond and press it flat" },
           { t: 20.1, text: "Press the other end down over the magnet on the other flap" },
           { t: 24.0, text: "That's one line" },
-          { t: 26.0, text: "Repeat twice more for three lines" }
+          { t: 26.5, text: "Repeat twice more for three lines" }
         ] } },
     { chapter: "m2", shot: "1-05x", onlyFor: ["cross"], title: "Test the lines", figure: { image: "images/cross-test-v1.png", alt: "Which pairs should beep on a Cross: both ends of the same line, and same names across the centre, for example the power end on the right to the power end at the bottom. Different names should stay silent, for example the ground end on the right to the power end at the top. If a silent pair beeps, tape that crossing again; if a beeping pair is silent, press the line down or replace it." }, text: "A Cross has six lines that cross each other, so check each one before you use it. Set a multimeter to continuity, touch one probe to each end of a line, and listen: the meter beeps when the line connects and stays silent when it does not. Turn the sound on in the video to hear it. Test every line, in both directions. The centre of a Cross shorts easily, and this is your last chance to catch it.", tip: "If a line does not connect, press the tape down firmly again or replace that strip.", need: [{ name: "Multimeter", note: "Set to continuity", image: "images/mat-multimeter.jpg" }], media: { video: "images/1-05x-test-v6.mp4", sound: true, marks: [
           { t: 0, text: "Turn the multimeter to continuity" },
