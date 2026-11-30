@@ -292,7 +292,7 @@ window.SKINKIT = {
           { t: 7.3, text: "Do the same for three lines" },
           { t: 9.9, text: "A finished Flat module. The arrow shows which way the signal flows; trim it so it does not cover the joints" }
         ] },
-        "flap-in": { video: "images/1-05-flap-v4.mp4", marks: [
+        "flap-in": { video: "images/1-05-flap-v5.mp4", marks: [
           { t: 0, text: "Peel the backing off a strip of conductive tape" },
           { t: 7, text: "Stick it on, starting over the magnet on the flap, and across to a magnet at the other end" },
           { t: 18.5, text: "Trim the ends" },
