@@ -455,6 +455,7 @@
     const ch = chapterById[s.chapter];
 
     $("sk-toc-path").textContent = K.paths[path].name;
+    $("sk-toc-toggle-label").textContent = `Step ${i + 1} of ${steps.length} · All steps`;
     renderToc();
     const typeLabel = typedStep(s) ? (moduleTypes.find((t) => t.id === moduleType) || {}).name : "";
     $("sk-step-meta").textContent = `Step ${i + 1} of ${steps.length} · ${ch.name}${typeLabel ? " · " + typeLabel : ""}`;
@@ -649,6 +650,14 @@
       "";
   }
 
+  // On narrow screens (iPad upright, phones) the step list folds into a bar above the step
+  const tocAside = document.querySelector("aside.sk-toc");
+  function setTocOpen(open) {
+    tocAside.classList.toggle("is-open", open);
+    $("sk-toc-toggle").setAttribute("aria-expanded", String(open));
+  }
+  $("sk-toc-toggle").addEventListener("click", () => setTocOpen(!tocAside.classList.contains("is-open")));
+  $("sk-toc").addEventListener("click", (e) => { if (e.target.closest("button[data-n], a")) setTocOpen(false); });
   $("sk-toc").addEventListener("click", (e) => {
     const t = e.target.closest("button[data-toc-type]");
     if (t) {
